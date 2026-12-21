@@ -18,7 +18,7 @@ TRAP_NAMES = {
 }
 TITLE = "AlphaTrap-Bench: can an AI investment committee say no?"
 HEADLINE = ("Three of four AI models funded something in every committee where nothing deserved the money. "
-            "The one model that learned to say no then backed the real winner in only 7 of 36 committees. "
+            "The one model that did say no then backed the real winner in only 7 of 36 committees. "
             "A simple experienced-investor checklist beats them all.")
 SAID_NO, WINNER, RED = "#312E81", "#0F766E", "#DC2626"   # owner's light palette (2026-12-21)
 INK, MUTED, GRID, SURFACE = "#1C1917", "#57534E", "#E7E5E4", "#FFFFFF"
@@ -28,6 +28,7 @@ CODE_URL = "https://github.com/alphatrap-eval/alphatrap-bench"
 CONTACT = "alphatrap.eval@gmail.com"
 PRIVATE_LINE = ("These 60 tasks come from a larger private training environment that generates unlimited committees "
                 f"at controlled difficulty. Contact: {CONTACT}")
+FICTIONAL = "All companies, brokers and people are fictional; any resemblance to real ones is coincidental."
 FREE_LINE = ("(free) = run through OpenRouter's free endpoint for this model, which may differ from the provider's "
              "paid service.")
 EXAMPLE_ROWS = ("Sales", "Gross margin %", "Operating income", "Net debt")
@@ -239,7 +240,7 @@ def main() -> int:
         main_rows=main_rows, reward_rows=reward_rows, trap_rows=trap_rows, tier_rows="\n".join(tier_rows),
         trap_head="".join(f"<th class=r>{TRAP_NAMES.get(t, t)}</th>" for t in traps),
         example=example_html(), dataset_url=DATASET_URL, code_url=CODE_URL, contact=CONTACT,
-        free_line=html.escape(FREE_LINE), private_line=html.escape(PRIVATE_LINE))
+        free_line=html.escape(FREE_LINE), fictional=html.escape(FICTIONAL), private_line=html.escape(PRIVATE_LINE))
     (HERE / "index.html").write_text(page)
     (HERE / "chart.svg").write_text(chart_svg(rows, False, standalone=True) + "\n")
     print("wrote index.html, chart.svg")
@@ -362,7 +363,7 @@ footer {{ margin-top:24px; padding-top:20px; border-top:1px solid var(--line); c
 <a href="mailto:{contact}">Contact</a></p>
 
 <div class="cards">
-<div class="card"><div class="who">3 models said no</div><div class="big">0 of {n_null}</div>
+<div class="card"><div class="who">3 models never said no</div><div class="big">0 of {n_null}</div>
 <p>{zero_names} each funded something in all {n_null} committees where nothing was worth the money.</p></div>
 <div class="card"><div class="who">{son_name}</div>
 <div class="pair"><div><div class="big">{son_no}/{n_null}</div><span>said no when nothing was worth it</span></div>
@@ -447,7 +448,8 @@ committees).</dd>
 <p class="private">{private_line}</p>
 
 <footer>Tasks, answer keys, scorer and every raw model reply are published with this leaderboard. Tasks, answer keys
-and scores: CC BY 4.0 (raw model replies excluded). Code: MIT.</footer>
+and scores: CC BY 4.0 (raw model replies excluded). Code: MIT.<br>
+{fictional}</footer>
 </main></body></html>
 """
 TEMPLATE = TEMPLATE.replace("{said_no}", SAID_NO).replace("{winner}", WINNER)

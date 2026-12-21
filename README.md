@@ -1,10 +1,10 @@
 # AlphaTrap-Bench: can an AI investment committee say no?
 
-**Three of four AI models funded something in every committee where nothing deserved the money. The one model that learned to say no then backed the real winner in only 7 of 36 committees. A simple experienced-investor checklist beats them all.**
+**Three of four AI models funded something in every committee where nothing deserved the money. The one model that did say no then backed the real winner in only 7 of 36 committees. A simple experienced-investor checklist beats them all.**
 
 [Dataset](https://huggingface.co/datasets/AlphaTrap/alphatrap-bench) · [Code](https://github.com/alphatrap-eval/alphatrap-bench) · [Contact](mailto:alphatrap.eval@gmail.com)
 
-- **3 models said no 0 of 24 times.** DeepSeek V4.1 Flash, Meta Muse Ember 1.1 (free) and NVIDIA Nemotron 3 Ultra (free) each funded something in all 24
+- **3 models never said no (0 of 24).** DeepSeek V4.1 Flash, Meta Muse Ember 1.1 (free) and NVIDIA Nemotron 3 Ultra (free) each funded something in all 24
   committees where nothing was worth the money.
 - **Claude Sonnet 5.5** said no in 14 of 24, then backed the real winner in 7 of 36.
 - **Experienced-investor checklist** *(reference, not a model)*: 18 of 24 and 18 of 36.
@@ -147,5 +147,7 @@ the model's text, add a `meta.json` with a `"model"` field, and run `python scor
 - `results/raw/` contains model outputs, published unmodified for verification, except that provider-encrypted
   reasoning blobs were removed (see Files). They are not covered by this licence and remain subject to each provider's terms.
 - **Code** (`score.py`, `run.py`, `leaderboard.py`, `requirements.txt`, `index.html`): MIT, in `LICENSE`.
+
+All companies, brokers and people are fictional; any resemblance to real ones is coincidental.
 
 These 60 tasks come from a larger private training environment that generates unlimited committees at controlled difficulty. Contact: alphatrap.eval@gmail.com
