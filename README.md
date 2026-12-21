@@ -102,8 +102,11 @@ the model's text, add a `meta.json` with a `"model"` field, and run `python scor
 
 ## License
 
-- **Tasks and results** (`tasks/`, `results/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), full
+- **Tasks, answer keys and scores** (`tasks/`, including `tasks/keys.jsonl`, and the score files in `results/`:
+  `results/results.json`, `results/spend.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), full
   text in `LICENSE-CC-BY-4.0.txt`. Attribution: "AlphaTrap-Bench, AlphaTrap (2026)".
+- `results/raw/` contains model outputs, published unmodified for verification. They are not covered by this
+  licence and remain subject to each provider's terms.
 - **Code** (`score.py`, `run.py`, `leaderboard.py`, `requirements.txt`, `index.html`): MIT, in `LICENSE`.
 
 A full training environment exists. Contact: alphatrap.eval@gmail.com
