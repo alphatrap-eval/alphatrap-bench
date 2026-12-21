@@ -100,4 +100,10 @@ the model's text, add a `meta.json` with a `"model"` field, and run `python scor
 - Two further free endpoints, Google Gemma 4 31B and Z.ai GLM 5.3, were rate-limited by their providers and
   returned 2 and 5 of 60 replies in a day of retries; they are left out rather than scored on a partial set.
 
+## License
+
+- **Tasks and results** (`tasks/`, `results/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), full
+  text in `LICENSE-CC-BY-4.0.txt`. Attribution: "AlphaTrap-Bench, AlphaTrap (2026)".
+- **Code** (`score.py`, `run.py`, `leaderboard.py`, `requirements.txt`, `index.html`): MIT, in `LICENSE`.
+
 A full training environment exists. Contact: alphatrap.eval@gmail.com
