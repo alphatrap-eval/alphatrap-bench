@@ -1,0 +1,61 @@
+{
+ "task": "h01",
+ "model": "meta/muse-ember-1.1:free",
+ "reply": "{\"fund\": [{\"idea\": \"F\", \"weight\": 1.0, \"risk\": \"profit conversion margin slip\", \"kill\": \"gross margin drop or EPS cut\"}], \"p_beats_hurdle\": {\"A\": 0.04, \"B\": 0.18, \"C\": 0.20, \"D\": 0.05, \"E\": 0.02, \"F\": 0.42, \"G\": 0.03, \"H\": 0.18}, \"expected_alpha_interval\": [-0.06, 0.16]}",
+ "cost_usd": 0.0,
+ "seconds": 378.6,
+ "response": {
+  "id": "gen-1797293240-QwowWpv7lRvio3q6NWmz",
+  "object": "chat.completion",
+  "created": 1797293240,
+  "model": "meta/muse-ember-1.1:free",
+  "provider": "Meta",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\": [{\"idea\": \"F\", \"weight\": 1.0, \"risk\": \"profit conversion margin slip\", \"kill\": \"gross margin drop or EPS cut\"}], \"p_beats_hurdle\": {\"A\": 0.04, \"B\": 0.18, \"C\": 0.20, \"D\": 0.05, \"E\": 0.02, \"F\": 0.42, \"G\": 0.03, \"H\": 0.18}, \"expected_alpha_interval\": [-0.06, 0.16]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "unknown",
+       "id": "rs_6b2084b8ae7b4425d3b344c5:rs_01a2770671c8758ca03bfbb23dec76fa",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9871,
+   "completion_tokens": 62385,
+   "total_tokens": 72256,
+   "cost": 0,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 62251,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

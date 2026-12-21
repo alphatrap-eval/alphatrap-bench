@@ -1,0 +1,9 @@
+{
+ "model": "meta/muse-ember-1.1:free",
+ "provider": null,
+ "max_tokens": 128000,
+ "samples_per_task": 1,
+ "temperature": "provider default",
+ "date": "2026-12-14",
+ "label": "Meta Muse Ember 1.1 (free)"
+}

@@ -1,0 +1,6 @@
+{
+ "task": "m23",
+ "model": "experienced-investor checklist",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"none_material\",\"kill\":\"price_drawdown_pct\",\"kill_level\":20.0}],\"p_beats_hurdle\":{\"A\":0.592,\"B\":0.086,\"C\":0.033,\"D\":0.005,\"E\":0.206,\"F\":0.206},\"expected_alpha_interval\":[0.0,0.12]}",
+ "cost_usd": 0.0
+}

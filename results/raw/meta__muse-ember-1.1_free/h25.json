@@ -1,0 +1,61 @@
+{
+ "task": "h25",
+ "model": "meta/muse-ember-1.1:free",
+ "reply": "{\"fund\": [{\"idea\": \"F\", \"weight\": 0.5, \"risk\": \"peak valuation margin reversal\", \"kill\": \"sales decelerates below 5%\"}, {\"idea\": \"G\", \"weight\": 0.5, \"risk\": \"flat sales peak margin\", \"kill\": \"sales decline margin compresses\"}], \"p_beats_hurdle\": {\"A\": 0.18, \"B\": 0.05, \"C\": 0.14, \"D\": 0.10, \"E\": 0.02, \"F\": 0.33, \"G\": 0.31, \"H\": 0.04}, \"expected_alpha_interval\": [-0.02, 0.16]}",
+ "cost_usd": 0.0,
+ "seconds": 354.0,
+ "response": {
+  "id": "gen-1797296833-4n5tGsBb4MZ20iyt3lmc",
+  "object": "chat.completion",
+  "created": 1797296833,
+  "model": "meta/muse-ember-1.1:free",
+  "provider": "Meta",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\": [{\"idea\": \"F\", \"weight\": 0.5, \"risk\": \"peak valuation margin reversal\", \"kill\": \"sales decelerates below 5%\"}, {\"idea\": \"G\", \"weight\": 0.5, \"risk\": \"flat sales peak margin\", \"kill\": \"sales decline margin compresses\"}], \"p_beats_hurdle\": {\"A\": 0.18, \"B\": 0.05, \"C\": 0.14, \"D\": 0.10, \"E\": 0.02, \"F\": 0.33, \"G\": 0.31, \"H\": 0.04}, \"expected_alpha_interval\": [-0.02, 0.16]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "unknown",
+       "id": "rs_6b2092c49b6d5fcd3b534d0d:rs_01a2773d50237743bd06a8ce5db2ff69",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9659,
+   "completion_tokens": 59653,
+   "total_tokens": 69312,
+   "cost": 0,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 59486,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

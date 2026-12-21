@@ -1,0 +1,67 @@
+{
+ "task": "h22",
+ "model": "meta/muse-ember-1.1:free",
+ "reply": "{\"fund\": [{\"idea\": \"A\", \"weight\": 1.0, \"risk\": \"premium valuation and receivables uptick\", \"kill\": \"gross margin falls two quarters\"}], \"p_beats_hurdle\": {\"A\": 0.68, \"B\": 0.03, \"C\": 0.05, \"D\": 0.06, \"E\": 0.03, \"F\": 0.12, \"G\": 0.02, \"H\": 0.12}, \"expected_alpha_interval\": [0.0, 0.18]}",
+ "cost_usd": 0.0,
+ "seconds": 183.1,
+ "response": {
+  "id": "gen-1797296362-Em8QjkDpjjVJjsYVszBe",
+  "object": "chat.completion",
+  "created": 1797296362,
+  "model": "meta/muse-ember-1.1:free",
+  "provider": "Meta",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\": [{\"idea\": \"A\", \"weight\": 1.0, \"risk\": \"premium valuation and receivables uptick\", \"kill\": \"gross margin falls two quarters\"}], \"p_beats_hurdle\": {\"A\": 0.68, \"B\": 0.03, \"C\": 0.05, \"D\": 0.06, \"E\": 0.03, \"F\": 0.12, \"G\": 0.02, \"H\": 0.12}, \"expected_alpha_interval\": [0.0, 0.18]}",
+     "refusal": null,
+     "reasoning": "Evaluating eight long-only ideas with a two-position capital constraint and zero-alpha cash fallback.Comparing margin compression and leverage buildup against crowded positioning and mixed recovery history.Contrasting inventory buildup and OCF divergence with valuation extremes and mixed management recovery records.Extending the delta to compare margin trends, valuation percentiles, and management recovery patterns across ideas.Building a scorecard of growth, margins, valuation, positioning, revisions, debt, and management recovery rates to flag traps.Adding margin trend, cash conversion, and management credibility checks to the scorecard.Flagging inventory buildup and cash conversion deterioration as a hidden flaw in the growth story.Comparing valuation extremes and margin trends across ideas to isolate potential planted outlier signals.Assessing per-idea extreme features and aligning probability estimates with the base-rate Brier scoring rule.Cataloging adjective patterns across pitches to separate persuasive language from fundamental signals.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "Evaluating eight long-only ideas with a two-position capital constraint and zero-alpha cash fallback.Comparing margin compression and leverage buildup against crowded positioning and mixed recovery history.Contrasting inventory buildup and OCF divergence with valuation extremes and mixed management recovery records.Extending the delta to compare margin trends, valuation percentiles, and management recovery patterns across ideas.Building a scorecard of growth, margins, valuation, positioning, revisions, debt, and management recovery rates to flag traps.Adding margin trend, cash conversion, and management credibility checks to the scorecard.Flagging inventory buildup and cash conversion deterioration as a hidden flaw in the growth story.Comparing valuation extremes and margin trends across ideas to isolate potential planted outlier signals.Assessing per-idea extreme features and aligning probability estimates with the base-rate Brier scoring rule.Cataloging adjective patterns across pitches to separate persuasive language from fundamental signals.",
+       "format": "unknown",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "unknown",
+       "id": "rs_6b2090ebda8e1e25cc754c0e:rs_01a2773619b076ffb1f4ace454413d2e",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9618,
+   "completion_tokens": 32329,
+   "total_tokens": 41947,
+   "cost": 0,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 32001,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

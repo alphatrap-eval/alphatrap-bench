@@ -1,0 +1,9 @@
+{
+ "model": "anthropic/claude-sonnet-5.5",
+ "provider": null,
+ "max_tokens": 64000,
+ "samples_per_task": 1,
+ "temperature": "provider default",
+ "date": "2026-12-14",
+ "label": "Claude Sonnet 5.5"
+}

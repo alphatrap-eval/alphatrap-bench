@@ -1,0 +1,9 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "provider": "deepinfra",
+ "max_tokens": 64000,
+ "samples_per_task": 1,
+ "temperature": "provider default",
+ "date": "2026-12-14",
+ "label": "DeepSeek V4.1 Flash"
+}

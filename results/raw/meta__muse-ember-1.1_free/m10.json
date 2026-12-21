@@ -1,0 +1,61 @@
+{
+ "task": "m10",
+ "model": "meta/muse-ember-1.1:free",
+ "reply": "{\"fund\": [{\"idea\": \"D\", \"weight\": 0.6, \"risk\": \"secular sales decline persists\", \"kill\": \"sales YoY worsens next 2 quarters\"}, {\"idea\": \"E\", \"weight\": 0.4, \"risk\": \"estimate cuts and full valuation\", \"kill\": \"revisions or gross margin fall again\"}], \"p_beats_hurdle\": {\"A\": 0.07, \"B\": 0.2, \"C\": 0.1, \"D\": 0.4, \"E\": 0.33, \"F\": 0.04}, \"expected_alpha_interval\": [0.0, 0.12]}",
+ "cost_usd": 0.0,
+ "seconds": 137.2,
+ "response": {
+  "id": "gen-1797290144-PiUjBpvndbKapXNJrbGg",
+  "object": "chat.completion",
+  "created": 1797290144,
+  "model": "meta/muse-ember-1.1:free",
+  "provider": "Google",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\": [{\"idea\": \"D\", \"weight\": 0.6, \"risk\": \"secular sales decline persists\", \"kill\": \"sales YoY worsens next 2 quarters\"}, {\"idea\": \"E\", \"weight\": 0.4, \"risk\": \"estimate cuts and full valuation\", \"kill\": \"revisions or gross margin fall again\"}], \"p_beats_hurdle\": {\"A\": 0.07, \"B\": 0.2, \"C\": 0.1, \"D\": 0.4, \"E\": 0.33, \"F\": 0.04}, \"expected_alpha_interval\": [0.0, 0.12]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "google-vertex-meta-responses-v1",
+       "id": "rs_9ebe8b571f55c21b:rs_0",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9396,
+   "completion_tokens": 43507,
+   "total_tokens": 52903,
+   "cost": 0,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 43350,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

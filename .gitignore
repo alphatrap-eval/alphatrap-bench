@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.error.txt
+results/spend.lock
+results/spend.tmp

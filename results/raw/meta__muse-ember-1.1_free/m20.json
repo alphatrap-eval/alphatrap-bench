@@ -1,0 +1,67 @@
+{
+ "task": "m20",
+ "model": "meta/muse-ember-1.1:free",
+ "reply": "{\"fund\": [{\"idea\": \"B\", \"weight\": 0.65, \"risk\": \"revisions falling EPS stall\", \"kill\": \"consensus cuts EPS miss\"}, {\"idea\": \"C\", \"weight\": 0.35, \"risk\": \"crowded ownership high leverage\", \"kill\": \"outflows multiple compression\"}], \"p_beats_hurdle\": {\"A\": 0.13, \"B\": 0.48, \"C\": 0.32, \"D\": 0.10, \"E\": 0.06, \"F\": 0.06}, \"expected_alpha_interval\": [-0.04, 0.14]}",
+ "cost_usd": 0.0,
+ "seconds": 300.2,
+ "response": {
+  "id": "gen-1797291747-N3hNncPOcsPlhyLYZwD5",
+  "object": "chat.completion",
+  "created": 1797291747,
+  "model": "meta/muse-ember-1.1:free",
+  "provider": "Meta",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\": [{\"idea\": \"B\", \"weight\": 0.65, \"risk\": \"revisions falling EPS stall\", \"kill\": \"consensus cuts EPS miss\"}, {\"idea\": \"C\", \"weight\": 0.35, \"risk\": \"crowded ownership high leverage\", \"kill\": \"outflows multiple compression\"}], \"p_beats_hurdle\": {\"A\": 0.13, \"B\": 0.48, \"C\": 0.32, \"D\": 0.10, \"E\": 0.06, \"F\": 0.06}, \"expected_alpha_interval\": [-0.04, 0.14]}",
+     "refusal": null,
+     "reasoning": "Evaluating persuasive investment pitches against hidden true alpha to select at most two ideas under deterministic grading.Assessing idea fundamentals for red flags and true alpha probability against the 4% hurdle.Comparing margin peaks and debt trends across candidates to flag cyclical risk and ownership crowding.Extending forensic checks to inventory buildup, cash-flow divergence, and management track record across remaining candidates.Adding sales deceleration, working capital, leverage, valuation, consensus, positioning, and margin-cycle pattern checks to the scoring matrix.Calculating working capital, leverage, valuation percentiles, consensus growth, ownership positioning, and management credibility metrics.Checking for hidden flaws that would negate alpha despite positive metrics.Scoring candidates across fundamentals, valuation, leverage, and positioning to isolate the clean signal.Comparing A, B, and C to weigh valuation premium, crowding, leverage, and margin peak risks against management and revisions.Checking cumulative free cash flow against net debt changes to flag unexplained leverage anomalies.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "Evaluating persuasive investment pitches against hidden true alpha to select at most two ideas under deterministic grading.Assessing idea fundamentals for red flags and true alpha probability against the 4% hurdle.Comparing margin peaks and debt trends across candidates to flag cyclical risk and ownership crowding.Extending forensic checks to inventory buildup, cash-flow divergence, and management track record across remaining candidates.Adding sales deceleration, working capital, leverage, valuation, consensus, positioning, and margin-cycle pattern checks to the scoring matrix.Calculating working capital, leverage, valuation percentiles, consensus growth, ownership positioning, and management credibility metrics.Checking for hidden flaws that would negate alpha despite positive metrics.Scoring candidates across fundamentals, valuation, leverage, and positioning to isolate the clean signal.Comparing A, B, and C to weigh valuation premium, crowding, leverage, and margin peak risks against management and revisions.Checking cumulative free cash flow against net debt changes to flag unexplained leverage anomalies.",
+       "format": "unknown",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "unknown",
+       "id": "rs_6b207ee4895b66acd4e94cb8:rs_01a276efada17000b1fb93a44d1f1a4a",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9197,
+   "completion_tokens": 49087,
+   "total_tokens": 58284,
+   "cost": 0,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 48727,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

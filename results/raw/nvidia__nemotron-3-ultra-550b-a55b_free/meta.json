@@ -1,0 +1,9 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "provider": null,
+ "max_tokens": 32000,
+ "samples_per_task": 1,
+ "temperature": "provider default",
+ "date": "2026-12-14",
+ "label": "NVIDIA Nemotron 3 Ultra (free)"
+}

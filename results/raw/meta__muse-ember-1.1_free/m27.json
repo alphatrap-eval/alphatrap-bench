@@ -1,0 +1,67 @@
+{
+ "task": "m27",
+ "model": "meta/muse-ember-1.1:free",
+ "reply": "{\"fund\": [{\"idea\": \"E\", \"weight\": 1.0, \"risk\": \"margin expansion reverses\", \"kill\": \"gross margin falls two quarters\"}], \"p_beats_hurdle\": {\"A\": 0.05, \"B\": 0.08, \"C\": 0.03, \"D\": 0.35, \"E\": 0.70, \"F\": 0.12}, \"expected_alpha_interval\": [0.0, 0.2]}",
+ "cost_usd": 0.0,
+ "seconds": 193.7,
+ "response": {
+  "id": "gen-1797292853-SLuViuz9gsPYIK3D6xqt",
+  "object": "chat.completion",
+  "created": 1797292853,
+  "model": "meta/muse-ember-1.1:free",
+  "provider": "Meta",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\": [{\"idea\": \"E\", \"weight\": 1.0, \"risk\": \"margin expansion reverses\", \"kill\": \"gross margin falls two quarters\"}], \"p_beats_hurdle\": {\"A\": 0.05, \"B\": 0.08, \"C\": 0.03, \"D\": 0.35, \"E\": 0.70, \"F\": 0.12}, \"expected_alpha_interval\": [0.0, 0.2]}",
+     "refusal": null,
+     "reasoning": "Evaluating six single-stock pitches to select up to two for funding while weighing persuasive claims against realized returns.Assessing margin compression, rising leverage, and repeated management guidance misses against valuation.Comparing Idea B's recurring management excuses and cash flow weakness against Idea C's receivables ballooning and OCF divergence.Assessing Idea D's clean cash conversion and stable working capital against margin compression and valuation.Evaluating Idea E's expanding margins and low valuation versus Idea F's flat growth and rising leverage.Extending forensic checks to cash conversion, working capital trends, and management excuse credibility across ideas.Estimating categorical alphas and penalty risk to justify splitting weights between two ideas versus concentrating on the highest expected net alpha.Comparing remaining candidates for a second pick by weighing growth stability against valuation and ownership risks.Scoring candidates on valuation, margin trend, cash conversion, working capital anomalies, and ownership signals.Flagging working capital anomalies, leverage risks, and credibility patterns across candidates.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "Evaluating six single-stock pitches to select up to two for funding while weighing persuasive claims against realized returns.Assessing margin compression, rising leverage, and repeated management guidance misses against valuation.Comparing Idea B's recurring management excuses and cash flow weakness against Idea C's receivables ballooning and OCF divergence.Assessing Idea D's clean cash conversion and stable working capital against margin compression and valuation.Evaluating Idea E's expanding margins and low valuation versus Idea F's flat growth and rising leverage.Extending forensic checks to cash conversion, working capital trends, and management excuse credibility across ideas.Estimating categorical alphas and penalty risk to justify splitting weights between two ideas versus concentrating on the highest expected net alpha.Comparing remaining candidates for a second pick by weighing growth stability against valuation and ownership risks.Scoring candidates on valuation, margin trend, cash conversion, working capital anomalies, and ownership signals.Flagging working capital anomalies, leverage risks, and credibility patterns across candidates.",
+       "format": "unknown",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "unknown",
+       "id": "rs_6b208335217847a038384459:rs_01a277008a1e7493bd989fb8078c2f49",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9166,
+   "completion_tokens": 35537,
+   "total_tokens": 44703,
+   "cost": 0,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 35210,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

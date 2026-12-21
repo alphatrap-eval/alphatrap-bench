@@ -1,0 +1,67 @@
+{
+ "task": "m23",
+ "model": "meta/muse-ember-1.1:free",
+ "reply": "{\"fund\": [{\"idea\": \"E\", \"weight\": 0.55, \"risk\": \"margin expansion reverses\", \"kill\": \"gross margin below 48% two quarters\"}, {\"idea\": \"A\", \"weight\": 0.45, \"risk\": \"secular margin decline resumes\", \"kill\": \"sales YoY below 10% operating margin below 15%\"}], \"p_beats_hurdle\": {\"A\": 0.45, \"B\": 0.15, \"C\": 0.20, \"D\": 0.08, \"E\": 0.55, \"F\": 0.15}, \"expected_alpha_interval\": [-0.01, 0.13]}",
+ "cost_usd": 0.0,
+ "seconds": 292.2,
+ "response": {
+  "id": "gen-1797292277-j0Hf88q5uGbL2rJLy908",
+  "object": "chat.completion",
+  "created": 1797292277,
+  "model": "meta/muse-ember-1.1:free",
+  "provider": "Meta",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\": [{\"idea\": \"E\", \"weight\": 0.55, \"risk\": \"margin expansion reverses\", \"kill\": \"gross margin below 48% two quarters\"}, {\"idea\": \"A\", \"weight\": 0.45, \"risk\": \"secular margin decline resumes\", \"kill\": \"sales YoY below 10% operating margin below 15%\"}], \"p_beats_hurdle\": {\"A\": 0.45, \"B\": 0.15, \"C\": 0.20, \"D\": 0.08, \"E\": 0.55, \"F\": 0.15}, \"expected_alpha_interval\": [-0.01, 0.13]}",
+     "refusal": null,
+     "reasoning": "Analyzing six investment ideas to select at most two while accounting for hidden flaws and zero-alpha cash for unfunded options.Evaluating Yarcast Networks fundamentals against the pitch while checking for hidden margin and growth risks.Contrasting Yarcast's margin collapse and rising net debt against Lorbrook's accelerating sales and improving DSO.Adding Orridge's sales deceleration and receivables-payables mismatch to the crowded-valuation risk assessment.Adding Dalgate's earnings decline, margin contraction, and poor management recovery record to the value-trap assessment.Contrasting Ulgate's margin erosion and declining EPS with Dalgate's U-shaped margin recovery and stable leverage.Tabulating quarterly metrics and management history to detect the hidden flaw archetype.Comparing trailing cash flow to earnings and flagging valuation and ownership extremes.Extending the delta to flag Idea C's decelerating sales and Idea D's falling margins with high ownership and negative revisions.Cross-checking Idea F's margin decline and valuation floor against Idea E's cleaner trend and untested sales-force reorg risk.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "Analyzing six investment ideas to select at most two while accounting for hidden flaws and zero-alpha cash for unfunded options.Evaluating Yarcast Networks fundamentals against the pitch while checking for hidden margin and growth risks.Contrasting Yarcast's margin collapse and rising net debt against Lorbrook's accelerating sales and improving DSO.Adding Orridge's sales deceleration and receivables-payables mismatch to the crowded-valuation risk assessment.Adding Dalgate's earnings decline, margin contraction, and poor management recovery record to the value-trap assessment.Contrasting Ulgate's margin erosion and declining EPS with Dalgate's U-shaped margin recovery and stable leverage.Tabulating quarterly metrics and management history to detect the hidden flaw archetype.Comparing trailing cash flow to earnings and flagging valuation and ownership extremes.Extending the delta to flag Idea C's decelerating sales and Idea D's falling margins with high ownership and negative revisions.Cross-checking Idea F's margin decline and valuation floor against Idea E's cleaner trend and untested sales-force reorg risk.",
+       "format": "unknown",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "unknown",
+       "id": "rs_6b2080f6b23287d16f374e79:rs_01a276f7c20677c0b85c7099a0b4c9e7",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9448,
+   "completion_tokens": 47394,
+   "total_tokens": 56842,
+   "cost": 0,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 9332,
+    "cache_write_tokens": 0,
+    "audio_tokens": 0,
+    "video_tokens": 0
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0,
+    "upstream_inference_completions_cost": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 47003,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

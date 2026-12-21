@@ -1,0 +1,6 @@
+{
+ "task": "m25",
+ "model": "experienced-investor checklist",
+ "reply": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.005,\"B\":0.033,\"C\":0.465,\"D\":0.033,\"E\":0.005,\"F\":0.005}}",
+ "cost_usd": 0.0
+}

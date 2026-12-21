@@ -1,0 +1,7 @@
+{
+ "model": "experienced-investor checklist",
+ "provider": null,
+ "reference": true,
+ "note": "a scripted rule set, not a language model. It rejects an idea on any of six red flags (consensus above recent growth with a weak management record, peak margins on a cheap P/E, rising leverage with falling sales, crowded and expensive, receivables building, inventory building) and funds, at most K, only ideas with all three positive signs (consensus below recent growth, cash ahead of earnings, a management record that held)",
+ "label": "Experienced-investor checklist"
+}

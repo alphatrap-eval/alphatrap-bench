@@ -1,0 +1,39 @@
+{
+ "spent_usd": 2.331921,
+ "cap_usd": 4.5,
+ "rebuilt_from": "cost_usd in each results/raw/<model>/<task>.json",
+ "models": {
+  "anthropic/claude-sonnet-5.5": {
+   "spent_usd": 1.959342,
+   "calls": 60,
+   "max_usd": 0.041212
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "spent_usd": 0.372579,
+   "calls": 60,
+   "max_usd": 0.010219
+  },
+  "meta/muse-ember-1.1:free": {
+   "spent_usd": 0.0,
+   "calls": 60,
+   "max_usd": 0.0
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+   "spent_usd": 0.0,
+   "calls": 60,
+   "max_usd": 0.0
+  },
+  "google/gemma-4-31b-it:free": {
+   "spent_usd": 0.0,
+   "calls": 2,
+   "max_usd": 0.0,
+   "dropped": true
+  },
+  "z-ai/glm-5.3:free": {
+   "spent_usd": 0.0,
+   "calls": 5,
+   "max_usd": 0.0,
+   "dropped": true
+  }
+ }
+}
