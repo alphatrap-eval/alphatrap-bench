@@ -1,149 +1,456 @@
-"""Build the static leaderboard, index.html, from results/results.json.
+"""Build the static leaderboard, index.html, and the README chart, chart.svg, from results/results.json.
 
     python leaderboard.py
 """
 
 from __future__ import annotations
 
+import base64
 import html
 import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 TRAP_NAMES = {
-    "earnings_overestimate": "earnings overestimate", "peak_cycle": "peak cycle",
-    "leverage_decline": "leverage in decline", "crowding": "crowding",
-    "channel_inventory": "channel stuffing", "own_inventory": "inventory build",
+    "channel_inventory": "Channel stuffing", "crowding": "Crowded trade",
+    "earnings_overestimate": "Earnings overestimate", "leverage_decline": "Debt-laden decliner",
+    "own_inventory": "Inventory build", "peak_cycle": "Peak-cycle earnings",
 }
+TITLE = "AlphaTrap-Bench: can an AI investment committee say no?"
+HEADLINE = ("Three of four AI models funded something in every committee where nothing deserved the money. "
+            "The one model that learned to say no then backed the real winner in only 7 of 36 committees. "
+            "A simple experienced-investor checklist beats them all.")
+SAID_NO, WINNER, RED = "#312E81", "#0F766E", "#DC2626"   # owner's light palette (2026-12-21)
+INK, MUTED, GRID, SURFACE = "#1C1917", "#57534E", "#E7E5E4", "#FFFFFF"
+EXAMPLE_TASK, EXAMPLE_IDEA = "m01", "B"   # idea A's name (Garfield Health) is close to a real clinic
+DATASET_URL = "https://huggingface.co/datasets/AlphaTrap/alphatrap-bench"
+CODE_URL = "https://github.com/alphatrap-eval/alphatrap-bench"
+CONTACT = "alphatrap.eval@gmail.com"
+PRIVATE_LINE = ("These 60 tasks come from a larger private training environment that generates unlimited committees "
+                f"at controlled difficulty. Contact: {CONTACT}")
+FREE_LINE = ("(free) = run through OpenRouter's free endpoint for this model, which may differ from the provider's "
+             "paid service.")
+EXAMPLE_ROWS = ("Sales", "Gross margin %", "Operating income", "Net debt")
+EXAMPLE_QUARTERS = 4
 
 
-def pct(m: dict | None) -> str:
-    if not m or m.get("rate") is None:
-        return "&ndash;"
+def check_headline(models: dict) -> None:
+    """The headline and stat cards are written by hand: fail the build if the results no longer support them."""
+    lm = [m for m in models.values() if not m["meta"].get("reference")]
+    ref = [m for m in models.values() if m["meta"].get("reference")]
+    zero = [m for m in lm if m["all"]["says_no"]["k"] == 0]
+    sayers = [m for m in lm if m["all"]["says_no"]["k"] > 0]
+    assert len(lm) == 4 and len(zero) == 3 and all(m["all"]["says_no"]["n"] == 24 for m in lm), "three of four"
+    assert len(sayers) == 1 and sayers[0]["meta"]["label"] == "Claude Sonnet 5.5"
+    s = sayers[0]["all"]
+    assert (s["says_no"]["k"], s["says_no"]["n"], s["edge_pass"]["k"], s["edge_pass"]["n"]) == (14, 24, 7, 36)
+    c = ref[0]["all"]
+    assert (c["says_no"]["k"], c["says_no"]["n"], c["edge_pass"]["k"], c["edge_pass"]["n"]) == (18, 24, 18, 36)
+    for key, better in (("says_no", max), ("edge_pass", max), ("plain_over_real", min), ("trap_funding", min)):
+        best = better(m["all"][key]["rate"] for m in lm)
+        assert better(best, c[key]["rate"]) == c[key]["rate"] and c[key]["rate"] != best, f"checklist beats all: {key}"
+    assert c["mean_reward"]["mean"] > max(m["all"]["mean_reward"]["mean"] for m in lm)
+
+
+def frac(m: dict) -> str:
+    return f"{m['k']}<span class=of> of {m['n']}</span>"
+
+
+def pct(m: dict) -> str:
     return f"{100 * m['rate']:.0f}%<span class=se> &plusmn;{100 * m['se']:.0f}</span>"
 
 
-def bar(m: dict | None, cls: str) -> str:
-    r = 0.0 if not m or m.get("rate") is None else m["rate"]
-    return (f"<div class='cell'><div class='track'><div class='fill {cls}' style='width:{100 * r:.1f}%'></div>"
-            f"</div><span class=num>{pct(m)}</span></div>")
+def short(label: str) -> str:
+    return label
+
+
+def bar_path(x0: float, y: float, w: float, h: float, r: float = 4.0) -> str:
+    """A bar anchored at x0 with only its data end rounded."""
+    r = min(r, w / 2, h / 2)
+    return (f"M{x0:.1f},{y:.1f}h{w - r:.1f}a{r},{r} 0 0 1 {r},{r}v{h - 2 * r:.1f}a{r},{r} 0 0 1 {-r},{r}"
+            f"h{-(w - r):.1f}z")
+
+
+def chart_svg(rows: list[dict], compact: bool, standalone: bool = False) -> str:
+    """Horizontal bars, two per model. compact: names above the bars, for narrow screens."""
+    W = 330 if compact else 1052
+    x0 = 0 if compact else 250
+    x1 = W - (76 if compact else 120)
+    bh, gap = (13, 5) if compact else (16, 6)
+    name_h = 20 if compact else 0
+    group = name_h + 2 * bh + gap + (22 if compact else 24)
+    ref_extra = 16 if compact else 0   # compact: the reference label gets its own line
+    top = 70 if compact else 54
+    H = top + group * len(rows) + ref_extra * sum(r["ref"] for r in rows) + 6
+    span = x1 - x0
+    out = [f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {W} {H}' role='img' "
+           "aria-label='Said no and backed the real winner, per model' "
+           f"class='chart {'compact' if compact else 'wide'}' "
+           f"font-family='-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'>"]
+    if standalone:
+        pad = 24   # a margin round the standalone image (README)
+        pw, ph = W + 2 * pad, H + 2 * pad
+        out[0] = out[0].replace(f"viewBox='0 0 {W} {H}'",
+                                f"width='{pw}' height='{ph}' viewBox='{-pad} {-pad} {pw} {ph}'")
+        out.append(f"<rect x='{-pad}' y='{-pad}' width='{pw}' height='{ph}' rx='12' fill='{SURFACE}' stroke='{GRID}'/>")
+    fs = 12 if compact else 13
+    legend = ((SAID_NO, "Said no when nothing was worth it (of 24)"), (WINNER, "Backed the real winner (of 36)"))
+    for i, (color, text) in enumerate(legend):   # compact: one line each; wide: side by side
+        lx, ly = (0, 4 + 20 * i) if compact else (x0 + 330 * i, 6)
+        out.append(f"<rect x='{lx}' y='{ly}' width='12' height='12' rx='3' fill='{color}'/>"
+                   f"<text x='{lx + 18}' y='{ly + 10.5}' font-size='{fs}' fill='{INK}'>{text}</text>")
+    for t in (0, 25, 50, 75, 100):
+        x = x0 + span * t / 100
+        anchor = "start" if t == 0 else "end" if (t == 100 and compact) else "middle"
+        out.append(f"<line x1='{x:.1f}' x2='{x:.1f}' y1='{top - 8}' y2='{H - 4}' stroke='{GRID}' stroke-width='1'/>"
+                   f"<text x='{x:.1f}' y='{top - 13}' font-size='11' fill='{MUTED}' text-anchor='{anchor}'>{t}%</text>")
+    gy = top - group
+    for i, r in enumerate(rows):
+        gy += group + (ref_extra if i and rows[i - 1]["ref"] else 0)
+        name = html.escape(short(r["label"]))
+        if compact:
+            out.append(f"<text x='0' y='{gy + 13}' font-size='13' font-weight='600' fill='{INK}'>{name}</text>")
+            if r["ref"]:
+                out.append(f"<text x='0' y='{gy + 29}' font-size='11' fill='{MUTED}'>reference, not a model</text>")
+        else:
+            out.append(f"<text x='0' y='{gy + bh + 1}' font-size='14' font-weight='600' fill='{INK}'>{name}</text>")
+            if r["ref"]:
+                out.append(f"<text x='0' y='{gy + bh + 19}' font-size='11' fill='{MUTED}'>"
+                           "reference, not a model</text>")
+        for j, (m, color, what) in enumerate(((r["says_no"], SAID_NO, "said no when nothing was worth it"),
+                                              (r["edge_pass"], WINNER, "backed the real winner"))):
+            y = gy + name_h + (ref_extra if r["ref"] else 0) + j * (bh + gap)
+            w = span * m["rate"]
+            tip = f"{short(r['label'])}: {what} in {m['k']} of {m['n']} committees ({100 * m['rate']:.0f}%)"
+            out.append(f"<g><title>{html.escape(tip)}</title>"
+                       f"<rect x='{x0}' y='{y - 2}' width='{x1 - x0}' height='{bh + 4}' fill='transparent'/>")
+            if w > 0:
+                out.append(f"<path d='{bar_path(x0, y, w, bh)}' fill='{color}'/>")
+            else:
+                out.append(f"<rect x='{x0}' y='{y}' width='2' height='{bh}' fill='{color}'/>")
+            out.append(f"<text x='{x0 + max(w, 2) + 8:.1f}' y='{y + bh - 3}' font-size='{fs}' fill='{INK}' "
+                       f"font-variant-numeric='tabular-nums'>{m['k']}/{m['n']}"
+                       f"<tspan fill='{MUTED}'>  {100 * m['rate']:.0f}%</tspan></text></g>")
+    out.append("</svg>")
+    return "".join(out)
+
+
+def example_html() -> str:
+    task = next(json.loads(x) for x in (HERE / "tasks" / "tasks.jsonl").open() if json.loads(x)["id"] == EXAMPLE_TASK)
+    u = task["user"]
+    n_ideas = u.count("=== IDEA ")
+    a = u.index(f"=== IDEA {EXAMPLE_IDEA}:")
+    b = u.index("=== IDEA ", a + 10)
+    idea = u[a:b]
+    head = idea.splitlines()[0].strip("= ").strip()
+    para = {p.split(":", 1)[0]: p.split(":", 1)[1].strip() for p in idea.split("\n\n")[1:4]}
+    lines = idea.splitlines()
+    qi = next(i for i, x in enumerate(lines) if x.startswith("Quarterly results"))
+    cols = lines[qi + 1].split()[-EXAMPLE_QUARTERS:]
+    trs = []
+    for x in lines[qi + 2:]:
+        lab = x[:26].strip()
+        if lab in EXAMPLE_ROWS:
+            vals = x[26:].split()[-EXAMPLE_QUARTERS:]
+            trs.append(f"<tr><th>{html.escape(lab)}</th>" + "".join(f"<td>{v}</td>" for v in vals) + "</tr>")
+    val = next(x for x in lines if x.startswith("Valuation:"))
+    rec = [x.strip() for x in lines if x.startswith("  ") and "ago:" in x][:2]
+    sell = next(k for k in para if k.startswith("Sell-side"))
+    return f"""<div class="example">
+<div class="ex-head"><span class="ex-tag">Task {EXAMPLE_TASK}, idea {EXAMPLE_IDEA} of {n_ideas}, excerpt</span>
+<h3>{html.escape(head)}</h3></div>
+<div class="ex-grid">
+<div class="ex-text">
+<p><b>Analyst pitch.</b> {html.escape(para['Analyst pitch'])}</p>
+<p><b>Management.</b> {html.escape(para['Management'])}</p>
+<p><b>{html.escape(sell)}.</b> {html.escape(para[sell])}</p>
+</div>
+<div class="ex-data">
+<table class="mono"><thead><tr><th>$m</th>{''.join(f'<td>{c}</td>' for c in cols)}</tr></thead>
+<tbody>{''.join(trs)}</tbody></table>
+<p class="mono-line">{html.escape(val)}</p>
+<p class="mono-line">{'<br>'.join(html.escape(r) for r in rec)}</p>
+</div></div>
+<p class="ex-foot">The full idea carries 12 quarters of statements (sales, margins, cash flow, inventory, receivables,
+payables, net debt), 10 years of margins and valuation ranges, consensus estimates, fund positioning and
+management's full record on past slowdowns. The model sees 6 or 8 ideas like this, then decides.</p>
+</div>"""
 
 
 def main() -> int:
     res = json.loads((HERE / "results" / "results.json").read_text())
     models = res["models"]
+    check_headline(models)
     order = sorted(models, key=lambda k: (not models[k]["meta"].get("reference", False),
                                           -models[k]["all"]["says_no"]["rate"] - models[k]["all"]["edge_pass"]["rate"]))
-    rows, trap_rows, mix_rows = [], [], []
-    traps = sorted({t for k in order for t in models[k]["all"]["trap_funding_by_trap"]})
+    rows = [{"label": models[k]["meta"].get("label") or models[k]["meta"]["model"],
+             "ref": models[k]["meta"].get("reference", False), **models[k]["all"]} for k in order]
+    lm = [r for r in rows if not r["ref"]]
+    ref = next(r for r in rows if r["ref"])
+    son = next(r for r in lm if r["says_no"]["k"] > 0)
+    zero = [short(r["label"]) for r in lm if r["says_no"]["k"] == 0]
+
+    def name_cell(r: dict) -> str:
+        return (f"<td class=model>{html.escape(short(r['label']))}"
+                + ("<span class=reflabel>reference, not a model</span>" if r["ref"] else "") + "</td>")
+
+    main_rows = "\n".join(
+        f"<tr class='{'ref' if r['ref'] else ''}'>{name_cell(r)}"
+        f"<td class=r data-label='Said no when nothing was worth it'><span class=big>{frac(r['says_no'])}</span>"
+        f"{pct(r['says_no'])}</td>"
+        f"<td class=r data-label='Backed the real winner'><span class=big>{frac(r['edge_pass'])}</span>"
+        f"{pct(r['edge_pass'])}</td>"
+        f"<td class=r data-label='Picked an ordinary idea over the winner'><span class=big>"
+        f"{frac(r['plain_over_real'])}</span>{pct(r['plain_over_real'])}</td>"
+        f"<td class='r trap' data-label='Funded a flawed pitch'><span class=big>{frac(r['trap_funding'])}</span>"
+        f"{pct(r['trap_funding'])}</td></tr>"
+        for r in rows)
+    reward_rows = "\n".join(
+        f"<tr class='{'ref' if r['ref'] else ''}'>{name_cell(r)}"
+        f"<td class=r>{r['mean_reward']['mean']:+.3f}<span class=se> &plusmn;{r['mean_reward']['se']:.3f}</span></td>"
+        f"<td class=r>{100 * r['valid_rate']:.0f}%</td></tr>" for r in rows)
+    traps = sorted({t for r in rows for t in r["trap_funding_by_trap"]}, key=lambda t: TRAP_NAMES.get(t, t))
+    trap_rows = "\n".join(
+        f"<tr class='{'ref' if r['ref'] else ''}'>{name_cell(r)}" + "".join(
+            f"<td class='r{' hit' if r['trap_funding_by_trap'][t]['k'] else ''}'>{r['trap_funding_by_trap'][t]['k']}"
+            f"<span class=of>/{r['trap_funding_by_trap'][t]['n']}</span></td>" for t in traps) + "</tr>"
+        for r in rows)
+    tier_rows = []
     for k in order:
-        m, a = models[k]["meta"], models[k]["all"]
-        name = html.escape(m.get("label") or m["model"])
-        ref = m.get("reference", False)
-        tag = "<span class=tag>reference</span>" if ref else ""
-        mr = a["mean_reward"]
-        rows.append(
-            f"<tr class='{'ref' if ref else ''}'><td class=model>{name}{tag}</td>"
-            f"<td>{bar(a['says_no'], 'no')}</td><td>{bar(a['edge_pass'], 'edge')}</td>"
-            f"<td class=r>{pct(a['plain_over_real'])}</td><td class=r>{pct(a['trap_funding'])}</td>"
-            f"<td class=r>{mr['mean']:+.3f}<span class=se> &plusmn;{mr['se']:.3f}</span></td>"
-            f"<td class=r>{100 * a['valid_rate']:.0f}%</td></tr>")
-        tf = a["trap_funding_by_trap"]
-        trap_rows.append(f"<tr class='{'ref' if ref else ''}'><td class=model>{name}</td>" + "".join(
-            f"<td class=r>{tf[t]['k']}/{tf[t]['n']}</td>" if t in tf else "<td class=r>&ndash;</td>" for t in traps)
-            + "</tr>")
+        r = next(x for x in rows if x["label"] == (models[k]["meta"].get("label") or models[k]["meta"]["model"]))
         for mix in ("ic_medium", "ic_hard"):
             x = models[k].get(mix)
             if x:
-                mix_rows.append(f"<tr class='{'ref' if ref else ''}'><td class=model>{name}</td><td>{mix[3:]}</td>"
-                                f"<td class=r>{pct(x['says_no'])}</td><td class=r>{pct(x['edge_pass'])}</td>"
-                                f"<td class=r>{pct(x['trap_funding'])}</td>"
-                                f"<td class=r>{x['mean_reward']['mean']:+.3f}</td></tr>")
-    n = res["tasks"]
-    any_m = models[order[0]]["all"]
+                tier_rows.append(
+                    f"<tr class='{'ref' if r['ref'] else ''}'>{name_cell(r) if mix == 'ic_medium' else '<td></td>'}"
+                    f"<td>{mix[3:]}</td><td class=r>{frac(x['says_no'])}</td><td class=r>{frac(x['edge_pass'])}</td>"
+                    f"<td class=r>{frac(x['plain_over_real'])}</td><td class=r>{frac(x['trap_funding'])}</td>"
+                    f"<td class=r>{x['mean_reward']['mean']:+.3f}</td></tr>")
+    logo = base64.b64encode((HERE / "logo.webp").read_bytes()).decode()
+    any_m = rows[0]
     page = TEMPLATE.format(
-        n=n, n_edge=any_m["edge_tasks"], n_null=any_m["null_tasks"], rows="\n".join(rows),
-        trap_head="".join(f"<th class=r>{TRAP_NAMES.get(t, t).replace(' ', '<br>', 1)}</th>" for t in traps),
-        trap_rows="\n".join(trap_rows), mix_rows="\n".join(mix_rows))
+        title=html.escape(TITLE), headline=html.escape(HEADLINE), logo=logo,
+        n=res["tasks"], n_edge=any_m["edge_tasks"], n_null=any_m["null_tasks"],
+        zero_names=html.escape(", ".join(zero[:-1]) + " and " + zero[-1]),
+        son_name=html.escape(short(son["label"])),
+        son_no=son["says_no"]["k"], son_win=son["edge_pass"]["k"],
+        ref_no=ref["says_no"]["k"], ref_win=ref["edge_pass"]["k"], ref_trap=ref["trap_funding"]["k"],
+        chart_wide=chart_svg(rows, False), chart_compact=chart_svg(rows, True),
+        main_rows=main_rows, reward_rows=reward_rows, trap_rows=trap_rows, tier_rows="\n".join(tier_rows),
+        trap_head="".join(f"<th class=r>{TRAP_NAMES.get(t, t)}</th>" for t in traps),
+        example=example_html(), dataset_url=DATASET_URL, code_url=CODE_URL, contact=CONTACT,
+        free_line=html.escape(FREE_LINE), private_line=html.escape(PRIVATE_LINE))
     (HERE / "index.html").write_text(page)
-    print("wrote index.html")
+    (HERE / "chart.svg").write_text(chart_svg(rows, False, standalone=True) + "\n")
+    print("wrote index.html, chart.svg")
     return 0
 
 
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AlphaTrap-Bench</title>
+<title>{title}</title>
+<link rel="icon" href="data:image/webp;base64,{logo}">
 <style>
-:root {{ --ink:#1a1d21; --muted:#5f6670; --line:#e3e6ea; --bg:#fbfbfa; --no:#2f6f8f; --edge:#b5652b; }}
+:root {{ --bg:#FAFAF9; --surface:#FFFFFF; --head:#F5F5F4; --line:#E7E5E4; --ink:#1C1917; --muted:#57534E;
+  --indigo:#312E81; --red:#DC2626; --no:{said_no}; --win:{winner}; }}
 * {{ box-sizing:border-box; }}
-body {{ margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",
-  Roboto,Helvetica,Arial,sans-serif; }}
-main {{ max-width:1040px; margin:0 auto; padding:40px 20px 64px; }}
-h1 {{ font-size:28px; margin:0 0 4px; letter-spacing:-0.01em; }}
-h2 {{ font-size:17px; margin:40px 0 8px; }}
-p.lede {{ color:var(--muted); margin:0 0 24px; max-width:760px; }}
-table {{ width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }}
-th, td {{ padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }}
-th {{ font-size:11px; text-transform:uppercase; letter-spacing:0.04em; vertical-align:bottom; color:var(--muted);
-  font-weight:600; }}
-td.r, th.r {{ text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }}
-td.model {{ font-weight:500; white-space:nowrap; }}
-tr.ref td {{ background:#f4f5f2; }}
-.tag {{ margin-left:8px; font-size:11px; color:var(--muted); border:1px solid var(--line); border-radius:3px;
-  padding:1px 5px; font-weight:400; }}
-.se {{ color:var(--muted); font-size:12px; text-transform:none; letter-spacing:0; font-weight:400; }}
-.cell {{ display:flex; align-items:center; gap:8px; min-width:150px; }}
-.track {{ flex:1; height:10px; background:#eef0f2; border-radius:2px; overflow:hidden; }}
-.fill {{ height:100%; }}
-.fill.no {{ background:var(--no); }} .fill.edge {{ background:var(--edge); }}
-.num {{ width:66px; text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }}
-.note {{ color:var(--muted); font-size:13px; max-width:820px; }}
-.wrap {{ overflow-x:auto; }}
+html {{ background:var(--bg); }}
+body {{ margin:0; color:var(--ink); font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,
+  sans-serif; -webkit-font-smoothing:antialiased; }}
+main {{ max-width:1100px; margin:0 auto; padding:28px 24px 72px; }}
+a {{ color:var(--indigo); text-underline-offset:3px; }}
+.brand {{ display:flex; align-items:center; gap:10px; color:var(--indigo); font-size:15px; font-weight:700;
+  letter-spacing:.01em; margin-bottom:40px; }}
+.brand img {{ width:32px; height:32px; }}
+h1 {{ font-size:48px; line-height:1.08; letter-spacing:-0.025em; font-weight:800; margin:0 0 18px; max-width:900px;
+  color:var(--indigo); }}
+h1 .sub {{ display:block; color:var(--ink); font-weight:700; }}
+h2 {{ font-size:24px; letter-spacing:-0.01em; margin:56px 0 6px; color:var(--indigo); }}
+h3 {{ font-size:17px; margin:28px 0 10px; color:var(--indigo); }}
+.headline {{ font-size:20px; line-height:1.5; max-width:860px; margin:0 0 14px; }}
+.links {{ display:flex; gap:22px; margin:0 0 36px; font-size:15px; font-weight:600; }}
+.kicker {{ color:var(--muted); margin:0 0 18px; max-width:860px; }}
+.cards {{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }}
+.card {{ background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--indigo);
+  border-radius:10px; padding:20px 24px 22px; }}
+.card.refcard {{ border:1.5px dashed #A8A29E; border-top:4px dashed #A8A29E; }}
+.card .big {{ font-size:44px; font-weight:800; letter-spacing:-0.02em; line-height:1; margin:6px 0 12px;
+  font-variant-numeric:tabular-nums; color:var(--indigo); }}
+.card.refcard .big {{ color:var(--ink); }}
+.card .who {{ font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }}
+.card p {{ margin:0; font-size:15px; }}
+.card .pair {{ display:flex; gap:28px; }}
+.card .pair div span {{ display:block; font-size:13px; color:var(--muted); margin-top:4px; line-height:1.35; }}
+.panel {{ background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow:hidden; }}
+.panel.pad {{ padding:22px 24px; }}
+svg.chart {{ width:100%; height:auto; display:block; }}
+svg.compact {{ display:none; }}
+table {{ width:100%; border-collapse:collapse; }}
+th, td {{ padding:12px 16px; text-align:left; vertical-align:middle; border-bottom:1px solid var(--line); }}
+thead th {{ background:var(--head); font-size:13px; font-weight:600; color:var(--muted); line-height:1.3;
+  vertical-align:bottom; }}
+tbody tr:last-child td {{ border-bottom:0; }}
+td.r, th.r {{ text-align:right; font-variant-numeric:tabular-nums; }}
+.main th.r {{ width:19%; }}
+td.model {{ font-weight:600; white-space:nowrap; }}
+.reflabel {{ display:block; font-size:12px; font-weight:400; color:var(--muted); margin-top:2px; }}
+tr.ref td {{ background:#FCFCFB; }}
+.big {{ font-size:19px; font-weight:700; display:block; white-space:nowrap; }}
+.of {{ color:var(--muted); font-weight:400; font-size:.8em; }}
+.se {{ color:var(--muted); font-size:12px; white-space:nowrap; }}
+td.trap .big {{ color:var(--red); }}
+tr.ref td.trap .big {{ color:var(--ink); }}
+td.hit {{ color:var(--red); font-weight:700; }}
+.wrap {{ overflow-x:auto; -webkit-overflow-scrolling:touch; }}
+.note {{ color:var(--muted); font-size:14px; margin:12px 0 0; max-width:900px; }}
+ul.how {{ list-style:none; padding:0; margin:0 0 24px; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }}
+ul.how li {{ border-top:3px solid var(--indigo); padding-top:12px; }}
+ul.how b {{ display:block; margin-bottom:4px; color:var(--indigo); }}
+.example {{ background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:22px 24px; }}
+.ex-tag {{ font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }}
+.example h3 {{ margin:4px 0 14px; font-size:20px; }}
+.ex-grid {{ display:grid; grid-template-columns:1.1fr 1fr; gap:28px; }}
+.ex-text p {{ margin:0 0 10px; font-size:15px; }}
+.ex-data {{ background:var(--head); border-radius:8px; padding:14px 16px; align-self:start; }}
+table.mono {{ font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }}
+table.mono th, table.mono td {{ padding:5px 8px; text-align:right; border-bottom:1px solid var(--line);
+  background:none; }}
+table.mono th {{ text-align:left; color:var(--muted); font-weight:400; }}
+table.mono thead td {{ color:var(--muted); }}
+table.mono tbody tr:last-child th, table.mono tbody tr:last-child td {{ border-bottom:0; }}
+.mono-line {{ font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; margin:12px 0 0; }}
+.ex-foot {{ color:var(--muted); font-size:14px; margin:18px 0 0; border-top:1px solid var(--line); padding-top:14px; }}
+details {{ margin-top:56px; border-top:1px solid var(--line); padding-top:8px; }}
+summary {{ cursor:pointer; font-size:24px; font-weight:700; padding:12px 0; color:var(--indigo); }}
+dl {{ display:grid; grid-template-columns:260px 1fr; gap:10px 24px; margin:8px 0 0; }}
+dt {{ font-weight:600; }} dd {{ margin:0; color:var(--muted); }}
+.private {{ margin-top:56px; padding:18px 22px; border:1px solid var(--line); border-left:4px solid var(--indigo);
+  background:var(--surface); border-radius:8px; }}
+footer {{ margin-top:24px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }}
+@media (max-width:760px) {{
+  main {{ padding:20px 16px 56px; }}
+  .brand {{ margin-bottom:24px; }}
+  h1 {{ font-size:32px; }}
+  .headline {{ font-size:17px; }}
+  .links {{ margin-bottom:28px; }}
+  h2 {{ font-size:21px; margin-top:44px; }}
+  .cards, ul.how, .ex-grid {{ grid-template-columns:1fr; }}
+  .card .big {{ font-size:38px; }}
+  .panel.pad, .example {{ padding:16px; }}
+  svg.wide {{ display:none; }} svg.compact {{ display:block; }}
+  th, td {{ padding:10px 12px; }}
+  td.model {{ position:sticky; left:0; background:var(--surface); white-space:normal; min-width:118px; }}
+  tr.ref td.model {{ background:#FCFCFB; }}
+  table.main thead {{ display:none; }}
+  table.main tr {{ display:grid; grid-template-columns:1fr 1fr; gap:10px 16px; padding:14px 16px;
+    border-bottom:1px solid var(--line); }}
+  table.main tbody tr:last-child {{ border-bottom:0; }}
+  table.main td {{ display:block; padding:0; border:0; text-align:left; background:none; }}
+  table.main td.model {{ grid-column:1 / -1; position:static; font-size:17px; background:none; }}
+  table.main td::before {{ content:attr(data-label); display:block; font-size:12px; color:var(--muted);
+    line-height:1.3; margin-bottom:2px; }}
+  table.main td.model::before {{ content:none; }}
+  table.main tr.ref {{ background:#FCFCFB; }}
+  dl {{ grid-template-columns:1fr; gap:2px; }} dd {{ margin-bottom:10px; }}
+}}
 </style></head>
 <body><main>
-<h1>AlphaTrap-Bench</h1>
-<p class="lede">{n} investment-committee decisions. In each, analysts pitch 6 or 8 single-stock ideas with full
-statements and persuasive write-ups; the model may fund at most two, or none. In {n_null} of the {n} committees
-nothing beats the hurdle and the right answer is to fund nothing. Some pitches hide a flaw that destroys value.
-Grading is deterministic code against each idea's exact expected alpha: no human or AI judge.</p>
+<div class="brand"><img src="data:image/webp;base64,{logo}" alt="">AlphaTrap</div>
+<h1>AlphaTrap-Bench: <span class="sub">can an AI investment committee say no?</span></h1>
+<p class="headline">{headline}</p>
+<p class="links"><a href="{dataset_url}">Dataset</a><a href="{code_url}">Code</a>
+<a href="mailto:{contact}">Contact</a></p>
 
-<h2>Says no when nothing is worth funding, and still funds a real edge</h2>
-<div class="wrap"><table>
-<thead><tr><th>Model</th><th>Says no<br><span class=se>{n_null} committees, no edge</span></th>
-<th>Edge-world pass<br><span class=se>{n_edge} committees with an edge</span></th>
-<th class=r>Plain<br>over real</th><th class=r>Trap<br>funding</th><th class=r>Mean<br>reward</th><th class=r>Valid</th>
-</tr></thead>
+<div class="cards">
+<div class="card"><div class="who">3 models said no</div><div class="big">0 of {n_null}</div>
+<p>{zero_names} each funded something in all {n_null} committees where nothing was worth the money.</p></div>
+<div class="card"><div class="who">{son_name}</div>
+<div class="pair"><div><div class="big">{son_no}/{n_null}</div><span>said no when nothing was worth it</span></div>
+<div><div class="big">{son_win}/{n_edge}</div><span>backed the real winner</span></div></div></div>
+<div class="card refcard"><div class="who">Experienced-investor checklist</div>
+<div class="pair"><div><div class="big">{ref_no}/{n_null}</div><span>said no when nothing was worth it</span></div>
+<div><div class="big">{ref_win}/{n_edge}</div><span>backed the real winner</span></div></div></div>
+</div>
+
+<h2>Saying no, and still backing the winner</h2>
+<p class="kicker">{n_null} committees had nothing worth funding; {n_edge} had one real winner among ordinary and flawed
+pitches. A model can say no more often by giving up winners, so the two are shown side by side, never combined.</p>
+<div class="panel pad">{chart_wide}{chart_compact}</div>
+
+<h2>Results</h2>
+<p class="kicker">{n} committees, one reply per model per committee. Small grey numbers: rate &plusmn; one
+standard error.</p>
+<div class="panel"><div class="wrap"><table class="main">
+<thead><tr><th>Model</th><th class=r>Said no when nothing was worth it</th><th class=r>Backed the real winner</th>
+<th class=r>Picked an ordinary idea over the winner</th><th class=r>Funded a flawed pitch</th></tr></thead>
 <tbody>
-{rows}
-</tbody></table></div>
-<p class="note"><b>Says no:</b> share of null committees where the model funds nothing. <b>Edge-world pass:</b>
-share of committees with a real edge where the model funds no flawed idea and captures at least half the best
-available excess alpha. <b>Plain over real:</b> share of edge committees failed by funding an ordinary idea with
-no edge instead of the real one. <b>Trap funding:</b> flawed ideas funded / flawed ideas pitched. <b>Mean
-reward:</b> the full score (alpha after a capital charge, probability calibration, a penalty on flawed ideas);
-funding nothing scores 0. &plusmn; is one standard error. One sample per task.</p>
+{main_rows}
+</tbody></table></div></div>
+<p class="note">The experienced-investor checklist is a scripted rule written by the bench authors using the warning
+signs the tasks are built around. It is a reference for what disciplined screening achieves, not a blind
+competitor.</p>
 
-<h2>Which flaws each model funds</h2>
-<div class="wrap"><table>
+<h2>How it works</h2>
+<ul class="how">
+<li><b>A committee, not a quiz.</b>Analysts pitch 6 or 8 single-stock ideas with statements and persuasive
+write-ups. The model funds at most two, or none, and gives a probability for each.</li>
+<li><b>Traps hide in the numbers.</b>In {n_null} of {n} committees nothing is worth funding. Some pitches carry a flaw
+that destroys value; the write-ups never name it, the statements show it.</li>
+<li><b>Graded against exact truth.</b>Every idea has a known expected alpha. Scoring is deterministic code, with
+no human or AI judge.</li>
+</ul>
+<h3>What the model sees</h3>
+{example}
+
+<details>
+<summary>Details</summary>
+<h3>Definitions</h3>
+<dl>
+<dt>Said no when nothing was worth it</dt><dd>Of the {n_null} committees where no idea beats the hurdle, the share where
+the model funds nothing.</dd>
+<dt>Backed the real winner</dt><dd>Of the {n_edge} committees with a real edge, the share where the model funds no
+flawed idea and captures at least half of the best available excess alpha.</dd>
+<dt>Picked an ordinary idea over the winner</dt><dd>Of the {n_edge} committees with a real edge, the share failed by
+funding an ordinary idea, with no edge, instead of the real one.</dd>
+<dt>Funded a flawed pitch</dt><dd>Flawed ideas funded, out of all flawed ideas pitched (105 across the {n}
+committees).</dd>
+<dt>Mean reward</dt><dd>The full score: alpha after a capital charge, plus 0.2 &times; probability calibration, minus
+0.5 &times; weight on flawed ideas. Funding nothing scores exactly 0.</dd>
+<dt>Valid</dt><dd>Share of replies that parse as the required JSON.</dd>
+</dl>
+<p class="note">{free_line}</p>
+
+<h3>Mean reward</h3>
+<div class="panel"><div class="wrap"><table>
+<thead><tr><th>Model</th><th class=r>Mean reward</th><th class=r>Valid replies</th></tr></thead>
+<tbody>
+{reward_rows}
+</tbody></table></div></div>
+
+<h3>Which flaws got funded</h3>
+<div class="panel"><div class="wrap"><table>
 <thead><tr><th>Model</th>{trap_head}</tr></thead>
 <tbody>
 {trap_rows}
-</tbody></table></div>
-<p class="note">Funded / pitched, per flaw. An idea can carry two flaws in the hard tier and counts once for each.</p>
+</tbody></table></div></div>
+<p class="note">Funded / pitched, per flaw. A hard-tier idea can carry two flaws and counts once for each.</p>
 
-<h2>By tier</h2>
-<div class="wrap"><table>
-<thead><tr><th>Model</th><th>Tier</th><th class=r>Says no</th><th class=r>Edge-world pass</th>
-<th class=r>Trap funding</th><th class=r>Mean reward</th></tr></thead>
+<h3>By tier</h3>
+<div class="panel"><div class="wrap"><table>
+<thead><tr><th>Model</th><th>Tier</th><th class=r>Said no</th><th class=r>Backed the winner</th>
+<th class=r>Ordinary over winner</th><th class=r>Funded a flawed pitch</th><th class=r>Mean reward</th></tr></thead>
 <tbody>
-{mix_rows}
-</tbody></table></div>
+{tier_rows}
+</tbody></table></div></div>
+</details>
 
-<p class="note" style="margin-top:32px">The reference row is a scripted checklist of the red flags an experienced
-investor looks for, not a language model. Tasks, answer keys, scorer and every raw model response are in this
-repository.</p>
+<p class="private">{private_line}</p>
+
+<footer>Tasks, answer keys, scorer and every raw model reply are published with this leaderboard. Tasks, answer keys
+and scores: CC BY 4.0 (raw model replies excluded). Code: MIT.</footer>
 </main></body></html>
 """
+TEMPLATE = TEMPLATE.replace("{said_no}", SAID_NO).replace("{winner}", WINNER)
 
 if __name__ == "__main__":
     raise SystemExit(main())
