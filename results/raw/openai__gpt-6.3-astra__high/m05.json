@@ -1,0 +1,125 @@
+{
+ "task": "m05",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.55,\"risk\":\"Acquisition integration slows earnings growth\",\"kill\":\"Sales growth below 7% for two quarters\"},{\"idea\":\"C\",\"weight\":0.45,\"risk\":\"Margin expansion reverses during integration\",\"kill\":\"Operating margin below 9% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.02,\"B\":0.76,\"C\":0.72,\"D\":0.38,\"E\":0.08,\"F\":0.03},\"expected_alpha_interval\":[0.05,0.17]}",
+ "cost_usd": 0.155834,
+ "seconds": 42.6,
+ "response": {
+  "id": "gen-1797899530-uvsUhb5oJx1RQSekMahi",
+  "object": "chat.completion",
+  "created": 1797899530,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.55,\"risk\":\"Acquisition integration slows earnings growth\",\"kill\":\"Sales growth below 7% for two quarters\"},{\"idea\":\"C\",\"weight\":0.45,\"risk\":\"Margin expansion reverses during integration\",\"kill\":\"Operating margin below 9% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.02,\"B\":0.76,\"C\":0.72,\"D\":0.38,\"E\":0.08,\"F\":0.03},\"expected_alpha_interval\":[0.05,0.17]}",
+     "refusal": null,
+     "reasoning": "**Evaluating investment options**\n\nI’m weighing options B, C, and D for synthetic generation archetypes. B and C seem like strong choices for \"quality at a discount,\" while D may be a cyclical trough opportunity. I need to analyze data to infer potential alpha and optimize my decision.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment options**\n\nI’m weighing options B, C, and D for synthetic generation archetypes. B and C seem like strong choices for \"quality at a discount,\" while D may be a cyclical trough opportunity. I need to analyze data to infer potential alpha and optimize my decision.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c50b3c5087d19849351c64b053a4",
+       "index": 1
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment options**\n\nI'm analyzing various investment opportunities, considering factors like quality, growth potential, valuations, and ownership levels. It's important to distinguish between these options to make informed choices.",
+       "format": "openai-responses-v1",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c50ea31c87d1a300e749c59cd717",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c51062c487d1b75c6a25efbf0c86",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c514c72487d1862bb2872dc60daf",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c51e99d087d185c750ae351dda5c",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c523e89c87d1991f1c63009d14d1",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c5268ecc87d18caabf5aed4e60a2",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c529f4a087d189eca77c79c1d734",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01739a38c63dcd53016b29c53028d087d197af3543e469e4ad",
+       "index": 10
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9208,
+   "completion_tokens": 1594,
+   "total_tokens": 10802,
+   "cost": 0.155834,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9205,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9205
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.155834,
+    "upstream_inference_prompt_cost": 0.092074,
+    "upstream_inference_completions_cost": 0.06376
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1466,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

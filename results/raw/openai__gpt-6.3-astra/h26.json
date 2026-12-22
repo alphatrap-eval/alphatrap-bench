@@ -1,0 +1,77 @@
+{
+ "task": "h26",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"D\",\"weight\":0.65,\"risk\":\"Persistent demand contraction\",\"kill\":\"Sales decline exceeds 5% YoY\"}],\"p_beats_hurdle\":{\"A\":0.19,\"B\":0.015,\"C\":0.09,\"D\":0.34,\"E\":0.01,\"F\":0.035,\"G\":0.075,\"H\":0.015},\"expected_alpha_interval\":[-0.035,0.085]}",
+ "cost_usd": 0.111274,
+ "seconds": 11.6,
+ "response": {
+  "id": "gen-1797893583-zyFXPsreloiMVy29dOeA",
+  "object": "chat.completion",
+  "created": 1797893583,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"D\",\"weight\":0.65,\"risk\":\"Persistent demand contraction\",\"kill\":\"Sales decline exceeds 5% YoY\"}],\"p_beats_hurdle\":{\"A\":0.19,\"B\":0.015,\"C\":0.09,\"D\":0.34,\"E\":0.01,\"F\":0.035,\"G\":0.075,\"H\":0.015},\"expected_alpha_interval\":[-0.035,0.085]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0351fc29de4a545e016b29add0306c87d1b82e5844c148d7ec",
+       "index": 0
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating options**\n\nI'm analyzing some companies but noting a trend of mixed performance. Sales for Company D are weak, while Company A has shown slow growth. Cash conversion for A is dropping, meanwhile C looks strong, but margins might be peaking. I think D is the only option left.",
+       "format": "openai-responses-v1",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0351fc29de4a545e016b29add7475c87d1a86f670b6b2fc38f",
+       "index": 2
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9780,
+   "completion_tokens": 337,
+   "total_tokens": 10117,
+   "cost": 0.111274,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9777,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9777
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.111274,
+    "upstream_inference_prompt_cost": 0.097794,
+    "upstream_inference_completions_cost": 0.01348
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 231,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

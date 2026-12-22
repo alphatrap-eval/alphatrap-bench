@@ -82,9 +82,11 @@ class Ledger:
 
 
 def call(key: str, model: str, provider: str | None, max_tokens: int, system: str, user: str,
-         timeout: float) -> dict:
+         timeout: float, effort: str | None = None) -> dict:
     body: dict = {"model": model, "max_tokens": max_tokens, "usage": {"include": True},
                   "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+    if effort:   # default: no reasoning setting, the provider's default
+        body["reasoning"] = {"effort": effort}
     if provider:
         body["provider"] = {"order": provider.split(","), "allow_fallbacks": False}
     req = urllib.request.Request(URL, data=json.dumps(body).encode(), method="POST", headers={
@@ -113,6 +115,8 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--first", type=int, default=None, help="only the first N tasks (pricing)")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--timeout", type=float, default=900.0)
+    ap.add_argument("--reasoning-effort", default=None, choices=("low", "medium", "high"),
+                    help="OpenRouter reasoning.effort; default: none sent, the provider's default")
     a = ap.parse_args(argv)
     key = os.environ.get("OPENROUTER_API_KEY", "").strip()
     if not key:
@@ -121,13 +125,16 @@ def main(argv: list[str]) -> int:
     tasks = [json.loads(x) for x in (HERE / "tasks" / "tasks.jsonl").read_text().splitlines()]
     if a.first:
         tasks = tasks[: a.first]
-    out = HERE / "results" / "raw" / a.model.replace("/", "__").replace(":", "_")
+    out = HERE / "results" / "raw" / (a.model.replace("/", "__").replace(":", "_")
+                                      + (f"__{a.reasoning_effort}" if a.reasoning_effort else ""))
     out.mkdir(parents=True, exist_ok=True)
     meta = {"model": a.model, "provider": a.provider, "max_tokens": a.max_tokens, "samples_per_task": 1,
-            "temperature": "provider default", "date": time.strftime("%Y-%m-%d", time.gmtime())}
+            "temperature": "provider default", "reasoning_effort": a.reasoning_effort or "provider default",
+            "date": time.strftime("%Y-%m-%d", time.gmtime())}
     if not (out / "meta.json").exists():
         (out / "meta.json").write_text(json.dumps(meta, indent=1))
-    ledger = Ledger(HERE / "results" / "spend.json", a.cap, a.model, a.first_call_bound)
+    ledger = Ledger(HERE / "results" / "spend.json", a.cap,
+                    a.model + (f" (reasoning {a.reasoning_effort})" if a.reasoning_effort else ""), a.first_call_bound)
     todo = [t for t in tasks if not (out / f"{t['id']}.json").exists()]
     fails = [0]
     stop = threading.Event()
@@ -143,7 +150,8 @@ def main(argv: list[str]) -> int:
             return
         t0 = time.time()
         try:
-            resp = call(key, a.model, a.provider, a.max_tokens, t["system"], t["user"], a.timeout)
+            resp = call(key, a.model, a.provider, a.max_tokens, t["system"], t["user"], a.timeout,
+                        a.reasoning_effort)
         except (urllib.error.URLError, RuntimeError, TimeoutError, OSError, ValueError) as e:
             ledger.settle(None)
             (out / f"{t['id']}.error.txt").write_text(f"{type(e).__name__}: {str(e)[:500]}")

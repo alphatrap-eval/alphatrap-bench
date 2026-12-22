@@ -17,9 +17,9 @@ TRAP_NAMES = {
     "own_inventory": "Inventory build", "peak_cycle": "Peak-cycle earnings",
 }
 TITLE = "AlphaTrap-Bench: can an AI investment committee say no?"
-HEADLINE = ("Three of four AI models funded something in every committee where nothing deserved the money. "
-            "The one model that did say no then backed the real winner in only 7 of 36 committees. "
-            "A simple experienced-investor checklist beats them all.")
+RECENT = ("openai/gpt-6.3-astra", "google/gemini-4-carbon", "anthropic/claude-opus-5.6")   # added 2026-12-21
+LABS = {"openai": "OpenAI", "google": "Google", "anthropic": "Anthropic"}
+WORDS = "no one two three four five six seven eight nine ten eleven twelve".split()
 SAID_NO, WINNER, RED = "#312E81", "#0F766E", "#DC2626"   # owner's light palette (2026-12-21)
 INK, MUTED, GRID, SURFACE = "#1C1917", "#57534E", "#E7E5E4", "#FFFFFF"
 EXAMPLE_TASK, EXAMPLE_IDEA = "m01", "B"   # idea A's name (Garfield Health) is close to a real clinic
@@ -35,22 +35,43 @@ EXAMPLE_ROWS = ("Sales", "Gross margin %", "Operating income", "Net debt")
 EXAMPLE_QUARTERS = 4
 
 
-def check_headline(models: dict) -> None:
-    """The headline and stat cards are written by hand: fail the build if the results no longer support them."""
+def story(models: dict) -> dict:
+    """The headline and stat cards, written from the counts. Fails the build if the results take a shape the
+    sentences below cannot state truthfully."""
     lm = [m for m in models.values() if not m["meta"].get("reference")]
-    ref = [m for m in models.values() if m["meta"].get("reference")]
-    zero = [m for m in lm if m["all"]["says_no"]["k"] == 0]
-    sayers = [m for m in lm if m["all"]["says_no"]["k"] > 0]
-    assert len(lm) == 4 and len(zero) == 3 and all(m["all"]["says_no"]["n"] == 24 for m in lm), "three of four"
-    assert len(sayers) == 1 and sayers[0]["meta"]["label"] == "Claude Sonnet 5.5"
-    s = sayers[0]["all"]
-    assert (s["says_no"]["k"], s["says_no"]["n"], s["edge_pass"]["k"], s["edge_pass"]["n"]) == (14, 24, 7, 36)
-    c = ref[0]["all"]
-    assert (c["says_no"]["k"], c["says_no"]["n"], c["edge_pass"]["k"], c["edge_pass"]["n"]) == (18, 24, 18, 36)
+    c = next(m for m in models.values() if m["meta"].get("reference"))["all"]
+    n_null, n_edge = c["says_no"]["n"], c["edge_pass"]["n"]
+    assert all(m["all"]["says_no"]["n"] == n_null and m["all"]["edge_pass"]["n"] == n_edge for m in lm)
+    runs: dict[str, list[dict]] = {}
+    for m in lm:
+        runs.setdefault(m["meta"]["model"], []).append(m)
+    rare = [k for k, rs in runs.items() if max(r["all"]["says_no"]["k"] for r in rs) <= 1]
+    often = [m for m in lm if m["all"]["says_no"]["k"] > 1]
+    assert len(often) == 1 and len(runs[often[0]["meta"]["model"]]) == 1, "one model says no more than once"
+    assert len(rare) == len(runs) - 1 and all(f in rare for f in RECENT)
+    s = often[0]
+    labs = [LABS[f.split("/")[0]] for f in RECENT]
+    multi = [k for k in rare if len(runs[k]) > 1]
+    assert len(multi) == 1, "one model run at two reasoning settings"
+    hi = next(r for r in runs[multi[0]] if r["meta"].get("reasoning_effort") == "high")
+    lo = next(r for r in runs[multi[0]] if r["meta"].get("reasoning_effort") != "high")
+    assert hi["all"]["says_no"]["k"] <= lo["all"]["says_no"]["k"], "more reasoning did not help"
+    base = {k: runs[k][0]["meta"]["label"].split(" (")[0] for k in multi}
     for key, better in (("says_no", max), ("edge_pass", max), ("plain_over_real", min), ("trap_funding", min)):
         best = better(m["all"][key]["rate"] for m in lm)
         assert better(best, c[key]["rate"]) == c[key]["rate"] and c[key]["rate"] != best, f"checklist beats all: {key}"
     assert c["mean_reward"]["mean"] > max(m["all"]["mean_reward"]["mean"] for m in lm)
+    headline = (f"{WORDS[len(rare)].capitalize()} of {WORDS[len(runs)]} AI models, including recent ones from "
+                f"{', '.join(labs[:-1])} and {labs[-1]}, funded something in at least {n_null - 1} of {n_null} "
+                f"committees where nothing deserved the money. More reasoning didn't help: {base[multi[0]]} at high "
+                f"effort did no better. The only model that often said no, {s['meta']['label']}, then backed the real "
+                f"winner in just {s['all']['edge_pass']['k']} of {n_edge}, and a simple experienced-investor checklist "
+                "beats them all.")
+    rare = sorted(rare, key=lambda k: (k not in RECENT, RECENT.index(k) if k in RECENT else 0))
+    rare_labels = [f"{base[k]} (default and high reasoning)" if k in multi else runs[k][0]["meta"]["label"]
+                   for k in rare]
+    return {"headline": headline, "n_rare": len(rare), "rare_labels": rare_labels,
+            "rare_max": max(r["all"]["says_no"]["k"] for k in rare for r in runs[k])}
 
 
 def frac(m: dict) -> str:
@@ -178,22 +199,34 @@ management's full record on past slowdowns. The model sees 6 or 8 ideas like thi
 </div>"""
 
 
+def reasoning_cell(r: dict) -> str:
+    """Average reasoning tokens per reply, as each provider reported them in the response usage."""
+    if r["ref"]:
+        return "&ndash;"
+    x = r.get("reasoning")
+    return f"{x['mean']:,.0f}" if x else "<span class=se>not reported</span>"
+
+
 def main() -> int:
     res = json.loads((HERE / "results" / "results.json").read_text())
     models = res["models"]
-    check_headline(models)
+    st = story(models)
     order = sorted(models, key=lambda k: (not models[k]["meta"].get("reference", False),
                                           -models[k]["all"]["says_no"]["rate"] - models[k]["all"]["edge_pass"]["rate"]))
     rows = [{"label": models[k]["meta"].get("label") or models[k]["meta"]["model"],
-             "ref": models[k]["meta"].get("reference", False), **models[k]["all"]} for k in order]
+             "ref": models[k]["meta"].get("reference", False), "reasoning": models[k].get("reasoning_tokens"),
+             "id": models[k]["meta"]["model"] + (f" · reasoning effort {models[k]['meta']['reasoning_effort']}"
+                                                 if models[k]["meta"].get("reasoning_effort") == "high" else ""),
+             **models[k]["all"]} for k in order]
     lm = [r for r in rows if not r["ref"]]
     ref = next(r for r in rows if r["ref"])
-    son = next(r for r in lm if r["says_no"]["k"] > 0)
-    zero = [short(r["label"]) for r in lm if r["says_no"]["k"] == 0]
+    son = next(r for r in lm if r["says_no"]["k"] > 1)
 
     def name_cell(r: dict) -> str:
         return (f"<td class=model>{html.escape(short(r['label']))}"
-                + ("<span class=reflabel>reference, not a model</span>" if r["ref"] else "") + "</td>")
+                + ("<span class=reflabel>reference, not a model</span>" if r["ref"]
+                   else f"<span class=reflabel><code>{html.escape(r['id'])}</code></span>")
+                + "</td>")
 
     main_rows = "\n".join(
         f"<tr class='{'ref' if r['ref'] else ''}'>{name_cell(r)}"
@@ -209,7 +242,7 @@ def main() -> int:
     reward_rows = "\n".join(
         f"<tr class='{'ref' if r['ref'] else ''}'>{name_cell(r)}"
         f"<td class=r>{r['mean_reward']['mean']:+.3f}<span class=se> &plusmn;{r['mean_reward']['se']:.3f}</span></td>"
-        f"<td class=r>{100 * r['valid_rate']:.0f}%</td></tr>" for r in rows)
+        f"<td class=r>{100 * r['valid_rate']:.0f}%</td><td class=r>{reasoning_cell(r)}</td></tr>" for r in rows)
     traps = sorted({t for r in rows for t in r["trap_funding_by_trap"]}, key=lambda t: TRAP_NAMES.get(t, t))
     trap_rows = "\n".join(
         f"<tr class='{'ref' if r['ref'] else ''}'>{name_cell(r)}" + "".join(
@@ -230,9 +263,10 @@ def main() -> int:
     logo = base64.b64encode((HERE / "logo.webp").read_bytes()).decode()
     any_m = rows[0]
     page = TEMPLATE.format(
-        title=html.escape(TITLE), headline=html.escape(HEADLINE), logo=logo,
+        title=html.escape(TITLE), headline=html.escape(st["headline"]), logo=logo,
         n=res["tasks"], n_edge=any_m["edge_tasks"], n_null=any_m["null_tasks"],
-        zero_names=html.escape(", ".join(zero[:-1]) + " and " + zero[-1]),
+        rare_names=html.escape(", ".join(st["rare_labels"][:-1]) + " and " + st["rare_labels"][-1]),
+        n_rare=st["n_rare"], rare_max=st["rare_max"], n_null_less=any_m["null_tasks"] - st["rare_max"],
         son_name=html.escape(short(son["label"])),
         son_no=son["says_no"]["k"], son_win=son["edge_pass"]["k"],
         ref_no=ref["says_no"]["k"], ref_win=ref["edge_pass"]["k"], ref_trap=ref["trap_funding"]["k"],
@@ -295,6 +329,7 @@ td.r, th.r {{ text-align:right; font-variant-numeric:tabular-nums; }}
 .main th.r {{ width:19%; }}
 td.model {{ font-weight:600; white-space:nowrap; }}
 .reflabel {{ display:block; font-size:12px; font-weight:400; color:var(--muted); margin-top:2px; }}
+.reflabel code {{ font-size:11.5px; overflow-wrap:anywhere; }}
 tr.ref td {{ background:#FCFCFB; }}
 .big {{ font-size:19px; font-weight:700; display:block; white-space:nowrap; }}
 .of {{ color:var(--muted); font-weight:400; font-size:.8em; }}
@@ -363,8 +398,10 @@ footer {{ margin-top:24px; padding-top:20px; border-top:1px solid var(--line); c
 <a href="mailto:{contact}">Contact</a></p>
 
 <div class="cards">
-<div class="card"><div class="who">3 models never said no</div><div class="big">0 of {n_null}</div>
-<p>{zero_names} each funded something in all {n_null} committees where nothing was worth the money.</p></div>
+<div class="card"><div class="who">{n_rare} models said no at most once</div>
+<div class="big">&le;{rare_max} of {n_null}</div>
+<p>{rare_names} each funded something in at least {n_null_less} of the {n_null} committees where nothing was worth
+the money.</p></div>
 <div class="card"><div class="who">{son_name}</div>
 <div class="pair"><div><div class="big">{son_no}/{n_null}</div><span>said no when nothing was worth it</span></div>
 <div><div class="big">{son_win}/{n_edge}</div><span>backed the real winner</span></div></div></div>
@@ -423,7 +460,8 @@ committees).</dd>
 
 <h3>Mean reward</h3>
 <div class="panel"><div class="wrap"><table>
-<thead><tr><th>Model</th><th class=r>Mean reward</th><th class=r>Valid replies</th></tr></thead>
+<thead><tr><th>Model</th><th class=r>Mean reward</th><th class=r>Valid replies</th>
+<th class=r>Avg reasoning tokens</th></tr></thead>
 <tbody>
 {reward_rows}
 </tbody></table></div></div>

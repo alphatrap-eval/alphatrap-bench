@@ -1,0 +1,65 @@
+{
+ "task": "h18",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Margin recovery stalls during acquisition integration\",\"kill\":\"Gross margin below 31.5% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.67,\"B\":0.13,\"C\":0.035,\"D\":0.015,\"E\":0.055,\"F\":0.02,\"G\":0.045,\"H\":0.22},\"expected_alpha_interval\":[0.02,0.15]}",
+ "cost_usd": 0.106184,
+ "seconds": 19.9,
+ "response": {
+  "id": "gen-1797893554-B4X7f46TtIq8tUk9YQP7",
+  "object": "chat.completion",
+  "created": 1797893554,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Margin recovery stalls during acquisition integration\",\"kill\":\"Gross margin below 31.5% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.67,\"B\":0.13,\"C\":0.035,\"D\":0.015,\"E\":0.055,\"F\":0.02,\"G\":0.045,\"H\":0.22},\"expected_alpha_interval\":[0.02,0.15]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_074c01fb6b99740a016b29adb35b9c87d19c68eec9e8d42036",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9851,
+   "completion_tokens": 192,
+   "total_tokens": 10043,
+   "cost": 0.106184,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9848,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9848
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.106184,
+    "upstream_inference_prompt_cost": 0.098504,
+    "upstream_inference_completions_cost": 0.00768
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 81,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

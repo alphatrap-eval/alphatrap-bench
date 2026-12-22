@@ -1,0 +1,173 @@
+{
+ "task": "h27",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Peak-cycle margins and unreliable management guidance\",\"kill\":\"Operating margin below 17% or sales growth below 10%\"}],\"p_beats_hurdle\":{\"A\":0.025,\"B\":0.16,\"C\":0.005,\"D\":0.61,\"E\":0.105,\"F\":0.015,\"G\":0.025,\"H\":0.01},\"expected_alpha_interval\":[-0.06,0.19]}",
+ "cost_usd": 0.265814,
+ "seconds": 129.1,
+ "response": {
+  "id": "gen-1797900662-sq3cdGj3AD2w45tc3KB0",
+  "object": "chat.completion",
+  "created": 1797900662,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Peak-cycle margins and unreliable management guidance\",\"kill\":\"Operating margin below 17% or sales growth below 10%\"}],\"p_beats_hurdle\":{\"A\":0.025,\"B\":0.16,\"C\":0.005,\"D\":0.61,\"E\":0.105,\"F\":0.015,\"G\":0.025,\"H\":0.01},\"expected_alpha_interval\":[-0.06,0.19]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c977697087d19e1937b7554f01ef",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c97ad15487d1b4fc6edce330e276",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c987f77c87d1b71ea0200919c9f5",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c98b2b2c87d188f4afd4926526cd",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c991063c87d1b6eb2238d7063076",
+       "index": 4
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating working capital metrics**\n\nI'm assessing working capital, focusing on D, which seems solid compared to C. However, benchmarks might include misleading metrics. I need to explore how to identify these decoys effectively.",
+       "format": "openai-responses-v1",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9961cdc87d1ad05a72269eb829c",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c99e61dc87d1bd4a1e052f48e5e8",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9a79e0487d19a4450136c5a482e",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9ad5aec87d1acc15f2572d20ce6",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9b7907487d19bb512678594a8be",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9bf189887d1a1fbd9fdde01cc08",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9ca751487d18ad09a3172a63298",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9d20f1c87d1a1f750270bc0cc68",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9db6e8c87d1841b679e7c71f0d5",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9e5c24487d189f63d4a342dc02a",
+       "index": 15
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9e8277887d1806a7505ce75599a",
+       "index": 16
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9edc4c887d19999c69acb9092fb",
+       "index": 17
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b098c612755590c016b29c9f433d087d195cfb6bb91e85696",
+       "index": 18
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9730,
+   "completion_tokens": 4213,
+   "total_tokens": 13943,
+   "cost": 0.265814,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9727,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9727
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.265814,
+    "upstream_inference_prompt_cost": 0.097294,
+    "upstream_inference_completions_cost": 0.16852
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 4098,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

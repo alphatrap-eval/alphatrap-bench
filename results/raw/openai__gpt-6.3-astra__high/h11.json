@@ -1,0 +1,83 @@
+{
+ "task": "h11",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin reversal and persistent supply constraints\",\"kill\":\"Gross margin below 49% or inventory days above 80\"}],\"p_beats_hurdle\":{\"A\":0.008,\"B\":0.045,\"C\":0.84,\"D\":0.012,\"E\":0.003,\"F\":0.015,\"G\":0.035,\"H\":0.025},\"expected_alpha_interval\":[0.025,0.16]}",
+ "cost_usd": 0.123194,
+ "seconds": 21.4,
+ "response": {
+  "id": "gen-1797900276-G6cTpG3MUqfhd0AoFD4g",
+  "object": "chat.completion",
+  "created": 1797900276,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin reversal and persistent supply constraints\",\"kill\":\"Gross margin below 49% or inventory days above 80\"}],\"p_beats_hurdle\":{\"A\":0.008,\"B\":0.045,\"C\":0.84,\"D\":0.012,\"E\":0.003,\"F\":0.015,\"G\":0.035,\"H\":0.025},\"expected_alpha_interval\":[0.025,0.16]}",
+     "refusal": null,
+     "reasoning": "**Evaluating options for selection**\n\nI'm analyzing the potential choices. C stands out with strong metrics despite poor management. However, I need to evaluate the risks and assess if there might be hidden traps. Let's explore that further.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating options for selection**\n\nI'm analyzing the potential choices. C stands out with strong metrics despite poor management. However, I need to evaluate the risks and assess if there might be hidden traps. Let's explore that further.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05639cb7afd39081016b29c7f5fd9c87d1a32ad869e5239e88",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05639cb7afd39081016b29c7fbca5487d18e0286399e82a3b1",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05639cb7afd39081016b29c803446087d1ba6be851e0f7519e",
+       "index": 3
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9784,
+   "completion_tokens": 634,
+   "total_tokens": 10418,
+   "cost": 0.123194,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9781,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9781
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.123194,
+    "upstream_inference_prompt_cost": 0.097834,
+    "upstream_inference_completions_cost": 0.02536
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 522,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

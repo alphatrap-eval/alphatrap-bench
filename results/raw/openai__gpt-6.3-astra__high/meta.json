@@ -1,0 +1,10 @@
+{
+ "model": "openai/gpt-6.3-astra",
+ "provider": null,
+ "max_tokens": 64000,
+ "samples_per_task": 1,
+ "temperature": "provider default",
+ "reasoning_effort": "high",
+ "date": "2026-12-22",
+ "label": "GPT-6.3 Astra (high reasoning)"
+}

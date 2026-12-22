@@ -1,0 +1,65 @@
+{
+ "task": "h10",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Cyclical margin reversal and rising debt\",\"kill\":\"Gross margin falls two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.035,\"C\":0.065,\"D\":0.005,\"E\":0.035,\"F\":0.78,\"G\":0.075,\"H\":0.19},\"expected_alpha_interval\":[0.035,0.18]}",
+ "cost_usd": 0.104394,
+ "seconds": 4.3,
+ "response": {
+  "id": "gen-1797893534-7X0hgjKxBc4me6oDTR62",
+  "object": "chat.completion",
+  "created": 1797893534,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Cyclical margin reversal and rising debt\",\"kill\":\"Gross margin falls two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.035,\"C\":0.065,\"D\":0.005,\"E\":0.035,\"F\":0.78,\"G\":0.075,\"H\":0.19},\"expected_alpha_interval\":[0.035,0.18]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_075a9d297e87e556016b29ad9f5cf887d1a1cfa1d1afa005bc",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9844,
+   "completion_tokens": 149,
+   "total_tokens": 9993,
+   "cost": 0.104394,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9841,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9841
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.104394,
+    "upstream_inference_prompt_cost": 0.098434,
+    "upstream_inference_completions_cost": 0.00596
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 41,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

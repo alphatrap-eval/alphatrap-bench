@@ -1,0 +1,65 @@
+{
+ "task": "h14",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.75,\"risk\":\"Margin reversal and rising debt\",\"kill\":\"Operating margin falls below 19%\"}],\"p_beats_hurdle\":{\"A\":0.055,\"B\":0.42,\"C\":0.15,\"D\":0.095,\"E\":0.018,\"F\":0.012,\"G\":0.035,\"H\":0.16},\"expected_alpha_interval\":[-0.035,0.105]}",
+ "cost_usd": 0.106064,
+ "seconds": 7.8,
+ "response": {
+  "id": "gen-1797893542-AW4HRNG4iTnchZAHibh5",
+  "object": "chat.completion",
+  "created": 1797893542,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.75,\"risk\":\"Margin reversal and rising debt\",\"kill\":\"Operating margin falls below 19%\"}],\"p_beats_hurdle\":{\"A\":0.055,\"B\":0.42,\"C\":0.15,\"D\":0.095,\"E\":0.018,\"F\":0.012,\"G\":0.035,\"H\":0.16},\"expected_alpha_interval\":[-0.035,0.105]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_053a7da4aad5ea57016b29ada7860c87d184a8d2cc4478fd6f",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9723,
+   "completion_tokens": 221,
+   "total_tokens": 9944,
+   "cost": 0.106064,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9720,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9720
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.106064,
+    "upstream_inference_prompt_cost": 0.097224,
+    "upstream_inference_completions_cost": 0.00884
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 114,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

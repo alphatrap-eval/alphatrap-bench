@@ -1,0 +1,65 @@
+{
+ "task": "h09",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"B\",\"weight\":1.0,\"risk\":\"Margin compression offsets accelerating sales growth\",\"kill\":\"Gross margin below 38% with EPS downgrades\"}],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.66,\"C\":0.02,\"D\":0.035,\"E\":0.025,\"F\":0.075,\"G\":0.12,\"H\":0.025},\"expected_alpha_interval\":[0.025,0.16]}",
+ "cost_usd": 0.104484,
+ "seconds": 4.7,
+ "response": {
+  "id": "gen-1797893529-JNVgQHpkh2N6ZUlox7Qa",
+  "object": "chat.completion",
+  "created": 1797893529,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"B\",\"weight\":1.0,\"risk\":\"Margin compression offsets accelerating sales growth\",\"kill\":\"Gross margin below 38% with EPS downgrades\"}],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.66,\"C\":0.02,\"D\":0.035,\"E\":0.025,\"F\":0.075,\"G\":0.12,\"H\":0.025},\"expected_alpha_interval\":[0.025,0.16]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0fd15eb7a23dd077016b29ad9ac74c87d1893da694a30fcac9",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9841,
+   "completion_tokens": 152,
+   "total_tokens": 9993,
+   "cost": 0.104484,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9838,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9838
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.104484,
+    "upstream_inference_prompt_cost": 0.098404,
+    "upstream_inference_completions_cost": 0.00608
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 41,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

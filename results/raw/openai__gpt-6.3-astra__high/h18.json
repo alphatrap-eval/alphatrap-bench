@@ -1,0 +1,143 @@
+{
+ "task": "h18",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Acquisition integration reverses recent margin gains\",\"kill\":\"Operating margin below 7.5% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.72,\"B\":0.16,\"C\":0.018,\"D\":0.012,\"E\":0.035,\"F\":0.009,\"G\":0.04,\"H\":0.13},\"expected_alpha_interval\":[-0.025,0.18]}",
+ "cost_usd": 0.168744,
+ "seconds": 52.7,
+ "response": {
+  "id": "gen-1797900439-gZCa90SRxidYDaIAeZkp",
+  "object": "chat.completion",
+  "created": 1797900439,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Acquisition integration reverses recent margin gains\",\"kill\":\"Operating margin below 7.5% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.72,\"B\":0.16,\"C\":0.018,\"D\":0.012,\"E\":0.035,\"F\":0.009,\"G\":0.04,\"H\":0.13},\"expected_alpha_interval\":[-0.025,0.18]}",
+     "refusal": null,
+     "reasoning": "**Analyzing latent benchmarks**\n\nI'm considering how to evaluate the highest latent synthetic benchmarks. I'll focus on the generator and potential traps while taking a careful look at options A and B. This requires thorough analysis.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing latent benchmarks**\n\nI'm considering how to evaluate the highest latent synthetic benchmarks. I'll focus on the generator and potential traps while taking a careful look at options A and B. This requires thorough analysis.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c898c28487d1aba6163108a5f54d",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c899e6d887d183f2e662047b0717",
+       "index": 2
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment potentials**\n\nI'm analyzing various investment options based on hype and performance indicators. I'll assess whether categories A and B are strong enough to generate returns and identify any statistical patterns that might help.",
+       "format": "openai-responses-v1",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8a37c6887d1b9a13c07484f988f",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8a6333087d1bb707481045bdcce",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8ae7b0c87d183a960c9bfbc04ec",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8b2f35887d1b8d3e442aa8fa9fe",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8b7374487d1b1cfc7b23fc6788d",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8c024cc87d1844aff6b22701fa6",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8c244fc87d1a6b4ab9d1adb5dbe",
+       "index": 10
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating margin thresholds**\n\nI'm considering expected alpha intervals and potential triggers related to gross margins. I'll need to decide how to address the risk of acquisition costs and their effects on margins.",
+       "format": "openai-responses-v1",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8c7e9f887d182f91f7094398337",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05aea5e3ea3958ec016b29c8ca9dc087d18bf9e0c16143aa05",
+       "index": 13
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9851,
+   "completion_tokens": 1756,
+   "total_tokens": 11607,
+   "cost": 0.168744,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9848,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9848
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.168744,
+    "upstream_inference_prompt_cost": 0.098504,
+    "upstream_inference_completions_cost": 0.07024
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1642,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

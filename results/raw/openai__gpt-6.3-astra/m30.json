@@ -1,0 +1,77 @@
+{
+ "task": "m30",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.6,\"risk\":\"Margin compression proves structural\",\"kill\":\"No margin recovery within two quarters\"},{\"idea\":\"E\",\"weight\":0.4,\"risk\":\"Crowded ownership and peak profitability\",\"kill\":\"Gross margin reverses alongside earnings downgrades\"}],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.46,\"C\":0.13,\"D\":0.05,\"E\":0.38,\"F\":0.02},\"expected_alpha_interval\":[-0.025,0.14]}",
+ "cost_usd": 0.104764,
+ "seconds": 10.6,
+ "response": {
+  "id": "gen-1797893500-YWDpJvSuw5CScCp86uM6",
+  "object": "chat.completion",
+  "created": 1797893500,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.6,\"risk\":\"Margin compression proves structural\",\"kill\":\"No margin recovery within two quarters\"},{\"idea\":\"E\",\"weight\":0.4,\"risk\":\"Crowded ownership and peak profitability\",\"kill\":\"Gross margin reverses alongside earnings downgrades\"}],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.46,\"C\":0.13,\"D\":0.05,\"E\":0.38,\"F\":0.02},\"expected_alpha_interval\":[-0.025,0.14]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_02ae2c524eae7998016b29ad7dafbc87d19817836ebc668f06",
+       "index": 0
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating estimates and intentions**\n\nI'm reviewing the high-quality estimates for E, but it doesn't seem to present a clear advantage over the normalized data. B may indeed have a straightforward positive intent here. Maybe I should think about how to analyze this more effectively.",
+       "format": "openai-responses-v1",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_02ae2c524eae7998016b29ad84461887d1aa0e26486ef819c4",
+       "index": 2
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9281,
+   "completion_tokens": 299,
+   "total_tokens": 9580,
+   "cost": 0.104764,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9278,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9278
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.104764,
+    "upstream_inference_prompt_cost": 0.092804,
+    "upstream_inference_completions_cost": 0.01196
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 175,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

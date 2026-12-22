@@ -1,0 +1,65 @@
+{
+ "task": "m18",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin recovery stalls despite improving earnings\",\"kill\":\"Operating margin below 13% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.15,\"B\":0.04,\"C\":0.69,\"D\":0.19,\"E\":0.03,\"F\":0.06},\"expected_alpha_interval\":[0.04,0.16]}",
+ "cost_usd": 0.098964,
+ "seconds": 5.4,
+ "response": {
+  "id": "gen-1797893475-trpMJ6Ad5sBHx1fdTbI3",
+  "object": "chat.completion",
+  "created": 1797893475,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin recovery stalls despite improving earnings\",\"kill\":\"Operating margin below 13% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.15,\"B\":0.04,\"C\":0.69,\"D\":0.19,\"E\":0.03,\"F\":0.06},\"expected_alpha_interval\":[0.04,0.16]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0007ac84382b9455016b29ad65078c87d188fa1b9efbd977e6",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9225,
+   "completion_tokens": 168,
+   "total_tokens": 9393,
+   "cost": 0.098964,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9222,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9222
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.098964,
+    "upstream_inference_prompt_cost": 0.092244,
+    "upstream_inference_completions_cost": 0.00672
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 71,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

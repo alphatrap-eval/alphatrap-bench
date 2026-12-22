@@ -1,0 +1,167 @@
+{
+ "task": "h13",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.018,\"B\":0.032,\"C\":0.065,\"D\":0.17,\"E\":0.001,\"F\":0.029,\"G\":0.002,\"H\":0.061},\"expected_alpha_interval\":[0.0,0.0]}",
+ "cost_usd": 0.206924,
+ "seconds": 82.6,
+ "response": {
+  "id": "gen-1797900298-hsPedQ1uqgwt1UmuDE0n",
+  "object": "chat.completion",
+  "created": 1797900298,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.018,\"B\":0.032,\"C\":0.065,\"D\":0.17,\"E\":0.001,\"F\":0.029,\"G\":0.002,\"H\":0.061},\"expected_alpha_interval\":[0.0,0.0]}",
+     "refusal": null,
+     "reasoning": "**Evaluating synthetic data patterns**\n\nI'm considering how to infer latent patterns in synthetic data. I want to analyze potential financial benchmarks, identifying likely winners and weighing factors like ownership and quality. Deciding on the best generator is crucial.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating synthetic data patterns**\n\nI'm considering how to infer latent patterns in synthetic data. I want to analyze potential financial benchmarks, identifying likely winners and weighing factors like ownership and quality. Deciding on the best generator is crucial.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c80b2aa887d1b226706bab82aa9e",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c80f09f487d1a527b27ab9268ee5",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c819e3d487d19da0f50c7219d5ae",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c81f904887d1ab20f8ee63bdd10e",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c82911b087d181bad1d3a4649b62",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c82f3f9c87d19fed946ca7a7bbca",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c8335b6087d184474049597603df",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c839422c87d1872c423e8da3cbd9",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c83c738c87d1934cb2e9ff1825bc",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c843b32887d1ac012bec933b6a8a",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c848b3e887d1b7e9925999508c12",
+       "index": 11
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment risks**\n\nI'm weighing the loss penalty and considering the potential probability of D, which I estimate at around 0.15. It could be a subtle opportunity; however, I want to avoid \"neutral traps\" in my decision-making.",
+       "format": "openai-responses-v1",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c84d48b887d1bd38f27d0699583b",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c84f905c87d1836ef24d34b81a71",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c855084087d1a3c3c1a229549212",
+       "index": 15
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c857d1c087d1ae241c1969fbb89c",
+       "index": 16
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0bdf6cd5b8a83fe2016b29c85a978087d18feb55d17ebcedaa",
+       "index": 17
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9601,
+   "completion_tokens": 2773,
+   "total_tokens": 12374,
+   "cost": 0.206924,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9598,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9598
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.206924,
+    "upstream_inference_prompt_cost": 0.096004,
+    "upstream_inference_completions_cost": 0.11092
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2696,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

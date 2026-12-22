@@ -1,0 +1,155 @@
+{
+ "task": "m19",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"E\",\"weight\":0.65,\"risk\":\"Crowded ownership and margin expansion stalling\",\"kill\":\"Operating margin below 14% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.04,\"B\":0.01,\"C\":0.17,\"D\":0.07,\"E\":0.37,\"F\":0.16},\"expected_alpha_interval\":[-0.035,0.09]}",
+ "cost_usd": 0.201604,
+ "seconds": 86.8,
+ "response": {
+  "id": "gen-1797899762-5ggvu4aNShRvbyGkcRIx",
+  "object": "chat.completion",
+  "created": 1797899762,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"E\",\"weight\":0.65,\"risk\":\"Crowded ownership and margin expansion stalling\",\"kill\":\"Operating margin below 14% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.04,\"B\":0.01,\"C\":0.17,\"D\":0.07,\"E\":0.37,\"F\":0.16},\"expected_alpha_interval\":[-0.035,0.09]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c5f3cd3087d191dc61ecbce22ee7",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c5facb4887d19182a476808d52fc",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c600d22887d1ad7a206bcd76dc32",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c607bc2c87d1bff534ede40ed160",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c60bf6d087d1bb67e777f700b934",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c614bdf887d18dc02204474d99d6",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c618bcec87d19cb02365d5ed6afb",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c61e027487d180948d24489d4d26",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c622068887d1953a3f8f96b6ae5f",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c62586a087d1b5cddd3fbcccea9c",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c62aa38087d1aeed1a26a9288144",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c6340b5c87d1bcabd2e4ea17c3ef",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c63892f087d1b20f3c4a4f4e4a70",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c63ce4ec87d1b9cf7afbb3e6f1a3",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c643157887d1b98ae946269a89e2",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e5d46a30431f9d8016b29c64621bc87d196053e41363ac322",
+       "index": 15
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9213,
+   "completion_tokens": 2737,
+   "total_tokens": 11950,
+   "cost": 0.201604,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9210,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9210
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.201604,
+    "upstream_inference_prompt_cost": 0.092124,
+    "upstream_inference_completions_cost": 0.10948
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2636,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

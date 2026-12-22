@@ -206,18 +206,25 @@ def load_keys() -> dict[str, dict]:
 
 def score_model(folder: Path, keys: dict[str, dict]) -> dict:
     """Score one model's folder of raw responses (<task id>.json, each with a "reply" field)."""
-    scores, ks, per_task, missing = [], [], {}, []
+    scores, ks, per_task, missing, reasoning = [], [], {}, [], []
     for tid, k in keys.items():
         f = folder / f"{tid}.json"
         if not f.exists():
             missing.append(tid)
             continue
-        s = score_reply(json.loads(f.read_text())["reply"], k)
+        raw = json.loads(f.read_text())
+        u = (raw.get("response") or {}).get("usage") or {}
+        r = (u.get("completion_tokens_details") or {}).get("reasoning_tokens")
+        if r is not None:
+            reasoning.append(int(r))
+        s = score_reply(raw["reply"], k)
         scores.append(s)
         ks.append(k)
         per_task[tid] = {"reward": round(s["reward"], 6), "passed": s["passed"], "valid": s["valid"],
                          "funded": s["funded"]}
-    out: dict = {"missing": missing}
+    out: dict = {"missing": missing,
+                 "reasoning_tokens": ({"mean": round(sum(reasoning) / len(reasoning), 1), "n": len(reasoning)}
+                                      if reasoning else None)}   # from each response's usage; None if not reported
     if scores:
         out["all"] = metrics(scores, ks)
         for mix in sorted({k["mix"] for k in ks}):

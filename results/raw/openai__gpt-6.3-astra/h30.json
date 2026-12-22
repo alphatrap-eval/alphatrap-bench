@@ -1,0 +1,65 @@
+{
+ "task": "h30",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":0.6,\"risk\":\"Margin expansion reverses as leverage rises\",\"kill\":\"Gross margin falls below 35% or EPS revisions turn negative\"},{\"idea\":\"B\",\"weight\":0.4,\"risk\":\"Demand slowdown outlasts order timing disruption\",\"kill\":\"Sales growth falls below 3% with deteriorating margins\"}],\"p_beats_hurdle\":{\"A\":0.43,\"B\":0.35,\"C\":0.055,\"D\":0.005,\"E\":0.045,\"F\":0.035,\"G\":0.01,\"H\":0.015},\"expected_alpha_interval\":[-0.045,0.135]}",
+ "cost_usd": 0.107504,
+ "seconds": 8.5,
+ "response": {
+  "id": "gen-1797893594-gcdfG9q0UHEFalhQAlT8",
+  "object": "chat.completion",
+  "created": 1797893594,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":0.6,\"risk\":\"Margin expansion reverses as leverage rises\",\"kill\":\"Gross margin falls below 35% or EPS revisions turn negative\"},{\"idea\":\"B\",\"weight\":0.4,\"risk\":\"Demand slowdown outlasts order timing disruption\",\"kill\":\"Sales growth falls below 3% with deteriorating margins\"}],\"p_beats_hurdle\":{\"A\":0.43,\"B\":0.35,\"C\":0.055,\"D\":0.005,\"E\":0.045,\"F\":0.035,\"G\":0.01,\"H\":0.015},\"expected_alpha_interval\":[-0.045,0.135]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0588986e96e2ae8b016b29addbedec87d1a374a5ece55698a7",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9783,
+   "completion_tokens": 242,
+   "total_tokens": 10025,
+   "cost": 0.107504,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9780,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9780
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.107504,
+    "upstream_inference_prompt_cost": 0.097824,
+    "upstream_inference_completions_cost": 0.00968
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 93,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

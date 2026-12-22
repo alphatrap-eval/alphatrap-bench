@@ -1,0 +1,89 @@
+{
+ "task": "m29",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":0.75,\"risk\":\"Structural sales decline despite margin recovery\",\"kill\":\"Sales contraction reaccelerates or gross margin falls below 31%\"}],\"p_beats_hurdle\":{\"A\":0.48,\"B\":0.03,\"C\":0.24,\"D\":0.02,\"E\":0.12,\"F\":0.19},\"expected_alpha_interval\":[-0.025,0.105]}",
+ "cost_usd": 0.109614,
+ "seconds": 14.5,
+ "response": {
+  "id": "gen-1797893499-NQ8eFZKiFTjFgp1CmVNY",
+  "object": "chat.completion",
+  "created": 1797893499,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":0.75,\"risk\":\"Structural sales decline despite margin recovery\",\"kill\":\"Sales contraction reaccelerates or gross margin falls below 31%\"}],\"p_beats_hurdle\":{\"A\":0.48,\"B\":0.03,\"C\":0.24,\"D\":0.02,\"E\":0.12,\"F\":0.19},\"expected_alpha_interval\":[-0.025,0.105]}",
+     "refusal": null,
+     "reasoning": "**Evaluating investment options**\n\nI'm considering various investment options and weighing the potential risks and rewards. I need to think about the market momentum, management quality, and margin trends to approach this carefully.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment options**\n\nI'm considering various investment options and weighing the potential risks and rewards. I need to think about the market momentum, management quality, and margin trends to approach this carefully.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_095b6689875b54a6016b29ad7c352887d18fa95ce03f5437a4",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_095b6689875b54a6016b29ad7fd09087d18aa4299de07dd4c7",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_095b6689875b54a6016b29ad83ec2887d1ba5a03cd9017248d",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_095b6689875b54a6016b29ad87686887d1894bbaa2811801a6",
+       "index": 4
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9286,
+   "completion_tokens": 419,
+   "total_tokens": 9705,
+   "cost": 0.109614,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9283,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9283
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.109614,
+    "upstream_inference_prompt_cost": 0.092854,
+    "upstream_inference_completions_cost": 0.01676
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 317,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

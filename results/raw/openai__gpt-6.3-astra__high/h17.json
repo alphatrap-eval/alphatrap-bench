@@ -1,0 +1,197 @@
+{
+ "task": "h17",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Persistent margin compression despite strong revenue growth\",\"kill\":\"Operating margin below 17% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.51,\"B\":0.018,\"C\":0.025,\"D\":0.035,\"E\":0.19,\"F\":0.003,\"G\":0.012,\"H\":0.12},\"expected_alpha_interval\":[-0.035,0.145]}",
+ "cost_usd": 0.220544,
+ "seconds": 92.1,
+ "response": {
+  "id": "gen-1797900413-GGBeKKAxC6unMqidzcb8",
+  "object": "chat.completion",
+  "created": 1797900413,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Persistent margin compression despite strong revenue growth\",\"kill\":\"Operating margin below 17% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.51,\"B\":0.018,\"C\":0.025,\"D\":0.035,\"E\":0.19,\"F\":0.003,\"G\":0.012,\"H\":0.12},\"expected_alpha_interval\":[-0.035,0.145]}",
+     "refusal": null,
+     "reasoning": "**Evaluating synthetic factors**\n\nI'm trying to determine the most convincing factors for A, E, H, and C. I'll think about benchmarks and how to evaluate these generative types extensively yet efficiently.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating synthetic factors**\n\nI'm trying to determine the most convincing factors for A, E, H, and C. I'll think about benchmarks and how to evaluate these generative types extensively yet efficiently.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c87e932487d19b46fda26e9b5453",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c880a53487d19362dbc4e93bc2b7",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c88b4a6487d1ad39e7f5b7ec1bab",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c88dbe5c87d18a1866642de63d08",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c890e6fc87d1bb95fdb83d54aa5b",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c899ce8887d190df04291aab930c",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c89ef97887d1b119aff94d800a25",
+       "index": 7
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Considering investment options**\n\nI'm weighing the predicted object as a synthetic generator, aiming to identify hidden traps and growth cycles. I'm comparing options A, C, and H, but A stands out with improving working capital and potential.",
+       "format": "openai-responses-v1",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8a373c487d18d846b4a4654161e",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8a6b1d087d1802a1bb091944464",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8ab8dac87d1a805e783b0c0e502",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8b1d08887d1aeba83c2df759543",
+       "index": 12
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Benchmarking penalty costs**\n\nI'm figuring out how to benchmark penalties in relation to costs. If I consider probabilities and potential outcomes from funding, I need a 50% likelihood to avoid material downsides.",
+       "format": "openai-responses-v1",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8b5b71087d1baa6f50865697044",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8b890e887d1aaa702e49d579e25",
+       "index": 15
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8bd8a6087d1818cf64a31616b78",
+       "index": 16
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8c2fa5887d1ab8323dd578edb7c",
+       "index": 17
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8c77d7487d198bafa479fe3ddae",
+       "index": 18
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating options with A**\n\nI'm weighing my options carefully, considering A as the best choice due to its strong free cash flow and low leverage. It seems like a good decision, despite my need to calibrate my expectations.",
+       "format": "openai-responses-v1",
+       "index": 19
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8ce2afc87d190cbc131f6bae7c0",
+       "index": 20
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8d159bc87d189fa2b160a3d518c",
+       "index": 21
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01335858cc8001aa016b29c8d3af5c87d192bd4560a45e8568",
+       "index": 22
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9783,
+   "completion_tokens": 3068,
+   "total_tokens": 12851,
+   "cost": 0.220544,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9780,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9780
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.220544,
+    "upstream_inference_prompt_cost": 0.097824,
+    "upstream_inference_completions_cost": 0.12272
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2957,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

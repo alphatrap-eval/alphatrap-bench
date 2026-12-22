@@ -1,0 +1,113 @@
+{
+ "task": "m30",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"E\",\"weight\":1.0,\"risk\":\"Crowded ownership amplifies a margin reversal\",\"kill\":\"Operating margin below 22% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.23,\"C\":0.085,\"D\":0.015,\"E\":0.81,\"F\":0.005},\"expected_alpha_interval\":[0.025,0.165]}",
+ "cost_usd": 0.148444,
+ "seconds": 38.2,
+ "response": {
+  "id": "gen-1797899965-5vgKG6uzN7LlprMEJevZ",
+  "object": "chat.completion",
+  "created": 1797899965,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"E\",\"weight\":1.0,\"risk\":\"Crowded ownership amplifies a margin reversal\",\"kill\":\"Operating margin below 22% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.23,\"C\":0.085,\"D\":0.015,\"E\":0.81,\"F\":0.005},\"expected_alpha_interval\":[0.025,0.165]}",
+     "refusal": null,
+     "reasoning": "**Evaluating synthetic environments**\n\nI'm assessing whether option E is the best choice based on latent flaws. I want to analyze the dataset design and consider potential mispricing without overthinking. It's important to draw from available ideas and benchmarks.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating synthetic environments**\n\nI'm assessing whether option E is the best choice based on latent flaws. I want to analyze the dataset design and consider potential mispricing without overthinking. It's important to draw from available ideas and benchmarks.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f83d165f9e53577016b29c6be670887d1842c948ae01d42cc",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f83d165f9e53577016b29c6c1914c87d192e18d99c502fa3c",
+       "index": 2
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating financial projections**\n\nI’m considering how an 8% sales growth impacts EBIT to reach 10%, particularly how that results in a 28% earnings increase. The market is expecting only 4%, so I'm uncertain about the likelihood of a margin recovery.",
+       "format": "openai-responses-v1",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f83d165f9e53577016b29c6ca936887d18f20e9455f34ed27",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f83d165f9e53577016b29c6d3727887d186d179dc9670fc10",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f83d165f9e53577016b29c6d98e9887d1b3cc23ce85e46a25",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f83d165f9e53577016b29c6de889887d183e9b0b2b4b9ab2c",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f83d165f9e53577016b29c6e1543887d1916f267fe71c0ad2",
+       "index": 8
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9281,
+   "completion_tokens": 1391,
+   "total_tokens": 10672,
+   "cost": 0.148444,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9278,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9278
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.148444,
+    "upstream_inference_prompt_cost": 0.092804,
+    "upstream_inference_completions_cost": 0.05564
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1291,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

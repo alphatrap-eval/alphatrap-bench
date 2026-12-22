@@ -1,0 +1,125 @@
+{
+ "task": "m12",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Margin recovery stalls and working capital absorbs earnings\",\"kill\":\"Operating margin below 9% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.19,\"B\":0.06,\"C\":0.025,\"D\":0.68,\"E\":0.01,\"F\":0.08},\"expected_alpha_interval\":[-0.02,0.12]}",
+ "cost_usd": 0.147404,
+ "seconds": 38.6,
+ "response": {
+  "id": "gen-1797899640-zAAAAc9RQQgM90Q8gFwF",
+  "object": "chat.completion",
+  "created": 1797899640,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Margin recovery stalls and working capital absorbs earnings\",\"kill\":\"Operating margin below 9% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.19,\"B\":0.06,\"C\":0.025,\"D\":0.68,\"E\":0.01,\"F\":0.08},\"expected_alpha_interval\":[-0.02,0.12]}",
+     "refusal": null,
+     "reasoning": "**Analyzing synthetic classes**\n\nI'm figuring out how to infer synthetic latent classes and weighing options like D versus A. There are different archetypes to consider, and I need to analyze their mechanics for optimal outcomes.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing synthetic classes**\n\nI'm figuring out how to infer synthetic latent classes and weighing options like D versus A. There are different archetypes to consider, and I need to analyze their mechanics for optimal outcomes.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ff611a7595d638a016b29c57a443487d1974f0a268f5fd32f",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ff611a7595d638a016b29c57dc0f487d1ba177651197274c6",
+       "index": 2
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating positioning flaws**\n\nI'm considering how an anti-positioning strategy could be perceived as extreme and potentially overlooked. It seems like I should focus on identifying key negative aspects rather than overcomplicating things.",
+       "format": "openai-responses-v1",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ff611a7595d638a016b29c587362087d18277947adf550a4a",
+       "index": 4
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Comparing stock signals**\n\nI'm weighing the differences between stock signals for D and A. It seems like D shows better acceleration and lower revisions, while A might be facing challenges with ownership and valuations. I think sticking with D is a smart choice.",
+       "format": "openai-responses-v1",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ff611a7595d638a016b29c58ff54c87d1aa892684b1399c75",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ff611a7595d638a016b29c59289d487d188fbd790bb55e16a",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ff611a7595d638a016b29c59906d887d190031f5f56c089e5",
+       "index": 8
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Considering generative options**\n\nI'm weighing my options, noting there's plenty of time left, but returns might not be as fruitful. I’m thinking of D as a strong choice, while A feels uncertain without blending strategies.",
+       "format": "openai-responses-v1",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ff611a7595d638a016b29c59cf27487d19dc7649e0ba29212",
+       "index": 10
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9485,
+   "completion_tokens": 1314,
+   "total_tokens": 10799,
+   "cost": 0.147404,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9482,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9482
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.147404,
+    "upstream_inference_prompt_cost": 0.094844,
+    "upstream_inference_completions_cost": 0.05256
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1213,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

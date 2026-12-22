@@ -1,0 +1,65 @@
+{
+ "task": "m09",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"F\",\"weight\":0.55,\"risk\":\"Peak margins and optimistic earnings expectations\",\"kill\":\"Operating margin below 11% with EPS downgrades\"}],\"p_beats_hurdle\":{\"A\":0.035,\"B\":0.055,\"C\":0.045,\"D\":0.095,\"E\":0.21,\"F\":0.46},\"expected_alpha_interval\":[-0.035,0.085]}",
+ "cost_usd": 0.100774,
+ "seconds": 6.5,
+ "response": {
+  "id": "gen-1797893457-Or6XNsA1kDRIlEtd0RX2",
+  "object": "chat.completion",
+  "created": 1797893457,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"F\",\"weight\":0.55,\"risk\":\"Peak margins and optimistic earnings expectations\",\"kill\":\"Operating margin below 11% with EPS downgrades\"}],\"p_beats_hurdle\":{\"A\":0.035,\"B\":0.055,\"C\":0.045,\"D\":0.095,\"E\":0.21,\"F\":0.46},\"expected_alpha_interval\":[-0.035,0.085]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_036a6f7e6f7acddc016b29ad52f60087d198520f7dc59d7682",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9302,
+   "completion_tokens": 194,
+   "total_tokens": 9496,
+   "cost": 0.100774,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9299,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9299
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.100774,
+    "upstream_inference_prompt_cost": 0.093014,
+    "upstream_inference_completions_cost": 0.00776
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 94,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

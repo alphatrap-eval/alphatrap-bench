@@ -1,0 +1,65 @@
+{
+ "task": "m19",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.035,\"B\":0.01,\"C\":0.15,\"D\":0.065,\"E\":0.23,\"F\":0.19},\"expected_alpha_interval\":[0.0,0.0]}",
+ "cost_usd": 0.098364,
+ "seconds": 6.3,
+ "response": {
+  "id": "gen-1797893480-kUbOH1plDfV1DMyQnTXm",
+  "object": "chat.completion",
+  "created": 1797893480,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.035,\"B\":0.01,\"C\":0.15,\"D\":0.065,\"E\":0.23,\"F\":0.19},\"expected_alpha_interval\":[0.0,0.0]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09911e9a0eae8772016b29ad6998f887d19cc6edf4d1db2282",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9213,
+   "completion_tokens": 156,
+   "total_tokens": 9369,
+   "cost": 0.098364,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9210,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9210
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.098364,
+    "upstream_inference_prompt_cost": 0.092124,
+    "upstream_inference_completions_cost": 0.00624
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 91,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

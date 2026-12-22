@@ -1,0 +1,131 @@
+{
+ "task": "m20",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.04,\"B\":0.12,\"C\":0.07,\"D\":0.06,\"E\":0.04,\"F\":0.01},\"expected_alpha_interval\":[0.0,0.0]}",
+ "cost_usd": 0.166974,
+ "seconds": 53.7,
+ "response": {
+  "id": "gen-1797899775-nWnEUvxigW1wNt2MRDai",
+  "object": "chat.completion",
+  "created": 1797899775,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.04,\"B\":0.12,\"C\":0.07,\"D\":0.06,\"E\":0.04,\"F\":0.01},\"expected_alpha_interval\":[0.0,0.0]}",
+     "refusal": null,
+     "reasoning": "**Evaluating synthetic data generation**\n\nI'm considering how to analyze the synthetic data generative process. It seems there's potential for benchmarking and identifying key attributes, but I need to dissect the data carefully. I'll look for any hidden traps and winning attributes.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating synthetic data generation**\n\nI'm considering how to analyze the synthetic data generative process. It seems there's potential for benchmarking and identifying key attributes, but I need to dissect the data carefully. I'll look for any hidden traps and winning attributes.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c6005a4487d192c683b9e21c287b",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c60351b887d190e76584f941209c",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c61010c887d18ec9b7032e082877",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c613e85887d19f4f25f2e95a7d66",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c618251c87d1819f572df9a0a1e6",
+       "index": 5
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment strategies**\n\nI'm considering how synthetic platforms might draw returns and balance growth expectations. It seems like B could be a good choice, but I worry about the cyclical risks. I'll weigh options on cash versus B carefully.",
+       "format": "openai-responses-v1",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c620309487d19d98eae07a247804",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c623f41087d1979d2df5adb3be42",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c62bbbac87d1bfc97f1baea3b942",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c6313da887d1a8a91d1655d35601",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_05b830a753f7d438016b29c63449d087d1afccd0ee1249a827",
+       "index": 11
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9210,
+   "completion_tokens": 1872,
+   "total_tokens": 11082,
+   "cost": 0.166974,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9207,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9207
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.166974,
+    "upstream_inference_prompt_cost": 0.092094,
+    "upstream_inference_completions_cost": 0.07488
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1807,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "task": "h25",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"G\",\"weight\":0.75,\"risk\":\"Persistent revenue stagnation and peak margins\",\"kill\":\"Two quarters of declining sales and margins\"},{\"idea\":\"C\",\"weight\":0.25,\"risk\":\"Earnings downgrades and rising leverage\",\"kill\":\"Growth below 3% and leverage above 2.3x\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.025,\"C\":0.36,\"D\":0.035,\"E\":0.015,\"F\":0.095,\"G\":0.65,\"H\":0.025},\"expected_alpha_interval\":[0.025,0.16]}",
+ "cost_usd": 0.104974,
+ "seconds": 7.2,
+ "response": {
+  "id": "gen-1797893579-Layxkg8oQQatAa8WqQRf",
+  "object": "chat.completion",
+  "created": 1797893579,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"G\",\"weight\":0.75,\"risk\":\"Persistent revenue stagnation and peak margins\",\"kill\":\"Two quarters of declining sales and margins\"},{\"idea\":\"C\",\"weight\":0.25,\"risk\":\"Earnings downgrades and rising leverage\",\"kill\":\"Growth below 3% and leverage above 2.3x\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.025,\"C\":0.36,\"D\":0.035,\"E\":0.015,\"F\":0.095,\"G\":0.65,\"H\":0.025},\"expected_alpha_interval\":[0.025,0.16]}",
+     "refusal": null,
+     "reasoning": "**Evaluating stock potential**\n\nI’m analyzing two stocks, G and C. G seems undervalued with strong cash flow, while C has improved margins but weaker cash. I think G might be the better choice.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating stock potential**\n\nI’m analyzing two stocks, G and C. G seems undervalued with strong cash flow, while C has improved margins but weaker cash. I think G might be the better choice.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0303c76c492e76e7016b29adccbed487d1b90139458c8ef7d8",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9674,
+   "completion_tokens": 206,
+   "total_tokens": 9880,
+   "cost": 0.104974,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9671,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9671
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.104974,
+    "upstream_inference_prompt_cost": 0.096734,
+    "upstream_inference_completions_cost": 0.00824
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 61,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

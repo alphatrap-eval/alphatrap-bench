@@ -1,0 +1,137 @@
+{
+ "task": "m17",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Stagnant sales leave earnings dependent on margin expansion\",\"kill\":\"Gross margin below 40% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.52,\"B\":0.11,\"C\":0.19,\"D\":0.02,\"E\":0.04,\"F\":0.13},\"expected_alpha_interval\":[-0.04,0.15]}",
+ "cost_usd": 0.208594,
+ "seconds": 85.6,
+ "response": {
+  "id": "gen-1797899721-9rkbSCqotcfQPy7Hqema",
+  "object": "chat.completion",
+  "created": 1797899721,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Stagnant sales leave earnings dependent on margin expansion\",\"kill\":\"Gross margin below 40% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.52,\"B\":0.11,\"C\":0.19,\"D\":0.02,\"E\":0.04,\"F\":0.13},\"expected_alpha_interval\":[-0.04,0.15]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c5cb590087d198c5bbaf8787ca8d",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c5d3001487d1baa3405c302854e1",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c5d9f15087d18ce3dab6e9625688",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c5e8c47487d187ec3d554ec63219",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c5f0e61487d1bd43f62c3ede71ee",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c5feaddc87d190f7bbd056229d13",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c602919487d181ee9c9d1e84d8a0",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c6077ed887d19af8c4ef7eecb33d",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c60d492087d1a2a440a31ff89246",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c611a27487d1b8dee67fab8b9b68",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c615cf1087d18ec5e10e483a41c3",
+       "index": 10
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating options**\n\nI'm considering if I should rate C higher, but the historical performance isn't great. B is struggling with revenue momentum, and expectations affect DSO. F is alike, while A looks the strongest. I'll decide soon!",
+       "format": "openai-responses-v1",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0a6364f8f8654bae016b29c61ccd1487d1827f174a2d28ba25",
+       "index": 12
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9252,
+   "completion_tokens": 2902,
+   "total_tokens": 12154,
+   "cost": 0.208594,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9249,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9249
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.208594,
+    "upstream_inference_prompt_cost": 0.092514,
+    "upstream_inference_completions_cost": 0.11608
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2799,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

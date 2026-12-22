@@ -1,0 +1,137 @@
+{
+ "task": "m22",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"E\",\"weight\":1.0,\"risk\":\"Premium valuation if margin recovery stalls\",\"kill\":\"Operating margin falls below 14.5% next quarter\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.005,\"C\":0.055,\"D\":0.035,\"E\":0.68,\"F\":0.11},\"expected_alpha_interval\":[-0.035,0.18]}",
+ "cost_usd": 0.156934,
+ "seconds": 50.3,
+ "response": {
+  "id": "gen-1797899828-G9DlQc3oqo4i6uiA5aSj",
+  "object": "chat.completion",
+  "created": 1797899828,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"E\",\"weight\":1.0,\"risk\":\"Premium valuation if margin recovery stalls\",\"kill\":\"Operating margin falls below 14.5% next quarter\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.005,\"C\":0.055,\"D\":0.035,\"E\":0.68,\"F\":0.11},\"expected_alpha_interval\":[-0.035,0.18]}",
+     "refusal": null,
+     "reasoning": "**Considering options for investment**\n\nI'm weighing different investment options. I'm aiming to predict which option truly generates alpha, particularly focusing on the cyclical inflection and potential growth patterns. Let's analyze further to support my decision.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Considering options for investment**\n\nI'm weighing different investment options. I'm aiming to predict which option truly generates alpha, particularly focusing on the cyclical inflection and potential growth patterns. Let's analyze further to support my decision.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c636255c87d1900486b0ce92fee6",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c63a136887d181fd954ebf52dd22",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c63fb5ec87d1b4c11ca237dc8582",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c6442cd087d1ae58d53148bb7a22",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c64a2b2887d1abe6af6e02ef7311",
+       "index": 5
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing market trends**\n\nI'm looking at the different metrics, with D showing a drop and peaks confirmed for A, B, and C. E is notably expensive. I need to weigh the risk of investing against potential recovery.",
+       "format": "openai-responses-v1",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c6513fe887d1a42536f97f89497c",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c655587487d1bfc212151fef7214",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c6597c0c87d182270efb97b637dd",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c65c23a487d1bb984719d6709764",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c661c66887d181066e90a8ec7454",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0b392fb00ae1e35c016b29c6657cb887d18a99faf9ff257e83",
+       "index": 12
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9310,
+   "completion_tokens": 1596,
+   "total_tokens": 10906,
+   "cost": 0.156934,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9307,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9307
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.156934,
+    "upstream_inference_prompt_cost": 0.093094,
+    "upstream_inference_completions_cost": 0.06384
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1496,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "task": "m15",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"E\",\"weight\":0.65,\"risk\":\"Peak margins and slowing revenue growth\",\"kill\":\"Gross margin below 46% or sales growth below 12%\"}],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.11,\"C\":0.02,\"D\":0.04,\"E\":0.46,\"F\":0.06},\"expected_alpha_interval\":[-0.025,0.075]}",
+ "cost_usd": 0.195584,
+ "seconds": 74.0,
+ "response": {
+  "id": "gen-1797899679-YUC17gsOGlTNSNdxRrWj",
+  "object": "chat.completion",
+  "created": 1797899679,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"E\",\"weight\":0.65,\"risk\":\"Peak margins and slowing revenue growth\",\"kill\":\"Gross margin below 46% or sales growth below 12%\"}],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.11,\"C\":0.02,\"D\":0.04,\"E\":0.46,\"F\":0.06},\"expected_alpha_interval\":[-0.025,0.075]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5a07b4887d1a633ec9bbdefdd25",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5a4688087d1a32a022d73b26bb2",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5af3c7487d18faee6c89bc2708b",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5b4e49887d19acbb65a3490023c",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5b9edbc87d1814b0812e7a5be0b",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5bf72e087d1a4b93b773b74c06e",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5cdff1087d1ba5b065a1717c17a",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5d1478487d19ca1bbe3550b3ebe",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5d5aab887d1b0ffc68dc6b87540",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5d9d30887d1927079989f8e7ba5",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5dedd5887d18710268005b40448",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5e1d66487d1a6e9a941e1e55edd",
+       "index": 11
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment options**\n\nI'm comparing options, and I see that option B could be a good choice if the price-to-earnings ratio shows a reversal after a low point. Future earnings might remain flat, but downward revisions seem likely. If projections are met, there could be a decent surprise. Absolute valuation plays a role here too.",
+       "format": "openai-responses-v1",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5e4ad8487d19fadf585bee21884",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08baf0447adef661016b29c5e8f8b487d192ed34166f0ca8a6",
+       "index": 14
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9251,
+   "completion_tokens": 2577,
+   "total_tokens": 11828,
+   "cost": 0.195584,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9248,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9248
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.195584,
+    "upstream_inference_prompt_cost": 0.092504,
+    "upstream_inference_completions_cost": 0.10308
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2475,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

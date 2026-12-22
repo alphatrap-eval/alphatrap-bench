@@ -1,0 +1,65 @@
+{
+ "task": "m28",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Renewed operating margin compression\",\"kill\":\"Operating margin below 14% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.025,\"B\":0.045,\"C\":0.055,\"D\":0.83,\"E\":0.09,\"F\":0.23},\"expected_alpha_interval\":[0.045,0.18]}",
+ "cost_usd": 0.098674,
+ "seconds": 3.6,
+ "response": {
+  "id": "gen-1797893496-8gUs4cFfPKRDxjcF9cae",
+  "object": "chat.completion",
+  "created": 1797893496,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Renewed operating margin compression\",\"kill\":\"Operating margin below 14% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.025,\"B\":0.045,\"C\":0.055,\"D\":0.83,\"E\":0.09,\"F\":0.23},\"expected_alpha_interval\":[0.045,0.18]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_07018d242e845923016b29ad7a1e3087d198489a633a5e8848",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9364,
+   "completion_tokens": 126,
+   "total_tokens": 9490,
+   "cost": 0.098674,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9361,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9361
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.098674,
+    "upstream_inference_prompt_cost": 0.093634,
+    "upstream_inference_completions_cost": 0.00504
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 30,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

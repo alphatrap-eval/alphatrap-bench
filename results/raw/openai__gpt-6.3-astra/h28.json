@@ -1,0 +1,77 @@
+{
+ "task": "h28",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"F\",\"weight\":0.65,\"risk\":\"Persistent margin compression and working-capital deterioration\",\"kill\":\"Gross margin below 46% or DSO above 47 days\"},{\"idea\":\"A\",\"weight\":0.35,\"risk\":\"Debt growth outpacing earnings\",\"kill\":\"Leverage exceeds 3x or sales growth falls below 15%\"}],\"p_beats_hurdle\":{\"A\":0.23,\"B\":0.006,\"C\":0.09,\"D\":0.018,\"E\":0.035,\"F\":0.42,\"G\":0.12,\"H\":0.025},\"expected_alpha_interval\":[-0.04,0.16]}",
+ "cost_usd": 0.110474,
+ "seconds": 10.9,
+ "response": {
+  "id": "gen-1797893586-ci3rBpubFyU4mBsOhWz5",
+  "object": "chat.completion",
+  "created": 1797893586,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"F\",\"weight\":0.65,\"risk\":\"Persistent margin compression and working-capital deterioration\",\"kill\":\"Gross margin below 46% or DSO above 47 days\"},{\"idea\":\"A\",\"weight\":0.35,\"risk\":\"Debt growth outpacing earnings\",\"kill\":\"Leverage exceeds 3x or sales growth falls below 15%\"}],\"p_beats_hurdle\":{\"A\":0.23,\"B\":0.006,\"C\":0.09,\"D\":0.018,\"E\":0.035,\"F\":0.42,\"G\":0.12,\"H\":0.025},\"expected_alpha_interval\":[-0.04,0.16]}",
+     "refusal": null,
+     "reasoning": "**Evaluating synthetic archetypes**\n\nI'm analyzing different synthetic archetypes like A and F, considering their growth potential and management quality. I need to decide which one represents the best investment opportunity.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating synthetic archetypes**\n\nI'm analyzing different synthetic archetypes like A and F, considering their growth potential and management quality. I need to decide which one represents the best investment opportunity.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_047d9a312fd302d3016b29add3a8fc87d1b6ea0fb085b2237a",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_047d9a312fd302d3016b29add84da887d1ba4fe0714ffac8a5",
+       "index": 2
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9700,
+   "completion_tokens": 337,
+   "total_tokens": 10037,
+   "cost": 0.110474,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9697,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9697
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.110474,
+    "upstream_inference_prompt_cost": 0.096994,
+    "upstream_inference_completions_cost": 0.01348
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 185,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

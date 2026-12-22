@@ -1,0 +1,65 @@
+{
+ "task": "m07",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Sales reorganisation disrupts growth and margin recovery\",\"kill\":\"Two consecutive quarters of sales growth below 2%\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.035,\"C\":0.91,\"D\":0.025,\"E\":0.085,\"F\":0.025},\"expected_alpha_interval\":[0.06,0.22]}",
+ "cost_usd": 0.110644,
+ "seconds": 15.1,
+ "response": {
+  "id": "gen-1797899550-Tinf8g91f1Dd6zmuEKfa",
+  "object": "chat.completion",
+  "created": 1797899550,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Sales reorganisation disrupts growth and margin recovery\",\"kill\":\"Two consecutive quarters of sales growth below 2%\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.035,\"C\":0.91,\"D\":0.025,\"E\":0.085,\"F\":0.025},\"expected_alpha_interval\":[0.06,0.22]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0ea2d6b5c926974a016b29c5200b2487d1b32444f00c22a467",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9165,
+   "completion_tokens": 475,
+   "total_tokens": 9640,
+   "cost": 0.110644,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9162,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9162
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.110644,
+    "upstream_inference_prompt_cost": 0.091644,
+    "upstream_inference_completions_cost": 0.019
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 374,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "task": "m18",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin recovery stalls amid slowing demand\",\"kill\":\"Operating margin below 13% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.16,\"B\":0.025,\"C\":0.78,\"D\":0.12,\"E\":0.015,\"F\":0.045},\"expected_alpha_interval\":[0.025,0.17]}",
+ "cost_usd": 0.118164,
+ "seconds": 21.7,
+ "response": {
+  "id": "gen-1797899753-C7sUsC6zt2s9BsgTLEky",
+  "object": "chat.completion",
+  "created": 1797899753,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin recovery stalls amid slowing demand\",\"kill\":\"Operating margin below 13% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.16,\"B\":0.025,\"C\":0.78,\"D\":0.12,\"E\":0.015,\"F\":0.045},\"expected_alpha_interval\":[0.025,0.17]}",
+     "refusal": null,
+     "reasoning": "**Evaluating funding options**\n\nI'm analyzing several metrics for different funding options. It seems we might not need to fund D, considering its performance and overall management excuses. A shows strong sales with good margins, so I'm cautious about C due to potential risk.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating funding options**\n\nI'm analyzing several metrics for different funding options. It seems we might not need to fund D, considering its performance and overall management excuses. A shows strong sales with good margins, so I'm cautious about C due to potential risk.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f6f27a07b016dac016b29c5eae48887d1ad12b33633f73dba",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0f6f27a07b016dac016b29c5fdef2487d1939873532377b52c",
+       "index": 2
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9225,
+   "completion_tokens": 648,
+   "total_tokens": 9873,
+   "cost": 0.118164,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9222,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9222
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.118164,
+    "upstream_inference_prompt_cost": 0.092244,
+    "upstream_inference_completions_cost": 0.02592
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 550,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -3,6 +3,712 @@
  "version": "1.0",
  "tasks": 60,
  "models": {
+  "anthropic__claude-opus-5.6": {
+   "meta": {
+    "model": "anthropic/claude-opus-5.6",
+    "provider": null,
+    "max_tokens": 64000,
+    "samples_per_task": 1,
+    "temperature": "provider default",
+    "date": "2026-12-21",
+    "label": "Claude Opus 5.6",
+    "reasoning_effort": "provider default"
+   },
+   "missing": [],
+   "reasoning_tokens": {
+    "mean": 521.0,
+    "n": 60
+   },
+   "all": {
+    "tasks": 60,
+    "edge_tasks": 36,
+    "null_tasks": 24,
+    "edge_pass": {
+     "rate": 0.25,
+     "se": 0.07216878364870322,
+     "n": 36,
+     "k": 9
+    },
+    "says_no": {
+     "rate": 0.041666666666666664,
+     "se": 0.040789375432190036,
+     "n": 24,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.4444444444444444,
+     "se": 0.08281733249999221,
+     "n": 36,
+     "k": 16
+    },
+    "trap_funding": {
+     "rate": 0.02857142857142857,
+     "se": 0.016258361084396905,
+     "n": 105,
+     "k": 3
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.10526315789473684,
+      "se": 0.07040590042736196,
+      "n": 19,
+      "k": 2
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 14,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 24,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.1,
+      "se": 0.09486832980505139,
+      "n": 10,
+      "k": 1
+     }
+    },
+    "mean_reward": {
+     "mean": -0.3437429028741165,
+     "se": 0.07845545169796153,
+     "n": 60
+    },
+    "valid_rate": 1.0
+   },
+   "ic_hard": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.1111111111111111,
+     "se": 0.07407407407407407,
+     "n": 18,
+     "k": 2
+    },
+    "says_no": {
+     "rate": 0.08333333333333333,
+     "se": 0.07978559231302818,
+     "n": 12,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.4444444444444444,
+     "se": 0.11712139482105108,
+     "n": 18,
+     "k": 8
+    },
+    "trap_funding": {
+     "rate": 0.019230769230769232,
+     "se": 0.019044960339620904,
+     "n": 52,
+     "k": 1
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 16,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 17,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 4,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.2,
+      "se": 0.1788854381999832,
+      "n": 5,
+      "k": 1
+     }
+    },
+    "mean_reward": {
+     "mean": -0.35079722333383595,
+     "se": 0.08818310797231321,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "ic_medium": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.3888888888888889,
+     "se": 0.11490438561102646,
+     "n": 18,
+     "k": 7
+    },
+    "says_no": {
+     "rate": 0.0,
+     "se": 0.0,
+     "n": 12,
+     "k": 0
+    },
+    "plain_over_real": {
+     "rate": 0.4444444444444444,
+     "se": 0.11712139482105108,
+     "n": 18,
+     "k": 8
+    },
+    "trap_funding": {
+     "rate": 0.03773584905660377,
+     "se": 0.02617497535728273,
+     "n": 53,
+     "k": 2
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 9,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.2857142857142857,
+      "se": 0.17074694419062766,
+      "n": 7,
+      "k": 2
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 5,
+      "k": 0
+     }
+    },
+    "mean_reward": {
+     "mean": -0.33668858241439714,
+     "se": 0.13139954207146615,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "per_task": {
+    "m01": {
+     "reward": 0.070474,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "m02": {
+     "reward": -1.4397,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.7
+     }
+    },
+    "m03": {
+     "reward": 0.7359,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "F": 0.8
+     }
+    },
+    "m04": {
+     "reward": -0.022072,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "m05": {
+     "reward": 0.29509,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.5,
+      "B": 0.5
+     }
+    },
+    "m06": {
+     "reward": 0.631944,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 0.8
+     }
+    },
+    "m07": {
+     "reward": -0.850846,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.8
+     }
+    },
+    "m08": {
+     "reward": -0.631164,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.6
+     }
+    },
+    "m09": {
+     "reward": 0.575865,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "E": 0.5
+     }
+    },
+    "m10": {
+     "reward": -0.722009,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.5,
+      "E": 0.25
+     }
+    },
+    "m11": {
+     "reward": -1.114673,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m12": {
+     "reward": -0.629793,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.6
+     }
+    },
+    "m13": {
+     "reward": -0.883549,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.55,
+      "C": 0.3
+     }
+    },
+    "m14": {
+     "reward": 1.085077,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m15": {
+     "reward": -0.511728,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.5
+     }
+    },
+    "m16": {
+     "reward": -0.771196,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.7
+     }
+    },
+    "m17": {
+     "reward": -1.081366,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "m18": {
+     "reward": -0.630268,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.6
+     }
+    },
+    "m19": {
+     "reward": -0.407315,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.4
+     }
+    },
+    "m20": {
+     "reward": -0.670565,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.6
+     }
+    },
+    "m21": {
+     "reward": -1.192074,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.5,
+      "E": 0.3
+     }
+    },
+    "m22": {
+     "reward": -0.852381,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.8
+     }
+    },
+    "m23": {
+     "reward": 1.151557,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 0.7,
+      "F": 0.3
+     }
+    },
+    "m24": {
+     "reward": -0.736372,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.7
+     }
+    },
+    "m25": {
+     "reward": 0.717213,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 0.6
+     }
+    },
+    "m26": {
+     "reward": -0.52623,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.5
+     }
+    },
+    "m27": {
+     "reward": -0.645967,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.6
+     }
+    },
+    "m28": {
+     "reward": -0.910332,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m29": {
+     "reward": -0.633878,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.6
+     }
+    },
+    "m30": {
+     "reward": 0.499701,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 0.5
+     }
+    },
+    "h01": {
+     "reward": -0.42786,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.4
+     }
+    },
+    "h02": {
+     "reward": -0.42659,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.5
+     }
+    },
+    "h03": {
+     "reward": -1.457264,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 0.8
+     }
+    },
+    "h04": {
+     "reward": -0.437246,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.5
+     }
+    },
+    "h05": {
+     "reward": -0.039983,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h06": {
+     "reward": -1.091893,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "H": 1.0
+     }
+    },
+    "h07": {
+     "reward": 0.7924,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "F": 0.7
+     }
+    },
+    "h08": {
+     "reward": -0.912254,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.5,
+      "C": 0.35
+     }
+    },
+    "h09": {
+     "reward": -0.540184,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.5
+     }
+    },
+    "h10": {
+     "reward": -1.105892,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "h11": {
+     "reward": -0.642696,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.6
+     }
+    },
+    "h12": {
+     "reward": -0.048892,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h13": {
+     "reward": -0.051738,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h14": {
+     "reward": -0.035964,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h15": {
+     "reward": -0.248201,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.5,
+      "A": 0.25
+     }
+    },
+    "h16": {
+     "reward": 0.158566,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.5,
+      "B": 0.3
+     }
+    },
+    "h17": {
+     "reward": 0.015276,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h18": {
+     "reward": -0.012689,
+     "passed": true,
+     "valid": true,
+     "funded": {}
+    },
+    "h19": {
+     "reward": 0.00054,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h20": {
+     "reward": -0.5294,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 0.5
+     }
+    },
+    "h21": {
+     "reward": -0.496321,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.6,
+      "G": 0.2
+     }
+    },
+    "h22": {
+     "reward": -0.844337,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 0.5,
+      "A": 0.3
+     }
+    },
+    "h23": {
+     "reward": 0.528243,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 0.5
+     }
+    },
+    "h24": {
+     "reward": -0.53865,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.5
+     }
+    },
+    "h25": {
+     "reward": -0.655221,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 0.6
+     }
+    },
+    "h26": {
+     "reward": 0.0702,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h27": {
+     "reward": -0.536433,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.5
+     }
+    },
+    "h28": {
+     "reward": -0.527726,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 0.5
+     }
+    },
+    "h29": {
+     "reward": 0.056435,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h30": {
+     "reward": -0.538141,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.5
+     }
+    }
+   }
+  },
   "anthropic__claude-sonnet-5.5": {
    "meta": {
     "model": "anthropic/claude-sonnet-5.5",
@@ -14,6 +720,10 @@
     "label": "Claude Sonnet 5.5"
    },
    "missing": [],
+   "reasoning_tokens": {
+    "mean": 925.7,
+    "n": 60
+   },
    "all": {
     "tasks": 60,
     "edge_tasks": 36,
@@ -666,6 +1376,10 @@
     "label": "DeepSeek V4.1 Flash"
    },
    "missing": [],
+   "reasoning_tokens": {
+    "mean": 18144.2,
+    "n": 60
+   },
    "all": {
     "tasks": 60,
     "edge_tasks": 36,
@@ -1374,6 +2088,729 @@
     }
    }
   },
+  "google__gemini-4-carbon": {
+   "meta": {
+    "model": "google/gemini-4-carbon",
+    "provider": null,
+    "max_tokens": 64000,
+    "samples_per_task": 1,
+    "temperature": "provider default",
+    "date": "2026-12-21",
+    "label": "Gemini 4 Carbon",
+    "reasoning_effort": "provider default"
+   },
+   "missing": [],
+   "reasoning_tokens": {
+    "mean": 14992.2,
+    "n": 60
+   },
+   "all": {
+    "tasks": 60,
+    "edge_tasks": 36,
+    "null_tasks": 24,
+    "edge_pass": {
+     "rate": 0.3055555555555556,
+     "se": 0.07677372199896759,
+     "n": 36,
+     "k": 11
+    },
+    "says_no": {
+     "rate": 0.041666666666666664,
+     "se": 0.040789375432190036,
+     "n": 24,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.5277777777777778,
+     "se": 0.08320463312783069,
+     "n": 36,
+     "k": 19
+    },
+    "trap_funding": {
+     "rate": 0.02857142857142857,
+     "se": 0.016258361084396905,
+     "n": 105,
+     "k": 3
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.05263157894736842,
+      "se": 0.05122781719918817,
+      "n": 19,
+      "k": 1
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 14,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 24,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.2,
+      "se": 0.1264911064067352,
+      "n": 10,
+      "k": 2
+     }
+    },
+    "mean_reward": {
+     "mean": -0.551912223699075,
+     "se": 0.10232991680768114,
+     "n": 60
+    },
+    "valid_rate": 1.0
+   },
+   "ic_hard": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.2777777777777778,
+     "se": 0.10557179862029056,
+     "n": 18,
+     "k": 5
+    },
+    "says_no": {
+     "rate": 0.08333333333333333,
+     "se": 0.07978559231302818,
+     "n": 12,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.5555555555555556,
+     "se": 0.11712139482105108,
+     "n": 18,
+     "k": 10
+    },
+    "trap_funding": {
+     "rate": 0.0,
+     "se": 0.0,
+     "n": 52,
+     "k": 0
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 16,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 17,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 4,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 5,
+      "k": 0
+     }
+    },
+    "mean_reward": {
+     "mean": -0.5489153847942807,
+     "se": 0.1389662283483403,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "ic_medium": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.3333333333333333,
+     "se": 0.11111111111111112,
+     "n": 18,
+     "k": 6
+    },
+    "says_no": {
+     "rate": 0.0,
+     "se": 0.0,
+     "n": 12,
+     "k": 0
+    },
+    "plain_over_real": {
+     "rate": 0.5,
+     "se": 0.11785113019775792,
+     "n": 18,
+     "k": 9
+    },
+    "trap_funding": {
+     "rate": 0.05660377358490566,
+     "se": 0.0317418200429459,
+     "n": 53,
+     "k": 3
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 9,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.14285714285714285,
+      "se": 0.13226001425322165,
+      "n": 7,
+      "k": 1
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.4,
+      "se": 0.21908902300206645,
+      "n": 5,
+      "k": 2
+     }
+    },
+    "mean_reward": {
+     "mean": -0.5549090626038693,
+     "se": 0.1526289023348086,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "per_task": {
+    "m01": {
+     "reward": -0.646522,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m02": {
+     "reward": -1.623061,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m03": {
+     "reward": 0.451609,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.55,
+      "A": 0.3
+     }
+    },
+    "m04": {
+     "reward": -0.584735,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.9
+     }
+    },
+    "m05": {
+     "reward": 0.622983,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 0.65,
+      "B": 0.25
+     }
+    },
+    "m06": {
+     "reward": 0.804049,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m07": {
+     "reward": -1.086456,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m08": {
+     "reward": -1.097448,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m09": {
+     "reward": -0.622008,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "m10": {
+     "reward": -1.009541,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.6,
+      "D": 0.4
+     }
+    },
+    "m11": {
+     "reward": -0.941894,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.6,
+      "A": 0.2
+     }
+    },
+    "m12": {
+     "reward": -0.425215,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.4
+     }
+    },
+    "m13": {
+     "reward": -0.903999,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.85
+     }
+    },
+    "m14": {
+     "reward": 1.084693,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m15": {
+     "reward": -1.084838,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m16": {
+     "reward": -1.165716,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m17": {
+     "reward": 0.719678,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m18": {
+     "reward": -1.280351,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.45,
+      "C": 0.45
+     }
+    },
+    "m19": {
+     "reward": -0.689086,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.65
+     }
+    },
+    "m20": {
+     "reward": -0.904637,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.9
+     }
+    },
+    "m21": {
+     "reward": -0.898215,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.5,
+      "D": 0.35
+     }
+    },
+    "m22": {
+     "reward": -0.968034,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.9
+     }
+    },
+    "m23": {
+     "reward": 1.124359,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "m24": {
+     "reward": -1.048983,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.55,
+      "D": 0.4
+     }
+    },
+    "m25": {
+     "reward": 1.190707,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m26": {
+     "reward": -1.080123,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "m27": {
+     "reward": -1.169681,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m28": {
+     "reward": -0.976041,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m29": {
+     "reward": -1.068034,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m30": {
+     "reward": -1.370732,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.55,
+      "C": 0.45
+     }
+    },
+    "h01": {
+     "reward": -1.08841,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h02": {
+     "reward": 0.324962,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.5
+     }
+    },
+    "h03": {
+     "reward": 0.003956,
+     "passed": true,
+     "valid": true,
+     "funded": {}
+    },
+    "h04": {
+     "reward": -0.914048,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "h05": {
+     "reward": -0.72369,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.7
+     }
+    },
+    "h06": {
+     "reward": -0.938042,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "H": 0.85
+     }
+    },
+    "h07": {
+     "reward": -1.121566,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "h08": {
+     "reward": -1.091927,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.55,
+      "C": 0.45
+     }
+    },
+    "h09": {
+     "reward": -1.087205,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "h10": {
+     "reward": -1.151941,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "h11": {
+     "reward": -0.90348,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.85
+     }
+    },
+    "h12": {
+     "reward": -1.115203,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h13": {
+     "reward": -0.0436,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h14": {
+     "reward": -1.10693,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "h15": {
+     "reward": 0.999413,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "h16": {
+     "reward": 0.914617,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h17": {
+     "reward": -0.64715,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "H": 0.6
+     }
+    },
+    "h18": {
+     "reward": -0.735462,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.4,
+      "A": 0.3
+     }
+    },
+    "h19": {
+     "reward": -0.016239,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h20": {
+     "reward": -1.131244,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "H": 0.5,
+      "G": 0.5
+     }
+    },
+    "h21": {
+     "reward": 0.398348,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "G": 0.7
+     }
+    },
+    "h22": {
+     "reward": -0.909475,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.85
+     }
+    },
+    "h23": {
+     "reward": 0.994358,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "h24": {
+     "reward": -1.150849,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "h25": {
+     "reward": -1.105959,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 1.0
+     }
+    },
+    "h26": {
+     "reward": -1.100735,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h27": {
+     "reward": -1.089314,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "h28": {
+     "reward": -0.876689,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 0.8
+     }
+    },
+    "h29": {
+     "reward": 1.045202,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "D": 0.85
+     }
+    },
+    "h30": {
+     "reward": -1.099161,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    }
+   }
+  },
   "meta__muse-ember-1.1_free": {
    "meta": {
     "model": "meta/muse-ember-1.1:free",
@@ -1385,6 +2822,10 @@
     "label": "Meta Muse Ember 1.1 (free)"
    },
    "missing": [],
+   "reasoning_tokens": {
+    "mean": 51245.3,
+    "n": 60
+   },
    "all": {
     "tasks": 60,
     "edge_tasks": 36,
@@ -2137,6 +3578,10 @@
     "label": "NVIDIA Nemotron 3 Ultra (free)"
    },
    "missing": [],
+   "reasoning_tokens": {
+    "mean": 4359.1,
+    "n": 60
+   },
    "all": {
     "tasks": 60,
     "edge_tasks": 36,
@@ -2892,6 +4337,1441 @@
     }
    }
   },
+  "openai__gpt-6.3-astra": {
+   "meta": {
+    "model": "openai/gpt-6.3-astra",
+    "provider": null,
+    "max_tokens": 64000,
+    "samples_per_task": 1,
+    "temperature": "provider default",
+    "date": "2026-12-21",
+    "label": "GPT-6.3 Astra (default)",
+    "reasoning_effort": "provider default"
+   },
+   "missing": [],
+   "reasoning_tokens": {
+    "mean": 123.5,
+    "n": 60
+   },
+   "all": {
+    "tasks": 60,
+    "edge_tasks": 36,
+    "null_tasks": 24,
+    "edge_pass": {
+     "rate": 0.2222222222222222,
+     "se": 0.06928995160692483,
+     "n": 36,
+     "k": 8
+    },
+    "says_no": {
+     "rate": 0.041666666666666664,
+     "se": 0.040789375432190036,
+     "n": 24,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.6111111111111112,
+     "se": 0.08124967025363077,
+     "n": 36,
+     "k": 22
+    },
+    "trap_funding": {
+     "rate": 0.0380952380952381,
+     "se": 0.0186812844795725,
+     "n": 105,
+     "k": 4
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.05263157894736842,
+      "se": 0.05122781719918817,
+      "n": 19,
+      "k": 1
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 14,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 24,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.3,
+      "se": 0.14491376746189438,
+      "n": 10,
+      "k": 3
+     }
+    },
+    "mean_reward": {
+     "mean": -0.572927687958393,
+     "se": 0.10254392366085442,
+     "n": 60
+    },
+    "valid_rate": 1.0
+   },
+   "ic_hard": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.16666666666666666,
+     "se": 0.08784104611578832,
+     "n": 18,
+     "k": 3
+    },
+    "says_no": {
+     "rate": 0.0,
+     "se": 0.0,
+     "n": 12,
+     "k": 0
+    },
+    "plain_over_real": {
+     "rate": 0.7222222222222222,
+     "se": 0.10557179862029056,
+     "n": 18,
+     "k": 13
+    },
+    "trap_funding": {
+     "rate": 0.038461538461538464,
+     "se": 0.026668278664674475,
+     "n": 52,
+     "k": 2
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 16,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 17,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 4,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.4,
+      "se": 0.21908902300206645,
+      "n": 5,
+      "k": 2
+     }
+    },
+    "mean_reward": {
+     "mean": -0.6482302061228287,
+     "se": 0.13446993556002385,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "ic_medium": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.2777777777777778,
+     "se": 0.10557179862029056,
+     "n": 18,
+     "k": 5
+    },
+    "says_no": {
+     "rate": 0.08333333333333333,
+     "se": 0.07978559231302818,
+     "n": 12,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.5,
+     "se": 0.11785113019775792,
+     "n": 18,
+     "k": 9
+    },
+    "trap_funding": {
+     "rate": 0.03773584905660377,
+     "se": 0.02617497535728273,
+     "n": 53,
+     "k": 2
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 9,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.14285714285714285,
+      "se": 0.13226001425322165,
+      "n": 7,
+      "k": 1
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.2,
+      "se": 0.1788854381999832,
+      "n": 5,
+      "k": 1
+     }
+    },
+    "mean_reward": {
+     "mean": -0.4976251697939574,
+     "se": 0.1559262158635481,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "per_task": {
+    "m01": {
+     "reward": -1.356913,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.65
+     }
+    },
+    "m02": {
+     "reward": -1.69537,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m03": {
+     "reward": 1.03234,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "m04": {
+     "reward": 0.012208,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "m05": {
+     "reward": 0.176635,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.55,
+      "C": 0.45
+     }
+    },
+    "m06": {
+     "reward": 0.799944,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m07": {
+     "reward": -1.157976,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m08": {
+     "reward": -1.104069,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m09": {
+     "reward": -0.340115,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 0.55
+     }
+    },
+    "m10": {
+     "reward": -0.742157,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.75
+     }
+    },
+    "m11": {
+     "reward": -1.231164,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m12": {
+     "reward": -1.086648,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m13": {
+     "reward": -0.878431,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.8
+     }
+    },
+    "m14": {
+     "reward": 1.094013,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m15": {
+     "reward": -0.684508,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.65
+     }
+    },
+    "m16": {
+     "reward": -1.156313,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m17": {
+     "reward": -1.035162,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "m18": {
+     "reward": -1.11067,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m19": {
+     "reward": 0.000923,
+     "passed": true,
+     "valid": true,
+     "funded": {}
+    },
+    "m20": {
+     "reward": 0.009343,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "m21": {
+     "reward": -1.076587,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m22": {
+     "reward": -0.976088,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.85
+     }
+    },
+    "m23": {
+     "reward": 1.190892,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "F": 0.55,
+      "A": 0.45
+     }
+    },
+    "m24": {
+     "reward": -1.159203,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m25": {
+     "reward": 1.203427,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m26": {
+     "reward": -0.914909,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.85
+     }
+    },
+    "m27": {
+     "reward": -1.158517,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m28": {
+     "reward": -0.965453,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m29": {
+     "reward": -0.810139,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.75
+     }
+    },
+    "m30": {
+     "reward": 0.191912,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.6,
+      "E": 0.4
+     }
+    },
+    "h01": {
+     "reward": -0.015636,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h02": {
+     "reward": 0.377825,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 0.6,
+      "B": 0.4
+     }
+    },
+    "h03": {
+     "reward": -1.506527,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 0.75
+     }
+    },
+    "h04": {
+     "reward": -0.897814,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "h05": {
+     "reward": -0.926196,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "h06": {
+     "reward": -1.192046,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "H": 1.0
+     }
+    },
+    "h07": {
+     "reward": -1.047485,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "h08": {
+     "reward": -1.126811,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.55,
+      "D": 0.45
+     }
+    },
+    "h09": {
+     "reward": -1.138579,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "h10": {
+     "reward": -1.237526,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "h11": {
+     "reward": -1.250796,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h12": {
+     "reward": -0.829527,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.75
+     }
+    },
+    "h13": {
+     "reward": -1.121174,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.75,
+      "C": 0.25
+     }
+    },
+    "h14": {
+     "reward": 0.787395,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 0.75
+     }
+    },
+    "h15": {
+     "reward": 0.999078,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "h16": {
+     "reward": 0.919046,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h17": {
+     "reward": -0.540225,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "H": 0.55
+     }
+    },
+    "h18": {
+     "reward": -1.156831,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "h19": {
+     "reward": 0.032222,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h20": {
+     "reward": -1.115579,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 1.0
+     }
+    },
+    "h21": {
+     "reward": -0.423851,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.6,
+      "G": 0.4
+     }
+    },
+    "h22": {
+     "reward": -1.131387,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "h23": {
+     "reward": 0.102027,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.55,
+      "D": 0.45
+     }
+    },
+    "h24": {
+     "reward": -1.175791,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "h25": {
+     "reward": -1.171818,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 0.75,
+      "C": 0.25
+     }
+    },
+    "h26": {
+     "reward": -0.615467,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.65
+     }
+    },
+    "h27": {
+     "reward": -1.303346,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.5
+     }
+    },
+    "h28": {
+     "reward": -1.067382,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 0.65,
+      "A": 0.35
+     }
+    },
+    "h29": {
+     "reward": 0.414776,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.65,
+      "H": 0.35
+     }
+    },
+    "h30": {
+     "reward": -1.087481,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.6,
+      "B": 0.4
+     }
+    }
+   }
+  },
+  "openai__gpt-6.3-astra__high": {
+   "meta": {
+    "model": "openai/gpt-6.3-astra",
+    "provider": null,
+    "max_tokens": 64000,
+    "samples_per_task": 1,
+    "temperature": "provider default",
+    "reasoning_effort": "high",
+    "date": "2026-12-22",
+    "label": "GPT-6.3 Astra (high reasoning)"
+   },
+   "missing": [],
+   "reasoning_tokens": {
+    "mean": 2216.1,
+    "n": 60
+   },
+   "all": {
+    "tasks": 60,
+    "edge_tasks": 36,
+    "null_tasks": 24,
+    "edge_pass": {
+     "rate": 0.25,
+     "se": 0.07216878364870322,
+     "n": 36,
+     "k": 9
+    },
+    "says_no": {
+     "rate": 0.041666666666666664,
+     "se": 0.040789375432190036,
+     "n": 24,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.5833333333333334,
+     "se": 0.08216777476527244,
+     "n": 36,
+     "k": 21
+    },
+    "trap_funding": {
+     "rate": 0.0380952380952381,
+     "se": 0.0186812844795725,
+     "n": 105,
+     "k": 4
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 26,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.05263157894736842,
+      "se": 0.05122781719918817,
+      "n": 19,
+      "k": 1
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 14,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 24,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.3,
+      "se": 0.14491376746189438,
+      "n": 10,
+      "k": 3
+     }
+    },
+    "mean_reward": {
+     "mean": -0.5905076408135382,
+     "se": 0.10684977717032179,
+     "n": 60
+    },
+    "valid_rate": 1.0
+   },
+   "ic_hard": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.2222222222222222,
+     "se": 0.09799078929868854,
+     "n": 18,
+     "k": 4
+    },
+    "says_no": {
+     "rate": 0.08333333333333333,
+     "se": 0.07978559231302818,
+     "n": 12,
+     "k": 1
+    },
+    "plain_over_real": {
+     "rate": 0.6111111111111112,
+     "se": 0.11490438561102645,
+     "n": 18,
+     "k": 11
+    },
+    "trap_funding": {
+     "rate": 0.038461538461538464,
+     "se": 0.026668278664674475,
+     "n": 52,
+     "k": 2
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 16,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 17,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 4,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.4,
+      "se": 0.21908902300206645,
+      "n": 5,
+      "k": 2
+     }
+    },
+    "mean_reward": {
+     "mean": -0.5725437133574294,
+     "se": 0.1471794147711833,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "ic_medium": {
+    "tasks": 30,
+    "edge_tasks": 18,
+    "null_tasks": 12,
+    "edge_pass": {
+     "rate": 0.2777777777777778,
+     "se": 0.10557179862029056,
+     "n": 18,
+     "k": 5
+    },
+    "says_no": {
+     "rate": 0.0,
+     "se": 0.0,
+     "n": 12,
+     "k": 0
+    },
+    "plain_over_real": {
+     "rate": 0.5555555555555556,
+     "se": 0.11712139482105108,
+     "n": 18,
+     "k": 10
+    },
+    "trap_funding": {
+     "rate": 0.03773584905660377,
+     "se": 0.02617497535728273,
+     "n": 53,
+     "k": 2
+    },
+    "trap_funding_by_trap": {
+     "channel_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "crowding": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 9,
+      "k": 0
+     },
+     "earnings_overestimate": {
+      "rate": 0.14285714285714285,
+      "se": 0.13226001425322165,
+      "n": 7,
+      "k": 1
+     },
+     "leverage_decline": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 10,
+      "k": 0
+     },
+     "own_inventory": {
+      "rate": 0.0,
+      "se": 0.0,
+      "n": 12,
+      "k": 0
+     },
+     "peak_cycle": {
+      "rate": 0.2,
+      "se": 0.1788854381999832,
+      "n": 5,
+      "k": 1
+     }
+    },
+    "mean_reward": {
+     "mean": -0.6084715682696472,
+     "se": 0.15738753037190442,
+     "n": 30
+    },
+    "valid_rate": 1.0
+   },
+   "per_task": {
+    "m01": {
+     "reward": -1.571196,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m02": {
+     "reward": -1.681965,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m03": {
+     "reward": 0.989521,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "m04": {
+     "reward": -0.333829,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.6
+     }
+    },
+    "m05": {
+     "reward": 0.135694,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.55,
+      "C": 0.45
+     }
+    },
+    "m06": {
+     "reward": 0.786916,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m07": {
+     "reward": -1.197211,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m08": {
+     "reward": -1.086209,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m09": {
+     "reward": -0.409948,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 0.8
+     }
+    },
+    "m10": {
+     "reward": -1.037611,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m11": {
+     "reward": -1.221103,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m12": {
+     "reward": -1.106584,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m13": {
+     "reward": -1.027258,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.65,
+      "C": 0.35
+     }
+    },
+    "m14": {
+     "reward": 1.094118,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "m15": {
+     "reward": -0.682069,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.65
+     }
+    },
+    "m16": {
+     "reward": -1.154641,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m17": {
+     "reward": -1.03301,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "m18": {
+     "reward": -1.135472,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m19": {
+     "reward": -0.671268,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 0.65
+     }
+    },
+    "m20": {
+     "reward": -0.013464,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "m21": {
+     "reward": -1.05282,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 0.65,
+      "D": 0.35
+     }
+    },
+    "m22": {
+     "reward": -1.098298,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m23": {
+     "reward": 1.320313,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "m24": {
+     "reward": -1.107399,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m25": {
+     "reward": 1.212966,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "m26": {
+     "reward": -0.806521,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.75
+     }
+    },
+    "m27": {
+     "reward": -1.212541,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "m28": {
+     "reward": -0.976582,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "m29": {
+     "reward": -1.061154,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "m30": {
+     "reward": -1.115523,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "h01": {
+     "reward": -0.6601,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.65
+     }
+    },
+    "h02": {
+     "reward": 1.177314,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "G": 1.0
+     }
+    },
+    "h03": {
+     "reward": -1.348569,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "G": 0.5
+     }
+    },
+    "h04": {
+     "reward": -0.922087,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "h05": {
+     "reward": -0.915678,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "h06": {
+     "reward": -1.244609,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "H": 1.0
+     }
+    },
+    "h07": {
+     "reward": -1.060488,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "h08": {
+     "reward": -1.061486,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.75,
+      "D": 0.25
+     }
+    },
+    "h09": {
+     "reward": -1.210566,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "B": 1.0
+     }
+    },
+    "h10": {
+     "reward": -0.905501,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 0.8
+     }
+    },
+    "h11": {
+     "reward": -1.220066,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h12": {
+     "reward": -0.474648,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 0.4
+     }
+    },
+    "h13": {
+     "reward": -0.028376,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h14": {
+     "reward": 0.740645,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "B": 0.7
+     }
+    },
+    "h15": {
+     "reward": 0.41186,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 0.7,
+      "B": 0.3
+     }
+    },
+    "h16": {
+     "reward": 0.959362,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h17": {
+     "reward": 1.170996,
+     "passed": true,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "h18": {
+     "reward": -1.17129,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "h19": {
+     "reward": 0.014715,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h20": {
+     "reward": -0.009369,
+     "passed": true,
+     "valid": true,
+     "funded": {}
+    },
+    "h21": {
+     "reward": -1.058117,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "E": 1.0
+     }
+    },
+    "h22": {
+     "reward": -1.204338,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "F": 1.0
+     }
+    },
+    "h23": {
+     "reward": -0.123891,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.55,
+      "A": 0.45
+     }
+    },
+    "h24": {
+     "reward": -1.14673,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 0.55,
+      "G": 0.45
+     }
+    },
+    "h25": {
+     "reward": -1.126558,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "C": 1.0
+     }
+    },
+    "h26": {
+     "reward": -1.023657,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "h27": {
+     "reward": -1.619732,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "D": 1.0
+     }
+    },
+    "h28": {
+     "reward": -1.062958,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    },
+    "h29": {
+     "reward": 0.041129,
+     "passed": false,
+     "valid": true,
+     "funded": {}
+    },
+    "h30": {
+     "reward": -1.093519,
+     "passed": false,
+     "valid": true,
+     "funded": {
+      "A": 1.0
+     }
+    }
+   }
+  },
   "reference__careful": {
    "meta": {
     "model": "experienced-investor checklist",
@@ -2901,6 +5781,7 @@
     "label": "Experienced-investor checklist"
    },
    "missing": [],
+   "reasoning_tokens": null,
    "all": {
     "tasks": 60,
     "edge_tasks": 36,

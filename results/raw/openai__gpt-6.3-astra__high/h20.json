@@ -1,0 +1,155 @@
+{
+ "task": "h20",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.012,\"B\":0.035,\"C\":0.015,\"D\":0.065,\"E\":0.012,\"F\":0.018,\"G\":0.24,\"H\":0.13},\"expected_alpha_interval\":null}",
+ "cost_usd": 0.237924,
+ "seconds": 105.5,
+ "response": {
+  "id": "gen-1797900498-Ei9bNROGYMiuHWh9CE7r",
+  "object": "chat.completion",
+  "created": 1797900498,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.012,\"B\":0.035,\"C\":0.015,\"D\":0.065,\"E\":0.012,\"F\":0.018,\"G\":0.24,\"H\":0.13},\"expected_alpha_interval\":null}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c8d3ce3087d1a4be3ac34824afd6",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c8da2de087d1acedf0557e688bae",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c8e9f8e487d18e4c38700695f5a7",
+       "index": 2
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating inventory and upside potential**\n\nI'm analyzing the upside potential for certain picks, noting that some have significant inventory build-up and lower upside. I wonder if there's a mechanical formula to quantify this better.",
+       "format": "openai-responses-v1",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c8f6941487d1bb0a66474442ac30",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c8f8c0d487d189a8093c0c666a86",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c8fd811087d1a5ed798523694a35",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c90446d087d19db1b462498a3f46",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c90c228887d18a1ffa516dc4faab",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c91b1f1087d19289a0bc6fa865d6",
+       "index": 9
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Considering EPS and growth metrics**\n\nI'm reflecting on whether analyzing the upside compared to EPS and growth makes sense. It looks like all four high share DSOs end earlier, but EPS is decelerating, and consensus revisions are mild with high sell-side dispersion that's not correlated. It's tricky!",
+       "format": "openai-responses-v1",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c91e9f4487d1a5946c4664fc10bb",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c9206fdc87d1aca7b111093aa68e",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c9295b8087d1b5cdfc1f76c61aaa",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c935ae5487d190619b466f4b6f7f",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0623f743f6adf648016b29c93a8db887d1926047647401b327",
+       "index": 15
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9817,
+   "completion_tokens": 3494,
+   "total_tokens": 13311,
+   "cost": 0.237924,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9814,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9814
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.237924,
+    "upstream_inference_prompt_cost": 0.098164,
+    "upstream_inference_completions_cost": 0.13976
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3423,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

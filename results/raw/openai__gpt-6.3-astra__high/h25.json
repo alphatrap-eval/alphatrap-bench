@@ -1,0 +1,203 @@
+{
+ "task": "h25",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Cyclical margin recovery stalls\",\"kill\":\"Two consecutive quarters of YoY operating margin contraction\"}],\"p_beats_hurdle\":{\"A\":0.025,\"B\":0.035,\"C\":0.61,\"D\":0.025,\"E\":0.012,\"F\":0.055,\"G\":0.23,\"H\":0.008},\"expected_alpha_interval\":[-0.04,0.21]}",
+ "cost_usd": 0.270934,
+ "seconds": 122.2,
+ "response": {
+  "id": "gen-1797900603-vrGyYtNWHWWemL6xooiT",
+  "object": "chat.completion",
+  "created": 1797900603,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Cyclical margin recovery stalls\",\"kill\":\"Two consecutive quarters of YoY operating margin contraction\"}],\"p_beats_hurdle\":{\"A\":0.025,\"B\":0.035,\"C\":0.61,\"D\":0.025,\"E\":0.012,\"F\":0.055,\"G\":0.23,\"H\":0.008},\"expected_alpha_interval\":[-0.04,0.21]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c93d0db487d1bbdde58581ba9908",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c944ecb887d1ad398a20c4b545a0",
+       "index": 1
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Exploring valuation formulas**\n\nI'm looking into a latent alpha formula, considering DCF (Discounted Cash Flow) for true valuation based on terminal prices. I need to think about how to evaluate strong growth without overpricing. I'll compare assumptions with numeric details.",
+       "format": "openai-responses-v1",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c94f99dc87d19f1a2b0c4de08f49",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c951d04087d1990e86fbc3439d45",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c95bdc3487d1a093e94ce320ed70",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c960376087d19ccc063ebcc82945",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c968428887d1a630a3b242989637",
+       "index": 7
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating data archetypes**\n\nI'm analyzing various investment archetypes like \"quality compounder\" and \"cyclical.\" I'm comparing their return on invested capital and margins, looking for potential outperformers amidst varied financial health and price discounts.",
+       "format": "openai-responses-v1",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c96ea41087d18d23a14b12808769",
+       "index": 9
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing historical data**\n\nI'm looking at the variance in G's historical performance, noticing a decline from 38.8 to 17.1. Without considering price action, the P/E ratios indicate potential long-term growth despite their lower range.",
+       "format": "openai-responses-v1",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c9717c2c87d1ae546ed9e539d444",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c979d76087d1bfe9990b5b9e91e6",
+       "index": 12
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating stock volatility**\n\nI'm considering G's 38.8 peak as an anomaly due to high volatility. It looks like G might be viewed as a high-growth stock. Meanwhile, C seems to be underpriced by about 19%.",
+       "format": "openai-responses-v1",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c97ee4d087d1a30d2336e144edb4",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c986887887d1908f7cff51838bcf",
+       "index": 15
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c98bc9c487d19debcb2930720a60",
+       "index": 16
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c99243b887d1807008cfd402adb5",
+       "index": 17
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c9976d3887d1b4f27575b6c3f31a",
+       "index": 18
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c99dc28487d1ba22595b4685bf09",
+       "index": 19
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c9a2733487d1aa82017793440250",
+       "index": 20
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c9a723dc87d18faba5df3b790365",
+       "index": 21
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c9ad189887d1bed58acdd910c764",
+       "index": 22
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_09149e487a537395016b29c9b4416087d1b070a46aaeb824a3",
+       "index": 23
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9674,
+   "completion_tokens": 4355,
+   "total_tokens": 14029,
+   "cost": 0.270934,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9671,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9671
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.270934,
+    "upstream_inference_prompt_cost": 0.096734,
+    "upstream_inference_completions_cost": 0.1742
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 4245,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

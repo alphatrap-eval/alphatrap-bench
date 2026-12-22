@@ -1,0 +1,71 @@
+{
+ "task": "h15",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Persistent gross margin compression\",\"kill\":\"No margin recovery within two quarters\"}],\"p_beats_hurdle\":{\"A\":0.64,\"B\":0.24,\"C\":0.025,\"D\":0.015,\"E\":0.02,\"F\":0.055,\"G\":0.16,\"H\":0.025},\"expected_alpha_interval\":[0.01,0.14]}",
+ "cost_usd": 0.104694,
+ "seconds": 6.1,
+ "response": {
+  "id": "gen-1797893545-pSckpCYJswMVpEThI6Ns",
+  "object": "chat.completion",
+  "created": 1797893545,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Persistent gross margin compression\",\"kill\":\"No margin recovery within two quarters\"}],\"p_beats_hurdle\":{\"A\":0.64,\"B\":0.24,\"C\":0.025,\"D\":0.015,\"E\":0.02,\"F\":0.055,\"G\":0.16,\"H\":0.025},\"expected_alpha_interval\":[0.01,0.14]}",
+     "refusal": null,
+     "reasoning": "**Evaluating investment choices**\n\nI'm analyzing different investment options. A has strong cash conversion, while B is cheap with negative revisions. G shows modest stability. Ultimately, I find A to be the standout choice.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment choices**\n\nI'm analyzing different investment options. A has strong cash conversion, while B is cheap with negative revisions. G shows modest stability. Ultimately, I find A to be the standout choice.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_07e212afc50fc598016b29adaaf9e487d1a0a51e1851367a66",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9702,
+   "completion_tokens": 192,
+   "total_tokens": 9894,
+   "cost": 0.104694,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9699,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9699
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.104694,
+    "upstream_inference_prompt_cost": 0.097014,
+    "upstream_inference_completions_cost": 0.00768
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 88,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

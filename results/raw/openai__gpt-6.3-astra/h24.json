@@ -1,0 +1,71 @@
+{
+ "task": "h24",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Supply constraints derail margin recovery\",\"kill\":\"Sales growth below 8% with contracting gross margin\"}],\"p_beats_hurdle\":{\"A\":0.005,\"B\":0.09,\"C\":0.035,\"D\":0.66,\"E\":0.01,\"F\":0.015,\"G\":0.22,\"H\":0.01},\"expected_alpha_interval\":[0.025,0.14]}",
+ "cost_usd": 0.104634,
+ "seconds": 5.5,
+ "response": {
+  "id": "gen-1797893577-fFWOZLScdMdXNBiazUe0",
+  "object": "chat.completion",
+  "created": 1797893577,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"D\",\"weight\":1.0,\"risk\":\"Supply constraints derail margin recovery\",\"kill\":\"Sales growth below 8% with contracting gross margin\"}],\"p_beats_hurdle\":{\"A\":0.005,\"B\":0.09,\"C\":0.035,\"D\":0.66,\"E\":0.01,\"F\":0.015,\"G\":0.22,\"H\":0.01},\"expected_alpha_interval\":[0.025,0.14]}",
+     "refusal": null,
+     "reasoning": "**Analyzing investment options**\n\nI'm evaluating companies based on their margins and fair value. It seems G could be a hidden winner, but I have concerns about its DSO trend. D appears to be the strongest overall.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing investment options**\n\nI'm evaluating companies based on their margins and fair value. It seems G could be a hidden winner, but I have concerns about its DSO trend. D appears to be the strongest overall.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0cd08065eb14551f016b29adcad86c87d198dda12b2012fae6",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9788,
+   "completion_tokens": 169,
+   "total_tokens": 9957,
+   "cost": 0.104634,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9785,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9785
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.104634,
+    "upstream_inference_prompt_cost": 0.097874,
+    "upstream_inference_completions_cost": 0.00676
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 60,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

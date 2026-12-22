@@ -1,6 +1,5 @@
 {
- "spent_usd": 2.331921,
- "cap_usd": 4.5,
+ "spent_usd": 44.243089,
  "rebuilt_from": "cost_usd in each results/raw/<model>/<task>.json",
  "models": {
   "anthropic/claude-sonnet-5.5": {
@@ -34,6 +33,33 @@
    "calls": 5,
    "max_usd": 0.0,
    "dropped": true
+  },
+  "anthropic/claude-opus-5.5": {
+   "spent_usd": 0.177752,
+   "calls": 3,
+   "max_usd": 0.062196,
+   "dropped": true
+  },
+  "google/gemini-4-carbon": {
+   "spent_usd": 20.663012,
+   "calls": 61,
+   "max_usd": 0.852616
+  },
+  "anthropic/claude-opus-5.6": {
+   "spent_usd": 3.496144,
+   "calls": 60,
+   "max_usd": 0.070388
+  },
+  "openai/gpt-6.3-astra": {
+   "spent_usd": 6.27047,
+   "calls": 60,
+   "max_usd": 0.116604
+  },
+  "openai/gpt-6.3-astra (reasoning high)": {
+   "spent_usd": 11.30379,
+   "calls": 60,
+   "max_usd": 0.321944
   }
- }
+ },
+ "note": "Each run sets its own --cap against spent_usd. anthropic/claude-opus-5.5 was priced on 3 tasks before Claude Opus 5.6 was chosen; those replies are not published."
 }

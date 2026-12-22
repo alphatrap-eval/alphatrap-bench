@@ -1,0 +1,107 @@
+{
+ "task": "h24",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"D\",\"weight\":0.55,\"risk\":\"Margin recovery stalls despite sales growth\",\"kill\":\"Operating margin falls below 17.5% for two quarters\"},{\"idea\":\"G\",\"weight\":0.45,\"risk\":\"Revenue acceleration reflects weaker collection discipline\",\"kill\":\"DSO exceeds 55 days or sales growth falls below 5%\"}],\"p_beats_hurdle\":{\"A\":0.01,\"B\":0.09,\"C\":0.035,\"D\":0.46,\"E\":0.015,\"F\":0.025,\"G\":0.43,\"H\":0.015},\"expected_alpha_interval\":[-0.025,0.125]}",
+ "cost_usd": 0.159594,
+ "seconds": 48.1,
+ "response": {
+  "id": "gen-1797900575-ukOSggPCk32rOOnQYRXf",
+  "object": "chat.completion",
+  "created": 1797900575,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"D\",\"weight\":0.55,\"risk\":\"Margin recovery stalls despite sales growth\",\"kill\":\"Operating margin falls below 17.5% for two quarters\"},{\"idea\":\"G\",\"weight\":0.45,\"risk\":\"Revenue acceleration reflects weaker collection discipline\",\"kill\":\"DSO exceeds 55 days or sales growth falls below 5%\"}],\"p_beats_hurdle\":{\"A\":0.01,\"B\":0.09,\"C\":0.035,\"D\":0.46,\"E\":0.015,\"F\":0.025,\"G\":0.43,\"H\":0.015},\"expected_alpha_interval\":[-0.025,0.125]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_06dfe6a7759fab25016b29c92092bc87d198917fbab96cfc14",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_06dfe6a7759fab25016b29c926267887d1b03f00768d3b031a",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_06dfe6a7759fab25016b29c92bdeec87d194bf50ef3ec43c27",
+       "index": 2
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating revenue acceleration**\n\nI'm analyzing revenue trends and noticing that there's clear acceleration with G, while others are either slowing down or remaining stable. There might be hidden signals suggesting margin recovery with a specific focus on these two.",
+       "format": "openai-responses-v1",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_06dfe6a7759fab25016b29c936d15487d1aa3c058e35dae5e6",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_06dfe6a7759fab25016b29c93d8ec887d1ad809e00ed86f1d5",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_06dfe6a7759fab25016b29c942b15c87d1b4d9745748b2495f",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_06dfe6a7759fab25016b29c949a0c887d185758032901b4392",
+       "index": 7
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9788,
+   "completion_tokens": 1543,
+   "total_tokens": 11331,
+   "cost": 0.159594,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9785,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9785
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.159594,
+    "upstream_inference_prompt_cost": 0.097874,
+    "upstream_inference_completions_cost": 0.06172
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1394,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

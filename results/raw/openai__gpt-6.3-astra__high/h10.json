@@ -1,0 +1,131 @@
+{
+ "task": "h10",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"F\",\"weight\":0.8,\"risk\":\"Cyclical margin reversal and rising debt\",\"kill\":\"Operating margin below 26% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.009,\"B\":0.021,\"C\":0.035,\"D\":0.006,\"E\":0.032,\"F\":0.48,\"G\":0.085,\"H\":0.12},\"expected_alpha_interval\":[-0.045,0.125]}",
+ "cost_usd": 0.211714,
+ "seconds": 84.4,
+ "response": {
+  "id": "gen-1797900257-YPi7I60v3aIGELenRHIv",
+  "object": "chat.completion",
+  "created": 1797900257,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"F\",\"weight\":0.8,\"risk\":\"Cyclical margin reversal and rising debt\",\"kill\":\"Operating margin below 26% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.009,\"B\":0.021,\"C\":0.035,\"D\":0.006,\"E\":0.032,\"F\":0.48,\"G\":0.085,\"H\":0.12},\"expected_alpha_interval\":[-0.045,0.125]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c7e3035c87d19fa520c869428c80",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c7e9628887d1b4419179a643b493",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c7f3ce6487d1be4df4cf835fa070",
+       "index": 2
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Considering investor behavior**\n\nI need to think about how investor behavior compares to expected benchmarks. Understanding this can help in assessing performance and making informed decisions. Let's explore this further!",
+       "format": "openai-responses-v1",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c800d34087d18c22e4a49091b846",
+       "index": 4
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Considering market factors**\n\nI'm analyzing the current P/E ratio compared to historical highs and noticing the margin is low. With a potential sales increase of 10%, I wonder if G could emerge as a strong performer.",
+       "format": "openai-responses-v1",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c80816b887d1b7e8ece875737f70",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c8153cd087d189120144ade1b85e",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c81951c887d1bac4815e39e4993e",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c823feac87d194d8aba6c067d302",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c82ad97087d1868614006f59693a",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_01846dffb2e6b120016b29c833a18487d181367502677e76d0",
+       "index": 11
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9844,
+   "completion_tokens": 2832,
+   "total_tokens": 12676,
+   "cost": 0.211714,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9841,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9841
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.211714,
+    "upstream_inference_prompt_cost": 0.098434,
+    "upstream_inference_completions_cost": 0.11328
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2720,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

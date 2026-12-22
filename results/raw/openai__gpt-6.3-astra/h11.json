@@ -1,0 +1,65 @@
+{
+ "task": "h11",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin expansion reverses and supply constraints persist\",\"kill\":\"Gross margin falls below 49% alongside negative EPS revisions\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.065,\"C\":0.89,\"D\":0.015,\"E\":0.005,\"F\":0.025,\"G\":0.055,\"H\":0.035},\"expected_alpha_interval\":[0.05,0.19]}",
+ "cost_usd": 0.104234,
+ "seconds": 5.3,
+ "response": {
+  "id": "gen-1797893537-qsQWbIh4IhU9u0n2yg7B",
+  "object": "chat.completion",
+  "created": 1797893537,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin expansion reverses and supply constraints persist\",\"kill\":\"Gross margin falls below 49% alongside negative EPS revisions\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.065,\"C\":0.89,\"D\":0.015,\"E\":0.005,\"F\":0.025,\"G\":0.055,\"H\":0.035},\"expected_alpha_interval\":[0.05,0.19]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_04808cc075bedeb9016b29ada2626c87d1920d1ff3f2f61035",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9784,
+   "completion_tokens": 160,
+   "total_tokens": 9944,
+   "cost": 0.104234,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9781,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9781
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.104234,
+    "upstream_inference_prompt_cost": 0.097834,
+    "upstream_inference_completions_cost": 0.0064
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 47,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

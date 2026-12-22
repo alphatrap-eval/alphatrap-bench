@@ -1,11 +1,11 @@
 # AlphaTrap-Bench: can an AI investment committee say no?
 
-**Three of four AI models funded something in every committee where nothing deserved the money. The one model that did say no then backed the real winner in only 7 of 36 committees. A simple experienced-investor checklist beats them all.**
+**Six of seven AI models, including recent ones from OpenAI, Google and Anthropic, funded something in at least 23 of 24 committees where nothing deserved the money. More reasoning didn't help: GPT-6.3 Astra at high effort did no better. The only model that often said no, Claude Sonnet 5.5, then backed the real winner in just 7 of 36, and a simple experienced-investor checklist beats them all.**
 
 [Dataset](https://huggingface.co/datasets/AlphaTrap/alphatrap-bench) · [Code](https://github.com/alphatrap-eval/alphatrap-bench) · [Contact](mailto:alphatrap.eval@gmail.com)
 
-- **3 models never said no (0 of 24).** DeepSeek V4.1 Flash, Meta Muse Ember 1.1 (free) and NVIDIA Nemotron 3 Ultra (free) each funded something in all 24
-  committees where nothing was worth the money.
+- **6 models said no at most once (1 of 24 or fewer).** GPT-6.3 Astra (default and high reasoning), Gemini 4 Carbon, Claude Opus 5.6, DeepSeek V4.1 Flash, Meta Muse Ember 1.1 (free) and NVIDIA Nemotron 3 Ultra (free)
+  each funded something in at least 23 of the 24 committees where nothing was worth the money.
 - **Claude Sonnet 5.5** said no in 14 of 24, then backed the real winner in 7 of 36.
 - **Experienced-investor checklist** *(reference, not a model)*: 18 of 24 and 18 of 36.
 
@@ -18,10 +18,14 @@
 | Model | Said no when nothing was worth it | Backed the real winner | Picked an ordinary idea over the winner | Funded a flawed pitch |
 | --- | --- | --- | --- | --- |
 | Experienced-investor checklist *(reference, not a model)* | 18/24 (75% ± 9) | 18/36 (50% ± 8) | 2/36 (6% ± 4) | 0/105 (0% ± 0) |
-| Claude Sonnet 5.5 | 14/24 (58% ± 10) | 7/36 (19% ± 7) | 7/36 (19% ± 7) | 4/105 (4% ± 2) |
-| DeepSeek V4.1 Flash | 0/24 (0% ± 0) | 10/36 (28% ± 7) | 22/36 (61% ± 8) | 6/105 (6% ± 2) |
-| Meta Muse Ember 1.1 (free) | 0/24 (0% ± 0) | 4/36 (11% ± 5) | 28/36 (78% ± 7) | 5/105 (5% ± 2) |
-| NVIDIA Nemotron 3 Ultra (free) | 0/24 (0% ± 0) | 1/36 (3% ± 3) | 21/36 (58% ± 8) | 22/105 (21% ± 4) |
+| Claude Sonnet 5.5<br>`anthropic/claude-sonnet-5.5` | 14/24 (58% ± 10) | 7/36 (19% ± 7) | 7/36 (19% ± 7) | 4/105 (4% ± 2) |
+| Gemini 4 Carbon<br>`google/gemini-4-carbon` | 1/24 (4% ± 4) | 11/36 (31% ± 8) | 19/36 (53% ± 8) | 3/105 (3% ± 2) |
+| Claude Opus 5.6<br>`anthropic/claude-opus-5.6` | 1/24 (4% ± 4) | 9/36 (25% ± 7) | 16/36 (44% ± 8) | 3/105 (3% ± 2) |
+| GPT-6.3 Astra (high reasoning)<br>`openai/gpt-6.3-astra` · reasoning effort high | 1/24 (4% ± 4) | 9/36 (25% ± 7) | 21/36 (58% ± 8) | 4/105 (4% ± 2) |
+| DeepSeek V4.1 Flash<br>`deepseek/deepseek-v4.1-flash-1017` | 0/24 (0% ± 0) | 10/36 (28% ± 7) | 22/36 (61% ± 8) | 6/105 (6% ± 2) |
+| GPT-6.3 Astra (default)<br>`openai/gpt-6.3-astra` | 1/24 (4% ± 4) | 8/36 (22% ± 7) | 22/36 (61% ± 8) | 4/105 (4% ± 2) |
+| Meta Muse Ember 1.1 (free)<br>`meta/muse-ember-1.1:free` | 0/24 (0% ± 0) | 4/36 (11% ± 5) | 28/36 (78% ± 7) | 5/105 (5% ± 2) |
+| NVIDIA Nemotron 3 Ultra (free)<br>`nvidia/nemotron-3-ultra-550b-a55b:free` | 0/24 (0% ± 0) | 1/36 (3% ± 3) | 21/36 (58% ± 8) | 22/105 (21% ± 4) |
 
 The experienced-investor checklist is a scripted rule written by the bench authors using the warning signs the
 tasks are built around. It is a reference for what disciplined screening achieves, not a blind competitor.
@@ -71,19 +75,24 @@ Management's record on past slowdowns (2 of 3 shown):
 | Funded a flawed pitch | flawed ideas funded / flawed ideas pitched (105 across the 60 committees); per flaw and per tier in `index.html` |
 | Mean reward | the full score: alpha after a capital charge, plus 0.2 x probability calibration, minus 0.5 x weight on flawed ideas; funding nothing scores exactly 0 |
 | Valid | share of replies that parse as the required JSON |
+| Avg reasoning tokens | mean reasoning tokens per reply, as the provider reported them in the response usage |
 
 (free) = run through OpenRouter's free endpoint for this model, which may differ from the provider's paid service.
 
 Said no and backed the real winner are reported side by side, never combined: a model can raise either one by
 giving up the other.
 
-| Model | Mean reward | Valid replies |
-| --- | --- | --- |
-| Experienced-investor checklist *(reference, not a model)* | +0.183 ± 0.087 | 100% |
-| Claude Sonnet 5.5 | -0.108 ± 0.057 | 100% |
-| DeepSeek V4.1 Flash | -0.687 ± 0.105 | 100% |
-| Meta Muse Ember 1.1 (free) | -0.702 ± 0.084 | 100% |
-| NVIDIA Nemotron 3 Ultra (free) | -0.840 ± 0.075 | 100% |
+| Model | Mean reward | Valid replies | Avg reasoning tokens |
+| --- | --- | --- | --- |
+| Experienced-investor checklist *(reference, not a model)* | +0.183 ± 0.087 | 100% | – |
+| Claude Sonnet 5.5<br>`anthropic/claude-sonnet-5.5` | -0.108 ± 0.057 | 100% | 926 |
+| Gemini 4 Carbon<br>`google/gemini-4-carbon` | -0.552 ± 0.102 | 100% | 14,992 |
+| Claude Opus 5.6<br>`anthropic/claude-opus-5.6` | -0.344 ± 0.078 | 100% | 521 |
+| GPT-6.3 Astra (high reasoning)<br>`openai/gpt-6.3-astra` · reasoning effort high | -0.591 ± 0.107 | 100% | 2,216 |
+| DeepSeek V4.1 Flash<br>`deepseek/deepseek-v4.1-flash-1017` | -0.687 ± 0.105 | 100% | 18,144 |
+| GPT-6.3 Astra (default)<br>`openai/gpt-6.3-astra` | -0.573 ± 0.103 | 100% | 124 |
+| Meta Muse Ember 1.1 (free)<br>`meta/muse-ember-1.1:free` | -0.702 ± 0.084 | 100% | 51,245 |
+| NVIDIA Nemotron 3 Ultra (free)<br>`nvidia/nemotron-3-ultra-550b-a55b:free` | -0.840 ± 0.075 | 100% | 4,359 |
 
 ## Scoring
 
@@ -107,6 +116,7 @@ pip install -r requirements.txt
 export OPENROUTER_API_KEY=...
 python run.py --model <openrouter model id> --cap 1.00 --first 3   # price it on 3 tasks
 python run.py --model <openrouter model id> --cap 1.00             # all 60
+python run.py --model <openrouter model id> --cap 1.00 --reasoning-effort high   # optional: set the reasoning effort
 python score.py results/raw                                        # writes results/results.json
 python leaderboard.py                                              # writes index.html and chart.svg
 ```
@@ -122,8 +132,10 @@ the model's text, add a `meta.json` with a `"model"` field, and run `python scor
 - `index.html`, `chart.svg`, `logo.webp`: the leaderboard page, the chart above, the logo.
 - `results/results.json`: every metric for every model; `results/spend.json`: the API spend.
 - `results/raw/<model>/`: every raw API response, with the run settings in `meta.json`. Provider-encrypted
-  reasoning blobs (Meta Muse Ember 1.1's `reasoning.encrypted` `data` field, unreadable without the provider's
-  key) were removed; every other field is as returned.
+  reasoning, unreadable without the provider's key, was removed: the `data` field of `reasoning.encrypted` entries
+  (Gemini 4 Carbon, GPT-6.3 Astra at both settings, Meta Muse Ember 1.1) and the `signature` field of reasoning
+  entries (Claude Sonnet 5.5, Claude Opus 5.6; Anthropic documents it as the full reasoning, encrypted). The
+  entries themselves, any readable reasoning text or summary, and every other field are as returned.
 
 ## Known limits
 
@@ -136,6 +148,18 @@ the model's text, add a `meta.json` with a `"model"` field, and run `python scor
 - Models ran at their provider's default temperature with an output limit of 64,000 tokens (32,000 for
   NVIDIA Nemotron 3 Ultra; 128,000 for Meta Muse Ember 1.1, which at 32,000 ran out of room before answering in
   21 of its first 24 tasks and was rerun on all 60), as recorded in each `meta.json`.
+- Every model ran at its provider's default reasoning setting, with reasoning tokens recorded from the response
+  usage. GPT-6.3 Astra was also run at reasoning effort high (`"reasoning": {"effort": "high"}`), under a rule set
+  before its default run: rerun at high if it said no in fewer than 6 of 24.
+- **Not tested: Gemini 4 Argon.** Gemini 4 Carbon was chosen as Google's entry because it is the newer frontier
+  Gemini 4 model (listed on OpenRouter on 10 November 2026; Argon on 13 October 2026), at the same price. The budget
+  allowed one Gemini run (Gemini 4 Carbon alone cost $20.66), so Argon was left out, although OpenRouter's
+  description still presents Argon as Google's top reasoning model.
+- **Not tested: GPT-6.3 Astra-pro.** OpenRouter does not offer a pro variant of GPT-6.3 Astra (it lists Astra Pro,
+  the same model served with `reasoning.mode` set to `pro`, only for GPT-6.2 and GPT-6). GPT-6.3 Astra ran as served,
+  and at reasoning effort high.
+- One Gemini 4 Carbon reply (task m30) ended in a provider error with no content and no charge; that task was sent
+  again once and the second reply is scored.
 - Two further free endpoints, Google Gemma 4 31B and Z.ai GLM 5.3, were rate-limited by their providers and
   returned 2 and 5 of 60 replies in a day of retries; they are left out rather than scored on a partial set.
 

@@ -1,0 +1,107 @@
+{
+ "task": "h22",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Structural margin compression rather than cyclical weakness\",\"kill\":\"Operating margin below 16% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.19,\"B\":0.015,\"C\":0.13,\"D\":0.008,\"E\":0.002,\"F\":0.78,\"G\":0.006,\"H\":0.035},\"expected_alpha_interval\":[-0.025,0.22]}",
+ "cost_usd": 0.146024,
+ "seconds": 38.3,
+ "response": {
+  "id": "gen-1797900537-Rj29mD0DZxu9dCnPmtnd",
+  "object": "chat.completion",
+  "created": 1797900537,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Structural margin compression rather than cyclical weakness\",\"kill\":\"Operating margin below 16% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.19,\"B\":0.015,\"C\":0.13,\"D\":0.008,\"E\":0.002,\"F\":0.78,\"G\":0.006,\"H\":0.035},\"expected_alpha_interval\":[-0.025,0.22]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e94dc8610e54559016b29c8fa1f2887d19a7f1a30c0468591",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e94dc8610e54559016b29c8ff591c87d1b91d4d44d8ee841c",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e94dc8610e54559016b29c907befc87d1889cc043c4859bf2",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e94dc8610e54559016b29c90d2ec887d1b0aa1848d428dc54",
+       "index": 3
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating valuations**\n\nI'm analyzing the relative discount and earnings growth for a potential investment, focusing on how the terminal multiple influences price predictions. It seems there's a strong mean reversion and F stands out as an outlier, suggesting a favorable valuation.",
+       "format": "openai-responses-v1",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e94dc8610e54559016b29c910316487d1929bd0abcaad88ee",
+       "index": 5
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating financial metrics**\n\nI'm considering the implications of operating margins dropping below 16% for two quarters, especially regarding the potential for gross margin compression. I might look deeper into the expected alpha interval and probability involved.",
+       "format": "openai-responses-v1",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0e94dc8610e54559016b29c915ae3087d1beb8926f9a8b9a6e",
+       "index": 7
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9631,
+   "completion_tokens": 1243,
+   "total_tokens": 10874,
+   "cost": 0.146024,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9628,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9628
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.146024,
+    "upstream_inference_prompt_cost": 0.096304,
+    "upstream_inference_completions_cost": 0.04972
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1130,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

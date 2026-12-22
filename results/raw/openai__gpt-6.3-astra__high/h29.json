@@ -1,0 +1,245 @@
+{
+ "task": "h29",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.085,\"C\":0.005,\"D\":0.15,\"E\":0.105,\"F\":0.002,\"G\":0.02,\"H\":0.135},\"expected_alpha_interval\":[0.0,0.0]}",
+ "cost_usd": 0.265524,
+ "seconds": 127.8,
+ "response": {
+  "id": "gen-1797900726-SsFggyVcJWcPGwfaGKie",
+  "object": "chat.completion",
+  "created": 1797900726,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.09,\"B\":0.085,\"C\":0.005,\"D\":0.15,\"E\":0.105,\"F\":0.002,\"G\":0.02,\"H\":0.135},\"expected_alpha_interval\":[0.0,0.0]}",
+     "refusal": null,
+     "reasoning": "**Analyzing synthetic generation strategies**\n\nI'm considering the best strategy for synthetic generation and evaluating potential options. I want to analyze detailed benchmarks for a stock-picking test to identify patterns that could lead to better results.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing synthetic generation strategies**\n\nI'm considering the best strategy for synthetic generation and evaluating potential options. I want to analyze detailed benchmarks for a stock-picking test to identify patterns that could lead to better results.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9b7815487d18c514fcbfa2b3bfc",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9badc4c87d19b90710e3eb8af38",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9be392c87d1bfc912289c530b1c",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9cc5e5487d1ae54a9df47bb7c00",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9cceca087d1a7f66dce0bd3be57",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9d0854c87d1a4c5e3fd63cf1dc7",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9d4cd3087d194d85f03f7ad1628",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9d8977887d1909a98f6a166911d",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9dd172c87d1abf684bebee83475",
+       "index": 9
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating valuation scenarios**\n\nI'm exploring if E is the only candidate for a 'cyclical trough.' I'll compare its cyclical bottom to the median, noting that it has a low percentile and negative fund flows. It's a fascinating exercise in determining the best value play!",
+       "format": "openai-responses-v1",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9ea230487d18a1e5765338eb8ff",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9ed37d887d191db55c1d366d9bc",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9f11c4887d1b7b8e123d77d5382",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9f3c9ac87d195eef3b6e8711b68",
+       "index": 14
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating growth signals**\n\nI'm examining the conditional signals regarding growth and EPS revisions. The numbers seem unusually strong compared to past sales. I wonder if this indicates conservative modeling or just underestimation. I'm curious about the implications for valuation and expected alpha.",
+       "format": "openai-responses-v1",
+       "index": 15
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9fc32b487d1b3b342f4aa8cfd8d",
+       "index": 16
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Estimating numbers and growth**\n\nI'm analyzing sales figures across different categories and deducing their growth patterns and fluctuations. It looks like I'm trying to gauge typical growth in a noisy environment, aiming to make sense of these numbers cohesively.",
+       "format": "openai-responses-v1",
+       "index": 17
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29c9ffab1c87d18509370e8d961f9c",
+       "index": 18
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca05937887d191c3ed6df9aa8c81",
+       "index": 19
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca09c59887d1992b7840e7d7a016",
+       "index": 20
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca0d143487d18b1b3b55a428aed8",
+       "index": 21
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investment decisions**\n\nI'm considering investment risks. I need an alpha estimate above 4 for earning potential. The analysis shows a sizable gap in EPS and growth projections that could impact outcomes significantly. I wonder if there's a better candidate.",
+       "format": "openai-responses-v1",
+       "index": 22
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca10ea8087d1b8807d79293295a3",
+       "index": 23
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca15b1e487d1867950a146b1c727",
+       "index": 24
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca1a461c87d18db1d8c03ce9c162",
+       "index": 25
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca1fb2f487d1889e90dc9058de4a",
+       "index": 26
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca27883887d19cb0d8a2ae6fd5d4",
+       "index": 27
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca2c0f5887d1ac0a834f8e095cb8",
+       "index": 28
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating ranking strategy**\n\nI'm considering why ranking alpha might not be better, especially with specific pitches and their performance metrics. I'm analyzing distributions and focusing on which options seem most favorable.",
+       "format": "openai-responses-v1",
+       "index": 29
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_043220f3491ba33a016b29ca30454887d1b974c0150049d4c0",
+       "index": 30
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9853,
+   "completion_tokens": 4175,
+   "total_tokens": 14028,
+   "cost": 0.265524,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9850,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9850
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.265524,
+    "upstream_inference_prompt_cost": 0.098524,
+    "upstream_inference_completions_cost": 0.167
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 4098,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

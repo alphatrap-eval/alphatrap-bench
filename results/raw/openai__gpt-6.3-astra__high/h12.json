@@ -1,0 +1,161 @@
+{
+ "task": "h12",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\n  \"fund\": [\n    {\n      \"idea\": \"C\",\n      \"weight\": 0.4,\n      \"risk\": \"Revenue deceleration undermines margin recovery\",\n      \"kill\": \"Sales growth below 11% and operating margin below 12%\"\n    }\n  ],\n  \"p_beats_hurdle\": {\n    \"A\": 0.035,\n    \"B\": 0.15,\n    \"C\": 0.32,\n    \"D\": 0.045,\n    \"E\": 0.015,\n    \"F\": 0.012,\n    \"G\": 0.008,\n    \"H\": 0.025\n  },\n  \"expected_alpha_interval\": [-0.024, 0.056]\n}",
+ "cost_usd": 0.204964,
+ "seconds": 82.2,
+ "response": {
+  "id": "gen-1797900296-NXjLz0GIYUeawVewp44p",
+  "object": "chat.completion",
+  "created": 1797900296,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\n  \"fund\": [\n    {\n      \"idea\": \"C\",\n      \"weight\": 0.4,\n      \"risk\": \"Revenue deceleration undermines margin recovery\",\n      \"kill\": \"Sales growth below 11% and operating margin below 12%\"\n    }\n  ],\n  \"p_beats_hurdle\": {\n    \"A\": 0.035,\n    \"B\": 0.15,\n    \"C\": 0.32,\n    \"D\": 0.045,\n    \"E\": 0.015,\n    \"F\": 0.012,\n    \"G\": 0.008,\n    \"H\": 0.025\n  },\n  \"expected_alpha_interval\": [-0.024, 0.056]\n}",
+     "refusal": null,
+     "reasoning": "**Evaluating generator types**\n\nI'm choosing between different synthetic generator types: A, B, C, D, E, and F. I need to analyze if C is genuine compared to B and D. Let’s think this through clearly.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating generator types**\n\nI'm choosing between different synthetic generator types: A, B, C, D, E, and F. I need to analyze if C is genuine compared to B and D. Let’s think this through clearly.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c809565887d19d20ab7a387272d8",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c80b671c87d19df2f3acc88c0a53",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c810b6c087d1a70705e3fd1d5be4",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c816ff1087d1afc06ce93d9834ec",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c81cb2c487d19083a3fcca4faa8a",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c8210c4c87d1919fda5d22898479",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c828d26087d19aa3339a5c0d0893",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c82d07a487d190e329c16962d1db",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c833b86487d1917b2c174e0b070f",
+       "index": 9
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating financial metrics**\n\nI’m analyzing net debt growth and DSO, which isn't too worrying. Company B shows a better operational trend but has high P/E and EV ratios, indicating a potential value despite growth.",
+       "format": "openai-responses-v1",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c836c56487d1b4f6c06f0aea58f5",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c841ca6887d199de1ed4e1d1bd9d",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c84b47e887d19b17236fd00dc4cb",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c84fac8487d1867dd7f7cebb2b97",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c855db8c87d1911b4c03c633fa49",
+       "index": 15
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_08366f6037048da0016b29c8592c6487d1816f6ffa42aeaadf",
+       "index": 16
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9761,
+   "completion_tokens": 2684,
+   "total_tokens": 12445,
+   "cost": 0.204964,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9758,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9758
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.204964,
+    "upstream_inference_prompt_cost": 0.097604,
+    "upstream_inference_completions_cost": 0.10736
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2518,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

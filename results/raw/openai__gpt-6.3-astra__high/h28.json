@@ -1,0 +1,143 @@
+{
+ "task": "h28",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Growth deceleration against demanding earnings expectations\",\"kill\":\"Sales growth below 15% with operating margin below 14%\"}],\"p_beats_hurdle\":{\"A\":0.43,\"B\":0.005,\"C\":0.085,\"D\":0.015,\"E\":0.035,\"F\":0.18,\"G\":0.12,\"H\":0.02},\"expected_alpha_interval\":[-0.035,0.13]}",
+ "cost_usd": 0.204994,
+ "seconds": 82.3,
+ "response": {
+  "id": "gen-1797900726-0IKUEgcQPIefqaytgayy",
+  "object": "chat.completion",
+  "created": 1797900726,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Growth deceleration against demanding earnings expectations\",\"kill\":\"Sales growth below 15% with operating margin below 14%\"}],\"p_beats_hurdle\":{\"A\":0.43,\"B\":0.005,\"C\":0.085,\"D\":0.015,\"E\":0.035,\"F\":0.18,\"G\":0.12,\"H\":0.02},\"expected_alpha_interval\":[-0.035,0.13]}",
+     "refusal": null,
+     "reasoning": "**Analyzing stock potential**\n\nI'm considering the stock's undervaluation, improving margins, and stable cash flow. There seems to be much potential, but I need to dig deeper to confirm its viability.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing stock potential**\n\nI'm considering the stock's undervaluation, improving margins, and stable cash flow. There seems to be much potential, but I need to dig deeper to confirm its viability.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9b753a487d1925a7f9fc7abc699",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9c79f7487d186097ef381e144b4",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9cdabcc87d1a760f820fac3e1d6",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9d98f6c87d1977210177008090a",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9dd3c0087d1bd7e886ea5d05a35",
+       "index": 5
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating sales performance**\n\nI’m noticing that C's sales are stagnating and the trailing twelve months earnings per share (EPS) is down by 5.6%. The decline in gross margin of 1.4% raises some concerns.",
+       "format": "openai-responses-v1",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9e2774487d192c885fe42c12263",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9eb0a5487d1a1842ae21cc300bb",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9f43ec487d19c6c2d98423b1589",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9fa1f8c87d1b13d64bab5f68fdc",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29c9fd47f887d19971c034b6416903",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29ca01c71c87d1bdc39f281f48d05d",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_052957c7c3c84fd0016b29ca04cf2887d1b1f5984738ce2615",
+       "index": 13
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9700,
+   "completion_tokens": 2700,
+   "total_tokens": 12400,
+   "cost": 0.204994,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9697,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9697
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.204994,
+    "upstream_inference_prompt_cost": 0.096994,
+    "upstream_inference_completions_cost": 0.108
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2585,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

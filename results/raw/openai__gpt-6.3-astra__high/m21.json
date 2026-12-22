@@ -1,0 +1,185 @@
+{
+ "task": "m21",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.65,\"risk\":\"Margin compression proves structural rather than cyclical\",\"kill\":\"Operating margin falls below 15% or fails to stabilize within three quarters\"},{\"idea\":\"D\",\"weight\":0.35,\"risk\":\"Slowing sales reverse operating leverage\",\"kill\":\"Operating margin falls below 10.5% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.08,\"B\":0.46,\"C\":0.05,\"D\":0.27,\"E\":0.14,\"F\":0.01},\"expected_alpha_interval\":[-0.04,0.15]}",
+ "cost_usd": 0.296624,
+ "seconds": 138.0,
+ "response": {
+  "id": "gen-1797899807-W1FydD2KlVpWp1xblJcr",
+  "object": "chat.completion",
+  "created": 1797899807,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"B\",\"weight\":0.65,\"risk\":\"Margin compression proves structural rather than cyclical\",\"kill\":\"Operating margin falls below 15% or fails to stabilize within three quarters\"},{\"idea\":\"D\",\"weight\":0.35,\"risk\":\"Slowing sales reverse operating leverage\",\"kill\":\"Operating margin falls below 10.5% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.08,\"B\":0.46,\"C\":0.05,\"D\":0.27,\"E\":0.14,\"F\":0.01},\"expected_alpha_interval\":[-0.04,0.15]}",
+     "refusal": null,
+     "reasoning": "**Evaluating data generators**\n\nI'm considering synthetic data generators and their possible outcomes. I need to weigh options for different types of data patterns carefully to determine which could yield the best results. Let’s dig deeper into choices B, D, and E as potential candidates.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating data generators**\n\nI'm considering synthetic data generators and their possible outcomes. I need to weigh options for different types of data patterns carefully to determine which could yield the best results. Let’s dig deeper into choices B, D, and E as potential candidates.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c620642487d1b064e12780547a27",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c622dec887d1b1918fa42425d2a3",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c62fc6a487d1a66bdca4d37e1e14",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c63d122887d1a89845fa99c0a780",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c643704087d1849ae6cad24594c9",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c64d281c87d1aea2cbfea6cbeb45",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c65ab66887d1850b94aa56d70788",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c66396f487d18339dd1362110214",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c66a33e487d1ab58394df1cd5dab",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c66d544087d1a3950a474cf8070f",
+       "index": 10
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c67bf24487d1a8b4035ed5fa4f0b",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c67d49f087d1900f3bd100740b05",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c683263087d18bb23d16ea9b11a4",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c68ce1bc87d181281eed74f8748b",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c693db9c87d19eb36d5cad8e4601",
+       "index": 15
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c699b3f487d19eece53af80f2399",
+       "index": 16
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c69d7fb887d187131edb2d7a4151",
+       "index": 17
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c6a24aac87d1b8ad5747ad607bc3",
+       "index": 18
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating strategies**\n\nI’m thinking about possibility B and whether it could be wrong if I directly extrapolate values. It seems that a negative FY1 could actually improve the future fair valuation, suggesting a safe enough strategy with a significant discount.",
+       "format": "openai-responses-v1",
+       "index": 19
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0870b64431dc1478016b29c6a571d487d188540ec90fa79b25",
+       "index": 20
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9275,
+   "completion_tokens": 5097,
+   "total_tokens": 14372,
+   "cost": 0.296624,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9272,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9272
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.296624,
+    "upstream_inference_prompt_cost": 0.092744,
+    "upstream_inference_completions_cost": 0.20388
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 4957,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

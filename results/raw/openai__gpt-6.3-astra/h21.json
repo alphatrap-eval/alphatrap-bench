@@ -1,0 +1,77 @@
+{
+ "task": "h21",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"E\",\"weight\":0.6,\"risk\":\"Persistent margin compression and unreliable recovery guidance\",\"kill\":\"Sales growth below 7% with margins below 13%\"},{\"idea\":\"G\",\"weight\":0.4,\"risk\":\"Rising debt undermines capital returns\",\"kill\":\"Leverage exceeds 1.8x or earnings revisions turn negative\"}],\"p_beats_hurdle\":{\"A\":0.07,\"B\":0.06,\"C\":0.025,\"D\":0.015,\"E\":0.43,\"F\":0.045,\"G\":0.31,\"H\":0.01},\"expected_alpha_interval\":[-0.035,0.135]}",
+ "cost_usd": 0.109394,
+ "seconds": 10.6,
+ "response": {
+  "id": "gen-1797893567-xnI0CND02P1ZAhykU3Y7",
+  "object": "chat.completion",
+  "created": 1797893567,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"E\",\"weight\":0.6,\"risk\":\"Persistent margin compression and unreliable recovery guidance\",\"kill\":\"Sales growth below 7% with margins below 13%\"},{\"idea\":\"G\",\"weight\":0.4,\"risk\":\"Rising debt undermines capital returns\",\"kill\":\"Leverage exceeds 1.8x or earnings revisions turn negative\"}],\"p_beats_hurdle\":{\"A\":0.07,\"B\":0.06,\"C\":0.025,\"D\":0.015,\"E\":0.43,\"F\":0.045,\"G\":0.31,\"H\":0.01},\"expected_alpha_interval\":[-0.035,0.135]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_029525a0c1dca42b016b29adc031c487d1941f9641f3a95d31",
+       "index": 0
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating valuations**\n\nI'm considering that E might have the best valuation with low multiples at a trough, while G is above median but appears cheap due to a historic lower margin. Choosing both seems wise!",
+       "format": "openai-responses-v1",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_029525a0c1dca42b016b29adc6021087d1a91d1b5f7ec874f3",
+       "index": 2
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9652,
+   "completion_tokens": 322,
+   "total_tokens": 9974,
+   "cost": 0.109394,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9649,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9649
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.109394,
+    "upstream_inference_prompt_cost": 0.096514,
+    "upstream_inference_completions_cost": 0.01288
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 172,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

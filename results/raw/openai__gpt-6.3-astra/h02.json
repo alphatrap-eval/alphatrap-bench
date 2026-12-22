@@ -1,0 +1,77 @@
+{
+ "task": "h02",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"G\",\"weight\":0.6,\"risk\":\"Continued operating margin compression\",\"kill\":\"Operating margin falls below 12%\"},{\"idea\":\"B\",\"weight\":0.4,\"risk\":\"Crowded positioning and delayed recovery\",\"kill\":\"Sales growth drops below 8%\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.29,\"C\":0.055,\"D\":0.085,\"E\":0.025,\"F\":0.01,\"G\":0.39,\"H\":0.055},\"expected_alpha_interval\":[-0.025,0.16]}",
+ "cost_usd": 0.109494,
+ "seconds": 9.3,
+ "response": {
+  "id": "gen-1797893511-zCDUBVeFxicKbl0Yd5i4",
+  "object": "chat.completion",
+  "created": 1797893511,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"G\",\"weight\":0.6,\"risk\":\"Continued operating margin compression\",\"kill\":\"Operating margin falls below 12%\"},{\"idea\":\"B\",\"weight\":0.4,\"risk\":\"Crowded positioning and delayed recovery\",\"kill\":\"Sales growth drops below 8%\"}],\"p_beats_hurdle\":{\"A\":0.015,\"B\":0.29,\"C\":0.055,\"D\":0.085,\"E\":0.025,\"F\":0.01,\"G\":0.39,\"H\":0.055},\"expected_alpha_interval\":[-0.025,0.16]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0701b8493ecfe819016b29ad88261087d1849a80b82a4680f5",
+       "index": 0
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Analyzing margins and expectations**\n\nI'm looking at the operating margins for G and B. G's are falling while B's are rising, and their earnings beat expectations. G has more upside potential, and it seems I'll consider funding both.",
+       "format": "openai-responses-v1",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0701b8493ecfe819016b29ad8d263087d1a1de09a30b425aec",
+       "index": 2
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9794,
+   "completion_tokens": 289,
+   "total_tokens": 10083,
+   "cost": 0.109494,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9791,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9791
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.109494,
+    "upstream_inference_prompt_cost": 0.097934,
+    "upstream_inference_completions_cost": 0.01156
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 153,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

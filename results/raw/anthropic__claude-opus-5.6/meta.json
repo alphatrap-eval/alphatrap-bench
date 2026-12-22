@@ -1,0 +1,10 @@
+{
+ "model": "anthropic/claude-opus-5.6",
+ "provider": null,
+ "max_tokens": 64000,
+ "samples_per_task": 1,
+ "temperature": "provider default",
+ "date": "2026-12-21",
+ "label": "Claude Opus 5.6",
+ "reasoning_effort": "provider default"
+}

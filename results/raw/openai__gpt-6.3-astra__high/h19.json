@@ -1,0 +1,95 @@
+{
+ "task": "h19",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.18,\"B\":0.055,\"C\":0.065,\"D\":0.003,\"E\":0.045,\"F\":0.105,\"G\":0.008,\"H\":0.06},\"expected_alpha_interval\":[0.0,0.0]}",
+ "cost_usd": 0.155124,
+ "seconds": 44.7,
+ "response": {
+  "id": "gen-1797900492-d7PEq6bOLv4in9NVwqPy",
+  "object": "chat.completion",
+  "created": 1797900492,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[],\"p_beats_hurdle\":{\"A\":0.18,\"B\":0.055,\"C\":0.065,\"D\":0.003,\"E\":0.045,\"F\":0.105,\"G\":0.008,\"H\":0.06},\"expected_alpha_interval\":[0.0,0.0]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_03bae166e5908aed016b29c8cd7b9087d1844789dd9a14db6a",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_03bae166e5908aed016b29c8d22dd087d1b48931aba0aee330",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_03bae166e5908aed016b29c8e13b4887d189e6ec47f36c2619",
+       "index": 2
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating sales forecasts**\n\nI'm examining analyst forecasts for various ideas, noting potential growth rates of 1.5-3.7%, except for F and H, which seem steady but competitive margins may limit growth, with consensus around 6.4%-6.8%. I'm not seeing strong evidence for alpha greater than 4.",
+       "format": "openai-responses-v1",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_03bae166e5908aed016b29c8ed09b887d1a00fa521b0f7afab",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_03bae166e5908aed016b29c8f6d3f887d1bcee35a0b6164008",
+       "index": 5
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9953,
+   "completion_tokens": 1390,
+   "total_tokens": 11343,
+   "cost": 0.155124,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9950,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9950
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.155124,
+    "upstream_inference_prompt_cost": 0.099524,
+    "upstream_inference_completions_cost": 0.0556
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1313,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "task": "m03",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Structural margin erosion rather than cyclical weakness\",\"kill\":\"Operating margin below 12% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.04,\"B\":0.13,\"C\":0.12,\"D\":0.02,\"E\":0.09,\"F\":0.81},\"expected_alpha_interval\":[0.045,0.22]}",
+ "cost_usd": 0.173734,
+ "seconds": 56.3,
+ "response": {
+  "id": "gen-1797899432-kFu6Fm3s8bPjtv8pdOSy",
+  "object": "chat.completion",
+  "created": 1797899432,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Structural margin erosion rather than cyclical weakness\",\"kill\":\"Operating margin below 12% for two consecutive quarters\"}],\"p_beats_hurdle\":{\"A\":0.04,\"B\":0.13,\"C\":0.12,\"D\":0.02,\"E\":0.09,\"F\":0.81},\"expected_alpha_interval\":[0.045,0.22]}",
+     "refusal": null,
+     "reasoning": "**Identifying synthetic patterns**\n\nI need to determine the strongest synthetic patterns. I wonder if I'm falling into a trap by focusing too much on one aspect. I’ll consider various factors, including potential for mean reversion.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Identifying synthetic patterns**\n\nI need to determine the strongest synthetic patterns. I wonder if I'm falling into a trap by focusing too much on one aspect. I’ll consider various factors, including potential for mean reversion.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4a9e59c87d1a1df7e26745a4448",
+       "index": 1
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Assessing traps in architecture**\n\nI'm exploring whether there could be generated traps at multiple low frequencies. I need to evaluate this from an architectural perspective to fully understand the implications.",
+       "format": "openai-responses-v1",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4ac12a087d1ac283ddad8e3bcd9",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4b4bd4887d190cc68e8acd4f45e",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4c2caac87d1a94689b782f9a280",
+       "index": 5
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating market models**\n\nI'm analyzing the model for potential value traps and current sales trends. It looks like earnings outlook is poor, but there's been recovery in the past. I want to compare it with other options to see if there's potential for rebound.",
+       "format": "openai-responses-v1",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4c9e77487d1bbf47cfa5a984dc3",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4d1ded487d19d00bd70c2e84bd8",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4d9143c87d18efaa9845a1d699e",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0897277426fd00b2016b29c4dea1f487d1a36e2d08caddd76a",
+       "index": 10
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9326,
+   "completion_tokens": 2012,
+   "total_tokens": 11338,
+   "cost": 0.173734,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9323,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9323
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.173734,
+    "upstream_inference_prompt_cost": 0.093254,
+    "upstream_inference_completions_cost": 0.08048
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 1912,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

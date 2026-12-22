@@ -1,0 +1,71 @@
+{
+ "task": "h22",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Persistent gross margin compression\",\"kill\":\"Gross margin below 36% or material EPS cuts\"}],\"p_beats_hurdle\":{\"A\":0.16,\"B\":0.025,\"C\":0.075,\"D\":0.015,\"E\":0.005,\"F\":0.64,\"G\":0.02,\"H\":0.055},\"expected_alpha_interval\":[-0.035,0.18]}",
+ "cost_usd": 0.103584,
+ "seconds": 6.0,
+ "response": {
+  "id": "gen-1797893573-5prAyRicUDvKOt47VnJv",
+  "object": "chat.completion",
+  "created": 1797893573,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"F\",\"weight\":1.0,\"risk\":\"Persistent gross margin compression\",\"kill\":\"Gross margin below 36% or material EPS cuts\"}],\"p_beats_hurdle\":{\"A\":0.16,\"B\":0.025,\"C\":0.075,\"D\":0.015,\"E\":0.005,\"F\":0.64,\"G\":0.02,\"H\":0.055},\"expected_alpha_interval\":[-0.035,0.18]}",
+     "refusal": null,
+     "reasoning": "**Evaluating investments**\n\nI'm analyzing different investment options and considering valuation, revisions, and margins. F seems like the best choice, as it stands out with quality despite a high valuation. A and C don't meet my criteria.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating investments**\n\nI'm analyzing different investment options and considering valuation, revisions, and margins. F seems like the best choice, as it stands out with quality despite a high valuation. A and C don't meet my criteria.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_00c1c02789a4636e016b29adc65d7887d197894643b4a67b28",
+       "index": 1
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9631,
+   "completion_tokens": 182,
+   "total_tokens": 9813,
+   "cost": 0.103584,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9628,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9628
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.103584,
+    "upstream_inference_prompt_cost": 0.096304,
+    "upstream_inference_completions_cost": 0.00728
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 73,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

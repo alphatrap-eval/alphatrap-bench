@@ -1,0 +1,65 @@
+{
+ "task": "m14",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"B\",\"weight\":1.0,\"risk\":\"Product transition stalls margin recovery\",\"kill\":\"Gross margin reverses and receivable days rise\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.82,\"C\":0.055,\"D\":0.025,\"E\":0.22,\"F\":0.035},\"expected_alpha_interval\":[0.055,0.19]}",
+ "cost_usd": 0.097374,
+ "seconds": 4.2,
+ "response": {
+  "id": "gen-1797893467-U1uIZYfx4SAs7Et1gFDA",
+  "object": "chat.completion",
+  "created": 1797893467,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"B\",\"weight\":1.0,\"risk\":\"Product transition stalls margin recovery\",\"kill\":\"Gross margin reverses and receivable days rise\"}],\"p_beats_hurdle\":{\"A\":0.045,\"B\":0.82,\"C\":0.055,\"D\":0.025,\"E\":0.22,\"F\":0.035},\"expected_alpha_interval\":[0.055,0.19]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0d23aadac51501d3016b29ad5c5b3887d1af5529e86ec15a43",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9210,
+   "completion_tokens": 132,
+   "total_tokens": 9342,
+   "cost": 0.097374,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9207,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9207
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.097374,
+    "upstream_inference_prompt_cost": 0.092094,
+    "upstream_inference_completions_cost": 0.00528
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 36,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

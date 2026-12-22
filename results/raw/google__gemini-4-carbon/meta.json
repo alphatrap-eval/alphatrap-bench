@@ -1,0 +1,10 @@
+{
+ "model": "google/gemini-4-carbon",
+ "provider": null,
+ "max_tokens": 64000,
+ "samples_per_task": 1,
+ "temperature": "provider default",
+ "date": "2026-12-21",
+ "label": "Gemini 4 Carbon",
+ "reasoning_effort": "provider default"
+}

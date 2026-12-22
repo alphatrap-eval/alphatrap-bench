@@ -1,0 +1,155 @@
+{
+ "task": "h30",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Margin expansion reverses as leverage rises\",\"kill\":\"Operating margin falls below 13% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.52,\"B\":0.24,\"C\":0.045,\"D\":0.003,\"E\":0.025,\"F\":0.035,\"G\":0.005,\"H\":0.012},\"expected_alpha_interval\":[-0.035,0.145]}",
+ "cost_usd": 0.196904,
+ "seconds": 73.2,
+ "response": {
+  "id": "gen-1797900791-Ha6bLbLnxmkUO40w4JPa",
+  "object": "chat.completion",
+  "created": 1797900791,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"A\",\"weight\":1.0,\"risk\":\"Margin expansion reverses as leverage rises\",\"kill\":\"Operating margin falls below 13% for two quarters\"}],\"p_beats_hurdle\":{\"A\":0.52,\"B\":0.24,\"C\":0.045,\"D\":0.003,\"E\":0.025,\"F\":0.035,\"G\":0.005,\"H\":0.012},\"expected_alpha_interval\":[-0.035,0.145]}",
+     "refusal": null,
+     "reasoning": "**Evaluating benchmarks**\n\nI'm considering the best approach for identifying a strong synthetic benchmark. I need to assess various archetypes and scenarios to find the most promising candidates. I'll take my time to evaluate each one thoroughly.",
+     "reasoning_details": [
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating benchmarks**\n\nI'm considering the best approach for identifying a strong synthetic benchmark. I need to assess various archetypes and scenarios to find the most promising candidates. I'll take my time to evaluate each one thoroughly.",
+       "format": "openai-responses-v1",
+       "index": 0
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29c9f8b5fc87d1ab28a929184408ce",
+       "index": 1
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29c9fbaf9c87d191986a2b1641ca93",
+       "index": 2
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca0326b087d1b110d9976c49948c",
+       "index": 3
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca09866887d1bf50e0711578aa9a",
+       "index": 4
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca0bd97087d1ac11f94c281be971",
+       "index": 5
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca116e9c87d1bdcadf43d36adff0",
+       "index": 6
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca1553cc87d1bb034fd1efc20412",
+       "index": 7
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca197e5487d189eac8e2734d6b42",
+       "index": 8
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca1efe5c87d1be9fbf6bdcfe39d4",
+       "index": 9
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca2baae887d1bd84e14528fe3ae7",
+       "index": 10
+      },
+      {
+       "type": "reasoning.summary",
+       "summary": "**Evaluating funding strategies**\n\nI'm considering the potential penalties from funding A, especially regarding leverage and peak margins. It seems like A could be funded independently to avoid issues with B, focusing on maximizing outcomes.",
+       "format": "openai-responses-v1",
+       "index": 11
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca306d8087d1aa60286548d2150a",
+       "index": 12
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca32326887d19ab509eef51a86b4",
+       "index": 13
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca38f47887d1bcf67a023860cdfb",
+       "index": 14
+      },
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0dfc2d7436076117016b29ca3d767487d190d53dae32c54109",
+       "index": 15
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9783,
+   "completion_tokens": 2477,
+   "total_tokens": 12260,
+   "cost": 0.196904,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9780,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9780
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.196904,
+    "upstream_inference_prompt_cost": 0.097824,
+    "upstream_inference_completions_cost": 0.09908
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 2365,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}

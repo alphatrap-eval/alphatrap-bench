@@ -1,0 +1,65 @@
+{
+ "task": "m07",
+ "model": "openai/gpt-6.3-astra",
+ "reply": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin recovery reverses amid sales reorganisation\",\"kill\":\"Two consecutive quarters of gross margin contraction\"}],\"p_beats_hurdle\":{\"A\":0.05,\"B\":0.07,\"C\":0.82,\"D\":0.03,\"E\":0.12,\"F\":0.04},\"expected_alpha_interval\":[0.05,0.22]}",
+ "cost_usd": 0.097124,
+ "seconds": 3.8,
+ "response": {
+  "id": "gen-1797893454-E9rLILrLh0vn0dsN0UFo",
+  "object": "chat.completion",
+  "created": 1797893454,
+  "model": "openai/gpt-6.3-astra",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+   {
+    "index": 0,
+    "logprobs": null,
+    "finish_reason": "stop",
+    "native_finish_reason": "completed",
+    "message": {
+     "role": "assistant",
+     "content": "{\"fund\":[{\"idea\":\"C\",\"weight\":1.0,\"risk\":\"Margin recovery reverses amid sales reorganisation\",\"kill\":\"Two consecutive quarters of gross margin contraction\"}],\"p_beats_hurdle\":{\"A\":0.05,\"B\":0.07,\"C\":0.82,\"D\":0.03,\"E\":0.12,\"F\":0.04},\"expected_alpha_interval\":[0.05,0.22]}",
+     "refusal": null,
+     "reasoning": null,
+     "reasoning_details": [
+      {
+       "type": "reasoning.encrypted",
+       "format": "openai-responses-v1",
+       "id": "rs_0839d920f041c438016b29ad4f569c87d1af57ed59e08cd7a1",
+       "index": 0
+      }
+     ]
+    }
+   }
+  ],
+  "usage": {
+   "prompt_tokens": 9165,
+   "completion_tokens": 137,
+   "total_tokens": 9302,
+   "cost": 0.097124,
+   "is_byok": false,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "cache_write_tokens": 9162,
+    "audio_tokens": 0,
+    "video_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 9162
+    }
+   },
+   "cost_details": {
+    "upstream_inference_cost": 0.097124,
+    "upstream_inference_prompt_cost": 0.091644,
+    "upstream_inference_completions_cost": 0.00548
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 40,
+    "image_tokens": 0,
+    "audio_tokens": 0
+   }
+  }
+ }
+}
